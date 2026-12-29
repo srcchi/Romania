@@ -1,10 +1,18 @@
 # Romania
 
-Projet d'études de corpus linguistiques et de classification dialectale de la Romania.
+**Où finit un parler roman, où commence le suivant ?** Entre l'occitan, le français, le catalan ou les parlers d'Italie, il y a rarement une frontière nette : les traits changent d'un village à l'autre, et pas tous au même endroit.
 
-L'objectif est de cartographier le continuum entre parlers romans : noyaux, zones de transition, faisceaux d'isoglosses. Le point de départ est la matrice de Boula de Mareüil, Evrard, François et Romano (2025), qui code 145 innovations par rapport au latin dans 61 points d'enquête. Le projet y ajoute des points géographiques et des traits tirés d'études dialectologiques.
+Ce projet rassemble des données, lieu par lieu, pour cartographier ce continuum et repérer :
 
-**Périmètre :** occitan, gascon et Croissant, francoprovençal et oïl, catalan et aragonais, nord de l'Italie et rhéto-roman.
+- les **noyaux**, où les parlers partagent beaucoup de traits ;
+- les **zones de transition**, où les traits se mélangent ;
+- les **faisceaux d'isoglosses**, où plusieurs limites se superposent.
+
+**Méthode.** Chaque lieu est décrit par une série de traits, par exemple « le *c* latin de *cantare* est-il devenu *ch* ? ». Le point de départ est la matrice de Boula de Mareüil, Evrard, François et Romano (2025) : 145 innovations par rapport au latin, relevées dans 61 lieux. Le projet y ajoute d'autres lieux et des traits plus fins, tirés d'études dialectologiques publiées de 1873 à aujourd'hui.
+
+**Domaine couvert :** occitan (gascon compris), Croissant, francoprovençal, oïl, catalan, aragonais, parlers du nord de l'Italie et rhéto-roman.
+
+**À terme :** un tableau parlers × traits, une carte des aires, une analyse calculée et une synthèse rédigée.
 
 ## État d'avancement (29 décembre 2026)
 
@@ -36,7 +44,8 @@ Toutes les conventions sont dans [docs/codage.md](docs/codage.md).
 | `data/brut/alf/` | listes des cartes et des points de l'*Atlas linguistique de la France* (ALF) |
 | `data/brut/controle/` | relecture à l'aveugle : tirage, questions, réponses |
 | `data/produit/` | fichiers générés par les scripts, et exports du tri des cartes de l'ALF |
-| `docs/` | conventions, relevés par zone, bibliographie, points à revoir |
+| `BIBLIOGRAPHIE.md` | références complètes et clé des abréviations de sources |
+| `docs/` | conventions, relevés par zone, carnet de lecture, points à revoir |
 | `src/` | scripts |
 
 ## Utilisation
@@ -50,7 +59,7 @@ python src/alf.py 0233        # télécharge une carte de l'ALF et prépare sa p
 python src/controle.py 51-60  # prépare une page de relecture (extraits de sources requis)
 ```
 
-Les PDF des sources, les images de pages et les cartes numérisées ne sont pas dans le dépôt. Les références sont dans [docs/bibliographie.md](docs/bibliographie.md).
+Les PDF des sources, les images de pages et les cartes numérisées ne sont pas dans le dépôt. Les références sont dans [BIBLIOGRAPHIE.md](BIBLIOGRAPHIE.md), et les notes de lecture dans [docs/bibliographie.md](docs/bibliographie.md).
 
 ## Sources et droits
 
