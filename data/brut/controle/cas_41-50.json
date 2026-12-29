@@ -1,0 +1,282 @@
+[
+ {
+  "rang": 41,
+  "lieu": "Sayat",
+  "code": "a11",
+  "question": "S devant N ou D est-il passé à [r] ? Mots à lire : cosdura « couture », almosna « aumône ».",
+  "un": "[r]",
+  "zero": "autre résultat, chute de S comprise",
+  "ou": "Dauzat 1938, p. 179",
+  "aide": "Cosdura et almosna sont les types anciens. Les formes locales sont celles que suit un nom de lieu.",
+  "cle": [
+   [
+    "u",
+    "[u]",
+    "notation de l'ALF, que Dauzat dit suivre p. 16"
+   ],
+   [
+    "dy (d avec signe dessous)",
+    "[d] mouillé",
+    "même notation, valeur déduite"
+   ],
+   [
+    "å",
+    "a vélaire",
+    "même notation"
+   ],
+   [
+    "trait ou accent sur la voyelle",
+    "longueur, timbre ou accent",
+    "sans effet ici"
+   ]
+  ]
+ },
+ {
+  "rang": 42,
+  "lieu": "Latour-de-France",
+  "code": "c01a",
+  "question": "A posttonique latin (final) est-il devenu [ə], ou au-delà ? Mots à lire : LUPA, GAVATA, ALTA, SALSICIA, MATURA, UNA, AQUA BENEDICTA, BLANCA, BRANCA.",
+  "un": "[ə] ou chute",
+  "zero": "[a] conservé ou autre timbre : [ɔ], [o], [u]...",
+  "ou": "Salow 1912, p. 68",
+  "aide": "Latour de France = n° 14, groupe F. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme. Quand des numéros suivent la lettre, la forme ne vaut que pour eux. Si les mots divergent, tu peux répondre « 1 et 0 ». Traduction du titre : « a en finale absolue de mot, en fin de groupe expiratoire, et en finale de mot à l'intérieur d'un groupe expiratoire devant consonne initiale ». GAVATA : « à l'intérieur d'un groupe expiratoire, après voyelle finale ».",
+  "cle": [
+   [
+    "ə",
+    "[ə]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "ǫ (avec signe dessous)",
+    "[ɔ]",
+    "valeur supposée, système de Schädel 1908, que je n'ai pas consulté ; distinct de ə"
+   ],
+   [
+    "ų (avec signe dessous)",
+    "[u]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ],
+   [
+    "ü",
+    "[y]",
+    "ajout de Salow pour le nord, p. 10 n. 1 ; valeur déduite"
+   ],
+   [
+    "b barré",
+    "[β]",
+    "déduit"
+   ],
+   [
+    "i, u avec demi-cercle dessous",
+    "[j], [w]",
+    "déduit : seconds éléments de diphtongue"
+   ],
+   [
+    "l'",
+    "[ʎ]",
+    "déduit, p. 124 : il se dépalatalise en l barré"
+   ]
+  ]
+ },
+ {
+  "rang": 43,
+  "lieu": "Saint-Laurent-de-la-Salanque",
+  "code": "f057",
+  "question": "-N- intervocalique est-il tombé (type portugais começar) ? Mot à lire : LANA.",
+  "un": "tombé",
+  "zero": "conservé, [n] ou autre consonne",
+  "ou": "Salow 1912, p. 27",
+  "aide": "Saint-Laurent = n° 5, groupe RA. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme.",
+  "cle": [
+   [
+    "l'",
+    "[ʎ]",
+    "déduit, p. 124 : il se dépalatalise en l barré"
+   ],
+   [
+    "ə",
+    "[ə]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "ǫ (avec signe dessous)",
+    "[ɔ]",
+    "valeur supposée, système de Schädel 1908, que je n'ai pas consulté ; distinct de ə"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ]
+  ]
+ },
+ {
+  "rang": 44,
+  "lieu": "Ansignan",
+  "code": "f042",
+  "question": "L'infinitif du premier groupe a-t-il perdu son -R ? Mot à lire : SUDARE.",
+  "un": "-R tombé",
+  "zero": "-R conservé",
+  "ou": "Salow 1912, p. 27",
+  "aide": "Ansignan = n° 25, groupe F. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme.",
+  "cle": [
+   [
+    "ü",
+    "[y]",
+    "ajout de Salow pour le nord, p. 10 n. 1 ; valeur déduite"
+   ],
+   [
+    "œ avec signe dessous",
+    "[œ]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ]
+  ]
+ },
+ {
+  "rang": 45,
+  "lieu": "Bielle",
+  "code": "f022",
+  "question": "-LL- latin devenu final (type -ELLU) a-t-il donné une occlusive ou une affriquée, comme en gascon (-eth) ? Mot à lire : le pronom « il, lui » (ILLE).",
+  "un": "[t], [tʲ], [tʃ]...",
+  "zero": "[l], [w] ou autre",
+  "ou": "Lespy 1880, p. 76 (la page 75 est dans les pages entières)",
+  "aide": "L'auteur part des anciennes graphies en -g de ce pronom. Le trait est défini sur -ELLU ; dis en remarque si ILLE te paraît suffire comme preuve.",
+  "cle": [
+   [
+    "tch",
+    "[tʃ]",
+    "déduit de l'orthographe française"
+   ],
+   [
+    "yt",
+    "[t] mouillé, [tʲ] ou [c]",
+    "« yt mouillé », même page, valeur exacte déduite"
+   ],
+   [
+    "t final",
+    "[t] prononcé",
+    "« qui sonne fort à la fin de ce mot », même page"
+   ]
+  ]
+ },
+ {
+  "rang": 46,
+  "lieu": "Genouillac",
+  "code": "c02a",
+  "question": "L'affriquée issue de CA latin a-t-elle avancé vers [ts] (ou [s]) ? Mot à lire : je chantais (CANTARE).",
+  "un": "[ts], [s]",
+  "zero": "[tʃ], [ʃ]",
+  "ou": "Quint 2021, p. 97, tableau 3",
+  "aide": "Lis la colonne « Phonétique », pas la graphie.",
+  "cle": [
+   [
+    "colonne « Phonétique »",
+    "déjà en API",
+    "tableau 3"
+   ]
+  ]
+ },
+ {
+  "rang": 47,
+  "lieu": "Cubières",
+  "code": "f053",
+  "question": "V latin est-il passé à [b] (bêtacisme) ? Mot à lire : VACCA.",
+  "un": "[b] ou [β]",
+  "zero": "[v] conservé",
+  "ou": "Salow 1912, p. 26",
+  "aide": "Cubières = n° 59, groupe P. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme. Traduction de la phrase allemande : « à l'intérieur d'un groupe expiratoire, après voyelle finale ».",
+  "cle": [
+   [
+    "b barré",
+    "[β]",
+    "déduit"
+   ],
+   [
+    "ə",
+    "[ə]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "ǫ (avec signe dessous)",
+    "[ɔ]",
+    "valeur supposée, système de Schädel 1908, que je n'ai pas consulté ; distinct de ə"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ]
+  ]
+ },
+ {
+  "rang": 48,
+  "lieu": "Saint-Sorlin-en-Valloire",
+  "code": "c09b",
+  "question": "La consonne nasale finale (latin -N-) est-elle effacée après une voyelle nasalisée ? Mots à lire : lapin, *CAMMINU, VINU.",
+  "un": "voyelle nasale sans consonne",
+  "zero": "consonne nasale audible, même faible",
+  "ou": "Morin 2016, p. 239",
+  "aide": "St-Sorlin peut figurer dans plus d'une ligne. Une voyelle orale sans consonne relève d'un autre trait (f058) : dans ce cas, réponds « ne le dit pas ».",
+  "cle": [
+   [
+    "transcription",
+    "déjà en API",
+    "tableau p. 239"
+   ]
+  ]
+ },
+ {
+  "rang": 49,
+  "lieu": "Vouxey",
+  "code": "f003",
+  "question": "CA latin s'est-il palatalisé (type français chacun) ? Mot à lire : chaleur (CALOREM).",
+  "un": "palatalisé : [tʃ], [ʃ], [ts]...",
+  "zero": "[k] conservé",
+  "ou": "Adam 1881, glossaire, p. 310",
+  "aide": "Chaque forme précède le ou les lieux qui l'emploient, jusqu'au point-virgule.",
+  "cle": [
+   [
+    "ch",
+    "[ʃ]",
+    "valeur française ; « chuintantes », p. 29"
+   ],
+   [
+    "tch",
+    "[tʃ]",
+    "déduit de l'orthographe française"
+   ],
+   [
+    "ou",
+    "[u]",
+    "déduit de l'orthographe française"
+   ]
+  ]
+ },
+ {
+  "rang": 50,
+  "lieu": "Vingrau",
+  "code": "f058",
+  "question": "-N final roman (latin -N- intervocalique) a-t-il disparu sans laisser de nasalité ? Mot à lire : MANUM.",
+  "un": "disparu, voyelle orale (type catalan pa, vi)",
+  "zero": "nasalité gardée, dans la consonne ou dans la voyelle",
+  "ou": "Salow 1912, p. 27",
+  "aide": "Vingrau = n° 16, groupe RB. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme.",
+  "cle": [
+   [
+    "a sans signe",
+    "[a] oral",
+    "les voyelles nasales ne sont pas signalées dans cet extrait"
+   ]
+  ]
+ }
+]

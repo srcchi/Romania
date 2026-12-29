@@ -1,0 +1,13 @@
+# Sources sous droits : à garder en local, références dans docs/bibliographie.md
+*.pdf
+
+# Images de pages et de cartes numérisées
+data/brut/alf/images/
+data/brut/controle/extraits/
+
+# Pages générées, avec images incorporées (src/alf.py, src/controle.py)
+data/produit/alf/*.html
+data/produit/controle/
+
+# Python
+__pycache__/

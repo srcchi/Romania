@@ -1,0 +1,146 @@
+﻿id,type,innovation,contexte,varie_en_oc,codable_par_texte
+f003,RSC,Velar palatalisation: k > *ky / _a,"Velar palatalisation: k > *ky / _a | TRUE | French chacun, Francoprovençal tsâqueun | French chacun, Francoprovençal tsâqueun | TRUE",1,1
+f007,RSC,Vowel epenthesis before word-initial *sC,Vowel epenthesis before word-initial *sC | TRUE | STABAT > ISTABA- > Spanish estaba | STABAT > ISTABA- > Spanish estaba | TRUE,0,0
+f008,RSC,Deletion of S in codas,Deletion of S in codas | TRUE | ISTABA- > O.Fr. esteit > French était | ISTABA- > O.Fr. esteit > French était | TRUE,1,0
+f009,RSC,Gorgia toscana,"Gorgia toscana | TRUE | E.g., Tuscan il suo [h]alore | E.g., Tuscan il suo [h]alore | TRUE",0,0
+f010,RSC,Debuccalisation: *F > *H,Debuccalisation: *F > *H | TRUE | FORTE(M) > Gascon hòrt | FORTE > Gascon hòrt | FALSE,1,1
+f011,RSC,Deletion of *F > *H > 0,Deletion of *F > *H > 0 | TRUE | FACERE > *hacer > Spanish hacer [aθeɾ] | FACERE > *hacer > Spanish hacer [aθeɾ] | TRUE,0,0
+f012,RSC,Diphthongisation of stressed -Ĕ/Ŏ-,"Diphthongisation of stressed -Ĕ/Ŏ- | TRUE | FORTE(M), VENTU(M) | FORTE, VENTU | FALSE",1,0
+f013,RSC,Metaphonic diphthongisation of stressed -Ĕ/Ŏ-,"Metaphonic diphthongisation of stressed -Ĕ/Ŏ- | TRUE | Campanian viendë, an guollë | Campanian viendë, an guollë | TRUE",0,0
+f014,RSC,Palatalisation of LL > *ʎ- (> /j/),Palatalisation of LL > *ʎ- (> /j/) | TRUE | late Lat in B(E)RILLARE > French briller 'o shine' | late Lat in B(E)RILLARE > French briller 'o shine' | TRUE,1,0
+f015,RSC,Palatalisation of initial L: L > ʎ- / #_,Palatalisation of initial L: L > ʎ- / #_ | TRUE | LUNA(M) > Catalan lluna 'moon' | LUNA > Catalan lluna 'moon' | FALSE,0,0
+f018,RSC,r > back R / #_V,"r > back R / #_V | TRUE | French, Portuguese (word-initially) | French, Portuguese (word-initially) | TRUE",1,0
+f019,RSC,L > r / V_V,L > r / V_V | TRUE | *SOLICLU > Gascon sorelh | *SOLICLU > Gascon sorelh | TRUE,1,1
+f020,RSC,Deletion of L in σ coda,Deletion of L in σ coda | TRUE | CALDU > *caldo > Ligurian cado | CALDU > *caldo > Ligurian cado | TRUE,0,0
+f021,RSC,Velariseation of L in coda,"Velariseation of L in coda | TRUE | Early innovation, underlies the following ones | Early innovation, underlies the following ones | TRUE",1,0
+f022,RSC,Cacuminalisation of -ELLU(M) > -eth,Cacuminalisation of -ELLU(M) > -eth | TRUE | Gascon | Gascon | TRUE,1,1
+f023,RSC,Vocalisation of -ELLU(M) > *-ɛaw,"Vocalisation of -ELLU(M) > *-ɛaw | TRUE | Early innovation, underlines the following ones | Early innovation, underlines the following ones | TRUE",1,1
+f024,RSC,"-ELLU > -ea, -ia","-ELLU > -ea, -ia | TRUE | MANTELLU > Walloon mantia | MANTELLU > Walloon mantia | TRUE",0,0
+f025,RSC,-ELLU > -e,-ELLU > -e | TRUE | MANTELLU > Lorrain manté | MANTELLU > Lorrain manté | TRUE,1,0
+f026,RSC,-ELLU > -(i)o,-ELLU > -(i)o | TRUE | MANTELLU > Burgundian mantiau | MANTELLU > Burgundian mantiau | TRUE,0,0
+f027,RSC,-ICLU > *-Vʎ,-ICLU > *-Vʎ | TRUE | *SOLICLU > Gascon sorelh | *SOLICLU > Gascon sorelh | TRUE,1,0
+f028,RSC,-ICLU > *-Vʎ > - ɛ,-ICLU > *-Vʎ > - ɛ | TRUE | *SOLICLU > Norman solè | *SOLICLU > Norman solè | TRUE,0,0
+f029,RSC,-ICLU > *-Vʎ > -ɛw,-ICLU > *-Vʎ > -ɛw | TRUE | *SOLICLU > Provençal soleu | *SOLICLU > Provençal soleu | TRUE,1,0
+f030,RSC,-ICLU > *-Vʎ > -ɛw > -o,-ICLU > *-Vʎ > -ɛw > -o | TRUE | *SOLICLU > Walloon solo | *SOLICLU > Walloon solo | TRUE,0,0
+f031,RSC,Delabialisation of QUA- > *ka-,Delabialisation of QUA- > *ka- | TRUE | QUANDO > cand | QUANDO > cand | TRUE,1,0
+f032,RSC,"Palatalisation of *TI, CI, CE > [ʃ]","Palatalisation of *TI, CI, CE > [ʃ] | TRUE | FORTIA > Picard forche | FORTIA > Picard forche | TRUE",0,0
+f033,RSC,Fronting of U > ü [y],Fronting of U > ü [y] | TRUE | UNU(M) > Occitan [yn] | UNU > Occitan [yn] | FALSE,0,0
+f034,RSC,Rhotacism: of L > r / C_,Rhotacism: of L > r / C_ | TRUE | PLUS > Sardinian prus | PLUS > Sardinian prus | TRUE,0,0
+f035,RSC,Palatalisation after obstruents: *Cl > *Cʎ,"Palatalisation after obstruents: *Cl > *Cʎ | TRUE | Early innovation, underlies the following ones | Early innovation, underlies the following ones | TRUE",0,0
+f036,RSC,*Cʎ- > ʎ-,*Cʎ- > ʎ- | TRUE | PLICARE > Spanish llegar [ʎeɣar] | PLICARE > Spanish llegar [ʎeɣar] | TRUE,0,0
+f037,RSC,*Cʎ- > j-,*Cʎ- > j- | TRUE | PLICARE > Spanish llegar [ʝeɣar] | PLICARE > Spanish llegar [ʝeɣar] | TRUE,0,0
+f038,RSC,*Cʎ- > Cj-,*Cʎ- > Cj- | TRUE | PLUS > Tuscan più | PLUS > Tuscan più | TRUE,0,0
+f039,RSC,*Cʎ- > kj-,*Cʎ- > kj- | TRUE | PLUS > Abruzzese cchiù | PLUS > Abruzzese cchiù | TRUE,0,0
+f040,RSC,*Cʎ- > tʃ-,*Cʎ- > tʃ- | TRUE | PLUS > Ligurian chù | PLUS > Ligurian chù | TRUE,0,0
+f041,RSC,*Cʎ- > ʃ-,*Cʎ- > ʃ- | TRUE | PLICARE > Portuguese chegar | PLICARE > Portuguese chegar | TRUE,0,0
+f042,RSC,1st group infinitives lose their -R when spoken,1st group infinitives lose their -R | FALSE | Most Gallo-Romance varieties | Most Gallo-Romance varieties | TRUE,0,0
+f043,RSC,r > 0 / V_V,r > 0 / V_V | TRUE | ERAT > Ligurian ëa | ERAT > Ligurian ëa | TRUE,0,0
+f044,RSC,l > 0 / V_V,l > 0 / V_V | TRUE | SOLE(M) > Venetian soe | SOLE > Venetian soe | FALSE,0,0
+f046,RSC,Prestressed O > [u],Prestressed O > [u] | TRUE | Salentine ṭṛamuntana | Salentine ṭṛamuntana | TRUE,0,0
+f048,RSC,Cacuminalisation of LL > [ɖɖ],"Cacuminalisation of LL > [ɖɖ] | TRUE | Retroflex Sicilian (Calabrese, Salentine.) iḍḍa | Retroflex Sicilian (Calabrese, Salentine.) iḍḍa | TRUE",0,0
+f049,RSC,Decacuminalisation: ɖɖ > d(d),Decacuminalisation: ɖɖ > d(d) | TRUE | Apulian (Campanian) nguddë | Apulian (Campanian) nguddë | TRUE,0,0
+f051,RSC,Voicing of intervocalic voiceless stops,"Voicing of intervocalic voiceless stops | TRUE | E.g., K > ɡ /V# #_V in SECURU(M) | E.g., K > ɡ /V# #_V in SECURU | FALSE",0,0
+f052,RSC,P > *b > v,"P > *b > v | TRUE | French arriver/trouver, Francoprovençal arivà/trouà | French arriver/trouver, Francoprovençal arivà/trouà | TRUE",1,0
+f053,RSC,Betacism: V > [b],Betacism: V > [b] | TRUE | Aragonese beyoron que beniba un biachero | Aragonese beyoron que beniba un biachero | TRUE,1,0
+f054,RSC,Weakening of voiceless stops between words,Weakening of voiceless stops between words | TRUE | Lazziale la [t̬]ramontana | Lazziale la [t̬]ramontana | TRUE,1,0
+f056,RSC,Vn > nasal V,"Vn > nasal V | TRUE | E.g., French quand | E.g., French quand | TRUE",1,0
+f057,RSC,n > 0 / V_V,n > 0 / V_V | TRUE | COMINITIARE > Portuguese começar | COMINITIARE > Portuguese começar | TRUE,1,1
+f058,RSC,n > 0 / V_#,"n > 0 / V_# | TRUE | E.g., Catalan cadascú | E.g., Catalan cadascú | TRUE",1,0
+f059,RSC,"Palatalisation of CT > *çt, *jt","Palatalisation of CT > *çt, *jt | TRUE | Ligurian custràita / streitu | Ligurian custràita / streitu | TRUE",0,0
+f060,RSC,"*çt, *jt > [ʧ]","*çt, *jt > [ʧ] | TRUE | E.g., Occitan fach | E.g., Occitan fach | TRUE",1,0
+f061,RSC,"CT, PT > *tt","CT, PT > *tt | TRUE | E.g., Tuscan costretta | E.g., Tuscan costretta | TRUE",0,0
+f062,RSC,Deletion of post-stressed final (Latin) *t,"Deletion of post-stressed final (Latin) *t | TRUE | E.g., ERAT > Catalan era | E.g., ERAT > Catalan era | TRUE",0,0
+f063,RSC,Deletion of final (Romance) *t in stressed syllable,"Deletion of final (Romance) *t in stressed syllable | TRUE | E.g., -ITATE(M) > -ità | E.g., -ITATE > -ità | FALSE",1,0
+f064,RSC,Deletion of intervocalic T in poststressed position,"Deletion of intervocalic T in poststressed position | TRUE | E.g., DEBUTU(M) > Ligurian dovüu | E.g., DEBUTU > Ligurian dovüu | FALSE",1,0
+f065,RSC,E > *oi,"E > *oi | TRUE | Early innovation, underlines the following ones | Early innovation, underlines the following ones | TRUE",0,0
+f066,RSC,*oi > /wɛ/,"*oi > /wɛ/ | TRUE | E.g., SERA(M) > /swɛr/ | E.g., SERA > /swɛr/ | FALSE",0,0
+f067,RSC,/wɛ/ > [wa],"/wɛ/ > [wa] | TRUE | E.g., SERA(M) > /swar/ | E.g., SERA > /swar/ | FALSE",0,0
+f068,RSC,GU > /ɡ/ rather than /ɡw/,"GU > /ɡ/ rather than /ɡw/ | TRUE | E.g., WERRA(M) > *guerra > /ɡer-/ | E.g., WERRA > *guerra > /ɡer-/ | FALSE",0,0
+f088,RSC,Drop of final unstressed vowels other than A,"Drop of final unstressed vowels other than A | TRUE | E.g., French vent, fort | E.g., French vent, fort | TRUE",0,0
+f089,RSC,Deletion of final E in infinitives,"Deletion of final E in infinitives | TRUE | *SUFFLARE > souffler, soflar | *SUFFLARE > souffler, soflar | TRUE",0,0
+f092,RSC,Conditioned metaphony and stress retraction,"Conditioned metaphony and stress retraction | TRUE | Apulian vi(e)nd(ë), cu(o)dd(ë) | Apulian vi(e)nd(ë), cu(o)dd(ë) | TRUE",0,0
+f106,RSC,Epenthesis of /t/ in *-sre (> *stre),"Epenthesis of /t/ in *-sre (> *stre) | TRUE | E.g., coneistre | E.g., coneistre | TRUE",1,1
+f107,RSC,G > /dʒ/ > /h/,"G > /dʒ/ > /h/ | TRUE | E.g., Poitevin jhàu 'rooster' | E.g., Poitevin jhàu 'rooster' | TRUE",0,0
+f114,RSC,Outcomes of stressed vowels: *á > ɛw; *ó > ɔw: *í > əj,Outcomes of stressed vowels: *á > ɛw; *ó > ɔw: *í > əj | TRUE | Disrupted vowels in Apulian lla foinë | Disrupted vowels in Apulian lla foinë | TRUE,0,0
+f115,RSC,"Voicing of postnasal unvoiced plosives: NT > nd, MB > mb, etc.","Voicing of postnasal unvoiced plosives: NT > nd, MB > mb, etc. | TRUE | Apulian tramëndeunë, Marchigiano mandellu, vendu | Apulian tramëndeunë, Marchigiano mandellu, vendu | TRUE",0,0
+f116,RSC,"Assimilation of postnasal voiced plosives: ND > nn; MB > mm, etc.","Assimilation of postnasal voiced plosives: ND > nn; MB > mm, etc. | TRUE | Apulian a splènnë, Campanian. quannë | Apulian a splènnë, Campanian. quannë | TRUE",0,0
+f118,RSC,Palatalisation of S in coda (> [ʃ]),Palatalisation of S in coda (> [ʃ]) | TRUE | Campanian šplennërë | Campanian šplennërë | TRUE,0,0
+f125,RSC,V-r metathesis in the first syllable of RECOGNOSCERE 'to recognise',V-r metathesis in the first syllable of RECOGNOSCERE 'to recognise' | TRUE | Possibly analysed as an epenthesis phenomenon | Possibly analysed as an epenthesis phenomenon | TRUE,0,0
+f126,RSC,D > r,"D > r | TRUE | E.g., Campanian ric < DICERE | E.g., Campanian ric < DICERE | TRUE",0,0
+f127,RSC,Formation of complex consonant clusters,"Formation of complex consonant clusters | TRUE | Apulian tramndan, strngijr... | Apulian tramndan, strngijr... | TRUE",0,0
+f128,RSC,COGNOSCERE > conoscere 'to know',COGNOSCERE > conoscere 'to know' | TRUE | Almost everywhere except in Portuguese reconhecer and Franc-comtois r'cognâtre | Almost everywhere except in Portuguese reconhecer and Franc-comtois r'cognâtre | TRUE,1,0
+f130,RSC,IN- > en-,IN- > en- | TRUE | In most varieties but not in Italo-Romance | In most varieties but not in Italo-Romance | TRUE,0,0
+f131,RSC,EN > /ã/,EN > /ã/ | TRUE | French | French | TRUE,0,0
+f134,RSC,L + yod > /x/,L + yod > /x/ | TRUE | Jota | Jota | TRUE,0,0
+f135,RSC,"k > θ / _ (i,e)","k > θ / _ (i,e) | TRUE | Interdentals in entonces, cielo, etc. | Interdentals in entonces, cielo, etc. | TRUE",0,0
+f136,RSC,k > θ / _ a,k > θ / _ a | TRUE | Interdentals in several Francoprovençal varieties | Interdentals in several Francoprovençal varieties | TRUE,0,0
+f139,RSC,A > [i] in left palatal context,A > [i] in left palatal context | TRUE | Francoprovençal | Francoprovençal | TRUE,0,0
+f142,RSC,"RT, LD, SC, St(R) > lateral fricative","RT, LD, SC, St(R) > lateral fricative | TRUE | Sassarese | Sassarese | TRUE",0,0
+f144,RSC,Palatalisation of CE /ke> > /kje/ > …,Palatalisation of CE /ke> > /kje/ > … | TRUE | Almost everywhere except in Sardinian | Almost everywhere except in Sardinian | TRUE,0,0
+f145,RSC,Simplification of geminates into singletons,"Simplification of geminates into singletons | TRUE | E.g., soflar North of La Spezia-Rimini | E.g., soflar North of La Spezia-Rimini | TRUE",0,0
+f045,ISC,F > p in SUFFLARE,F > p in SUFFLARE | TRUE | SUFFLARE > Spanish soplar | SUFFLARE > Spanish soplar | TRUE,0,0
+f047,ISC,TOTA > /tut(t)(a)/,TOTA > /tut(t)(a)/ | TRUE | Tuscan tutta | Tuscan tutta | TRUE,0,0
+f073,ISC,LAXĀRE > dexāre 'to let',LAXĀRE > dexāre 'to let' | TRUE | Spanish dejar | Spanish dejar | TRUE,0,0
+f082,ISC,VISU > *vistu,"VISU > *vistu | TRUE | E.g., Italian visto 'seen' | E.g., Italian visto 'seen' | TRUE",1,0
+f083,ISC,VISU > *vedutu,"VISU > *vedutu | TRUE | E.g., Crescent veüt, French vu | E.g., Crescent veüt, French vu | TRUE",1,0
+f084,ISC,DEBITU > *debutu 'owed',"DEBITU > *debutu 'owed' | TRUE | E.g., Béarnese Gascon devut, Ligurian dovùo, | E.g., Béarnese Gascon devut, Ligurian dovùo, | TRUE",1,0
+f086,ISC,FACERE > *fa(g)ere,"FACERE > *fa(g)ere | TRUE | E.g., Ligurian faghe | E.g., Ligurian faghe | TRUE",0,0
+f090,ISC,Apocope of E in -ITATE(M),"Apocope of E in -ITATE | FALSE | E.g., ITATE(M) > -idad | E.g., ITATE > -idad | FALSE",0,0
+f093,ISC,Fronting of stressed Ǒ,"Fronting of stressed Ǒ | TRUE | E.g., French voyageur | E.g., French voyageur | TRUE",0,0
+f110,ISC,PEREGRINU > pe(l)egrinu( ),PEREGRINU > pe(l)egrinu( ) | TRUE | In most varieties but not in Ibero-Romance | In most varieties except Ibero-Rmc | FALSE,0,0
+f112,ISC,Diphthongisation of /e/ in ERAT,"Diphthongisation of /e/ in ERAT | TRUE | E.g., Aragonese yera | E.g., Aragonese yera | TRUE",0,0
+f121,ISC,Phonosyntactic doubling (gemination),"Phonosyntactic doubling (gemination) | TRUE | Raddoppiamento fonosintattico (e.g., Tuscan più [ff]orte) | Raddoppiamento fonosintattico (e.g., Tuscan più [ff]orte) | TRUE",0,0
+f129,ISC,Aphaeresis of the indefinite article,Aphaeresis of the indefinite article | TRUE | Campanian/Apulian nu < UNU(M) | Campanian/Apulian nu < UNU(M) | TRUE,0,0
+f132,ISC,Conjunction ET > /i/,Conjunction ET > /i/ | TRUE | Ibero-Romance | Ibero-Romance | TRUE,0,0
+f138,ISC,Epenthesis in HOMINEM > hombre 'man',Epenthesis in (H)OMINE > hombre 'man' | FALSE | Spanish and Astur-Leonese | Spanish and Astur-Leonese | TRUE,0,0
+f143,ISC,Metathesis in SUFFLARE > *solvar > survar,Metathesis in SUFFLARE > *solvar > survar | TRUE | Sardinian | Sardinian | TRUE,0,0
+f113,Phras/Phon,Relative pronoun of the type le sien qui 'the one who',"Relative pronoun of the type le sien qui 'the one who' | TRUE | E.g., Gallo le sien q'a, Norman le syin qui | E.g., Gallo le sien q'a, Norman le syin qui | TRUE",0,0
+f016,Morph,ILLE grammaticalised as definite article,"ILLE grammaticalised as definite article | TRUE | Tuscan la, French la, Spanish la | Tuscan la, French la, Spanish la | TRUE",0,0
+f017,Morph,IPSE grammaticalised as definite article,IPSE grammaticalised as definite article | TRUE | Sardinian Sa tramuntana e su sole | Sardinian Sa tramuntana e su sole | TRUE,0,0
+f070,Morph,*ecce > *accu (in demonstratives),"*ecce > *accu (in demonstratives) | TRUE | Etymology of demonstratives: 1=quello, aquel, aquest; 0=icest... | Etymology of demonstratives: 1=quello, aquel, aquest; 0=icest... | TRUE",0,0
+f071,Morph,IN > *intus 'into',"IN > *intus 'into' | TRUE | Ligurian intu, Sardinian intro, Sicilian/Salentine iṇṭṛ'a, Campanian ind'... | Ligurian intu, Sardinian intro, Sicilian/Salentine iṇṭṛ'a, Campanian ind'... | TRUE",1,0
+f072,Morph,IN > *de intus 'in',"IN > *de intus 'in' | TRUE | French dans, Champenois dins... | French dans, Champenois dins... | TRUE",1,1
+f074,Morph,C deletion in -ABA- 1st group imperfects,C deletion in -ABA- 1st group imperfects | TRUE | Most Oïl varieties | Most Oïl varieties | TRUE,0,0
+f075,Morph,C deletion in -EBA- 2nd group imperfects,C deletion in -EBA- 2nd group imperfects | TRUE | -EBA- > *-eva > *-eia... | -EBA- > *-eva > *-eia... | TRUE,0,0
+f076,Morph,Merger of imperfects and generalisation of -E(B)A- to 1st group verbs,Merger of imperfects and generalisation of -E(B)A- to 1st group verbs | TRUE | Generalisation of *-eba- > -ia- /-oi-/-ai-... | Generalisation of *-eba- > -ia- /-oi-/-ai-... | TRUE,0,0
+f077,Morph,3PL of imperfects in -int,"3PL of imperfects in -int | TRUE | E.g., Gallo s’entr-batint 'were arguing' | E.g., Gallo s’entr-batint 'were arguing' | TRUE",0,0
+f079,Morph,3SG preterite generalised in -a,"3SG preterite generalised in -a | TRUE | E.g., Walloon mèta | E.g., Walloon mèta | TRUE",0,0
+f080,Morph,3SG preterite generalised in -i(t),"3SG preterite generalised in -i(t) | TRUE | E.g., Poitevin-Saintongeais coumoincit | E.g., Poitevin-Saintongeais coumoincit | TRUE",0,0
+f081,Morph,3SG preterite in -è(c),"3SG preterite in -è(c) | TRUE | E.g., Béarnese Gascon comencè | E.g., Béarnese Gascon comencè | TRUE",1,1
+f087,Morph,Nominative case for forms like viatjaire,Nominative case for forms like viatjaire | TRUE | Occitan | Occitan | TRUE,1,1
+f096,Morph,Plurals in -S > /e/ or /i/,"Plurals in -S > /e/ or /i/ | TRUE | E.g., dei due | E.g., dei due | TRUE",1,0
+f097,Morph,Possessive SUUM > *soN,"Possessive SUUM > *soN | TRUE | E.g., French son manteau | E.g., French son manteau | TRUE",1,1
+f098,Morph,Possessive SUUM > *se(u),"Possessive SUUM > *se(u) | TRUE | E.g., Catalan seu manto | E.g., Catalan seu manto | TRUE",1,0
+f099,Morph,Possessive SUUM > *so(u),Possessive SUUM > *so(u) | TRUE | Corsican/Ligurian so mantellu | Corsican/Ligurian so mantellu | TRUE,0,0
+f100,Morph,Possessive SUUM > sa,Possessive SUUM > sa | TRUE | Champenois sa paletot | Champenois sa paletot | TRUE,0,0
+f102,Morph,Pronoun SE > si,"Pronoun SE > si | TRUE | E.g., Provençal, Tuscan | E.g., Provençal, Tuscan | TRUE",1,1
+f103,Morph,Merger of noun cases,Merger of noun cases | TRUE | Everywhere except perhaps in Évolène | Everywhere except perhaps in Évolène | TRUE,0,0
+f108,Morph,1st group infinitives with final stressed /E/,"1st group infinitives with final stressed /E/ | TRUE | French ôter, souffler | French ôter, souffler | TRUE",0,1
+f109,Morph,1st group past participles with final stressed /E/,"1st group past participles with final stressed /E/ | TRUE | French ôté, réchauffé | French ôté, réchauffé | TRUE",0,0
+f111,Morph,"Loss of the lateral in definite articles *lo > /o/, *la > /a/","Loss of the lateral in definite articles *lo > /o/, *la > /a/ | TRUE | E.g., Portuguese o vento, Ligurian tramuntana | E.g., Portuguese o vento, Ligurian tramuntana | TRUE",0,0
+f117,Morph,Indefinite UNA(M) > uma 'a',Indefinite UNA > uma 'a' | FALSE | Portuguese (vs. Galician unha) | Portuguese (vs. Galician unha) | TRUE,0,0
+f122,Morph,Vowel epenthesis after 3PL *-nt#,"Vowel epenthesis after 3PL *-nt# | TRUE | E.g., Corsican litigavanu | E.g., Corsican litigavanu | TRUE",0,0
+f123,Morph,ILLORUM > 3PL pronoun,ILLORU > 3PL pronoun | FALSE | Tuscan loro | Tuscan loro | TRUE,1,0
+f133,Morph,Nasal epenthesis in the preterite of MITTERE 'put',"Nasal epenthesis in the preterite of MITTERE 'put' | TRUE | Gallo, Norman mint | Gallo, Norman mint | TRUE",0,0
+f078,Synt,Non-null subject,"Non-null subject | TRUE | Crescent Quand ilhs an veüt, Ligurian ciù a sciùsâva | Crescent Quand ilhs an veüt, Ligurian ciù a sciùsâva | TRUE",1,0
+f085,Synt,Narration in the present perfect,"Narration in the present perfect | TRUE | E.g., Aosta Valley Francoprovençal i l'a comenchà (vs. Tuscan cominciò ) | E.g., Aosta Valley Francoprovençal i l'a comenchà (vs. Tuscan cominciò ) | TRUE",1,1
+f091,Synt,Double negation,Double negation | TRUE | Ne... pas | Ne... pas | TRUE,0,0
+f101,Synt,Determiner before a possessive form,"Determiner before a possessive form | TRUE | E.g., Portuguese/Galician a sua capa | E.g., Portuguese/Galician a sua capa | TRUE",1,1
+f119,Synt,Auxiliary HABERE > *tenere,Auxiliary HABERE > *tenere | TRUE | Portuguese ter | Portuguese ter | TRUE,0,0
+f137,Synt,Epicene singular possessives,"Epicene singular possessives | TRUE | E.g., Spanish su | E.g., Spanish su | TRUE",0,0
+f140,Synt,V2 (verb in 2nd position in the sentence),V2 (verb in 2nd position in the sentence) | TRUE | Romansch | Romansch | TRUE,0,0
+f141,Synt,Subject doubling by a proclitic pronoun,Subject doubling by a proclitic pronoun | TRUE | North of Italy | North of Italy | TRUE,1,0
+f001,Lex,SED 'but' replaced by MAGIS,SED 'but' replaced by MAGIS | TRUE | French mais It. mai | French mais It. mai | TRUE,0,0
+f002,Lex,MAGIS 'more' replaced by PLUS,MAGIS 'more' replaced by PLUS | TRUE | French plus (vs. Spanish más) | French plus (vs. Spanish más) | TRUE,1,1
+f004,Lex,SOL 'sun' replaced by *SOLICLU,SOL 'sun' replaced by *SOLICLU | TRUE | Francoprovençal solèi | Francoprovençal solèi | TRUE,0,1
+f005,Lex,ERA- 'be:Impft' replaced by STABA- (from STARE),ERA- 'be:Impft' replaced by STABA- (from STARE) | TRUE | Spanish estaba | Spanish estaba | TRUE,0,1
+f006,Lex,OMNIS 'each' replaced by *CATASCUNU,OMNIS 'each' replaced by *CATASCUNU | TRUE | Gascon cadascun | Gascon cadascun | TRUE,1,1
+f050,Lex,Cristianu 'man' (for 'traveller'),"Cristianu 'man' (for 'traveller') | TRUE | Friulian, Salentine, Campanian cristian(u/ë) | Friulian, Salentine, Campanian cristian(u/ë) | TRUE",0,0
+f055,Lex,DIE(M) 'day' replaced by *diurnu(m),DIE(M) 'day' replaced by *diurnu(m) | TRUE | Tuscan giornoa French jour | Tuscan giornoa French jour | TRUE,1,0
+f069,Lex,Various outcomes for ET (POSTIU(S) etc.),"Various outcomes for ET (POSTIU(S) etc.) | TRUE | Et p(u)is, èko, etc. | Et p(u)is, èko, etc. | TRUE",0,0
+f094,Lex,CUM > *APUD > (d)amb 'with',"CUM > *APUD > (d)amb 'with' | TRUE | Occitan, Catalan | Occitan, Catalan | TRUE",1,0
+f095,Lex,CUM > *APUD HOQUE > avec 'with',CUM > *APUD HOQUE > avec 'with' | TRUE | Oïl varieties | Oïl varieties | TRUE,1,0
+f104,Lex,"MANTELLU(M), CAPPA(M), etc. > paletot","MANTELLU, CAPPA, etc. > paletot | FALSE | Word of obscure origin | Word of obscure origin | TRUE",0,1
+f105,Lex,"*COMINITIARE > *cominciare, començar , etc.","*COMINITIARE > *cominciare, començar , etc. | TRUE | Replaces INCIPERE | Replaces INCIPERE | TRUE",0,0
+f120,Lex,PRIMU(M) 'first' replaced by *primariu(m),PRIMU 'first' replaced by *primariu(m) | FALSE | In most varieties but not in Italo-Romance | In most varieties but not in Italo-Romance | TRUE,1,1
+f124,Lex,d'assent to express agreement,d'assent to express agreement | TRUE | In western Oïl dialects | In western Oïl dialects | TRUE,0,0

@@ -1,0 +1,322 @@
+[
+ {
+  "rang": 51,
+  "lieu": "Lens",
+  "code": "p03",
+  "question": "L'article défini distingue-t-il un cas sujet et un cas régime ?",
+  "un": "oui, deux cas",
+  "zero": "non, une seule forme",
+  "ou": "Gilliéron 1881, p. 25",
+  "aide": "Lis le texte et le tableau. Un tiret dans le tableau reprend la forme de la ligne du dessus.",
+  "cle": [
+   [
+    "Nom., Acc.",
+    "cas sujet, cas régime",
+    "en-tête du tableau"
+   ],
+   [
+    "é",
+    "de [e] à [i] au nominatif féminin",
+    "remarque, p. 26"
+   ],
+   [
+    "e avec point, ö",
+    "timbre exact non vérifié",
+    "sans effet ici"
+   ]
+  ]
+ },
+ {
+  "rang": 52,
+  "lieu": "Oneglia",
+  "code": "i02",
+  "question": "-N- intervocalique est-il devenu vélaire, [ŋ] ou [ŋn] ? Mots à lire : LANA, PENA.",
+  "un": "[ŋ], [ŋn]",
+  "zero": "[n] conservé",
+  "ou": "Schädel 1903, p. 45",
+  "aide": "Traduction du passage : « Le passage à un n vélaire, relevé par Ascoli II, 127, n'appartient donc pas à toute l'Italie du Nord-Ouest. Il se limite à la position après l'accent et à certaines régions. Au sud de la ligne de partage des eaux, nous l'avons à Gênes (...), de Savone jusqu'à Oneglia exclue. Ronco s'y joint aussi. En revanche disent : Oneglia (...), Dolcedo (...), toute la Riviera occidentale, le val Taggia, le val Arroscia (...), Dolceacqua ». Au début : « n bleibt » = n se conserve (à Ormea) ; « devant i, il tombe entièrement, sans nasaliser les voyelles précédentes ».",
+  "cle": [
+   [
+    "ṅ (point au-dessus)",
+    "[ŋ]",
+    "all. bringen, p. 5"
+   ],
+   [
+    "n",
+    "[n]",
+    "valeur ordinaire"
+   ],
+   [
+    "trait au-dessus de la voyelle",
+    "longue",
+    "p. 4"
+   ],
+   [
+    "ü",
+    "[y]",
+    "fr. tu, p. 4"
+   ],
+   [
+    "ę",
+    "[ɛ]",
+    "it. bello, p. 5"
+   ]
+  ]
+ },
+ {
+  "rang": 53,
+  "lieu": "Fosse",
+  "code": "f015",
+  "question": "L initial latin s'est-il palatalisé en [ʎ] (type catalan lluna) ? Mot à lire : LANA.",
+  "un": "[ʎ]",
+  "zero": "[l]",
+  "ou": "Salow 1912, p. 27",
+  "aide": "Fosse = n° 28, groupe F. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme.",
+  "cle": [
+   [
+    "l'",
+    "[ʎ]",
+    "déduit, p. 124 : il se dépalatalise en l barré"
+   ],
+   [
+    "ə",
+    "[ə]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "ǫ (avec signe dessous)",
+    "[ɔ]",
+    "valeur supposée, système de Schädel 1908, que je n'ai pas consulté ; distinct de ə"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ]
+  ]
+ },
+ {
+  "rang": 54,
+  "lieu": "La Roche-Blanche",
+  "code": "a03",
+  "question": "K et G latins se sont-ils palatalisés devant U long latin ([y]) ? Mot à lire : agulha « aiguille ».",
+  "un": "palatalisés : [kj], [tj], [gj], [dj]...",
+  "zero": "[k], [g] conservés",
+  "ou": "Dauzat 1906, p. 15",
+  "aide": "« La bordure est du domaine k (g) » = les dernières communes, à l'est, où k et g sont intacts. Agulha est le type ancien, pas une forme locale.",
+  "cle": [
+   [
+    "u",
+    "[y]",
+    "« u ancien (ū latin) », même page, valeur déduite"
+   ],
+   [
+    "ky, ty, gy, dy (signe sous la consonne)",
+    "consonne mouillée",
+    "« mouillement », même page"
+   ],
+   [
+    "ḷ (signe dessous)",
+    "[ʎ]",
+    "déduit de agulha"
+   ],
+   [
+    "å",
+    "a vélaire",
+    "notation de l'ALF"
+   ]
+  ]
+ },
+ {
+  "rang": 55,
+  "lieu": "Lascuarre",
+  "code": "k02",
+  "question": "A + yod est-il devenu [ɛ] ou [e], monophtongue (type catalan fet) ? Mots à lire : fet, llet, plet.",
+  "un": "monophtongue",
+  "zero": "diphtongue",
+  "ou": "Griera, Butlletí de dialectologia catalana, p. 52",
+  "aide": "« ET » en tête de phrase est sans doute une coquille pour CT. Chaque série de formes vaut pour les lieux cités entre parenthèses après elle.",
+  "cle": [
+   [
+    "ẹ (point)",
+    "[e] fermé",
+    "§ 59, p. 39"
+   ],
+   [
+    "i avec demi-cercle dessous",
+    "[j]",
+    "déduit : second élément de diphtongue"
+   ],
+   [
+    "l avec signe dessous",
+    "[ʎ]",
+    "déduit : bél « vell », même page"
+   ]
+  ]
+ },
+ {
+  "rang": 56,
+  "lieu": "Ansignan",
+  "code": "f015",
+  "question": "L initial latin s'est-il palatalisé en [ʎ] (type catalan lluna) ? Mot à lire : LANA.",
+  "un": "[ʎ]",
+  "zero": "[l]",
+  "ou": "Salow 1912, p. 27",
+  "aide": "Ansignan = n° 25, groupe F. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme.",
+  "cle": [
+   [
+    "l'",
+    "[ʎ]",
+    "déduit, p. 124 : il se dépalatalise en l barré"
+   ],
+   [
+    "ə",
+    "[ə]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "ǫ (avec signe dessous)",
+    "[ɔ]",
+    "valeur supposée, système de Schädel 1908, que je n'ai pas consulté ; distinct de ə"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ]
+  ]
+ },
+ {
+  "rang": 57,
+  "lieu": "Néfiach",
+  "code": "v03",
+  "question": "A posttonique latin (final) est-il devenu [o], [ɔ] ou [u] ? Mots à lire : LUPA, GAVATA, ALTA, BLANCA, BRANCA.",
+  "un": "[o], [ɔ], [u]",
+  "zero": "[a] conservé ou autre timbre : [ə]...",
+  "ou": "Salow 1912, p. 68",
+  "aide": "Neffiach = n° 8, groupe RA. Une forme donnée après la lettre du groupe vaut pour tous ses villages, sauf numéro suivi d'une autre forme. Quand des numéros suivent la lettre, la forme ne vaut que pour eux (« 7—10 » = de 7 à 10). Traduction du titre : « a en finale absolue de mot, en fin de groupe expiratoire, et en finale de mot à l'intérieur d'un groupe expiratoire devant consonne initiale ».",
+  "cle": [
+   [
+    "ə",
+    "[ə]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "ǫ (avec signe dessous)",
+    "[ɔ]",
+    "valeur supposée, système de Schädel 1908, que je n'ai pas consulté ; distinct de ə"
+   ],
+   [
+    "ų (avec signe dessous)",
+    "[u]",
+    "système de Schädel 1908, que je n'ai pas consulté"
+   ],
+   [
+    "petit rond sous la voyelle",
+    "voyelle atone",
+    "p. 10"
+   ],
+   [
+    "b barré",
+    "[β]",
+    "déduit"
+   ],
+   [
+    "l'",
+    "[ʎ]",
+    "déduit, p. 124 : il se dépalatalise en l barré"
+   ]
+  ]
+ },
+ {
+  "rang": 58,
+  "lieu": "Vouilly",
+  "code": "f035",
+  "question": "L s'est-il palatalisé après occlusive ou [f] (*Cl > *Cʎ, quel que soit l'aboutissement ultérieur) ? Mots à lire : plaire, plume.",
+  "un": "palatalisé : [Cʎ], [Cj]...",
+  "zero": "L conservé : [pl]...",
+  "ou": "Guerlin de Guer 1899, p. 55",
+  "aide": "Chercher Vouilly dans les listes des paragraphes 7 à 9. Les notes donnent une seconde forme pour les lieux qui portent un numéro.",
+  "cle": [
+   [
+    "ly",
+    "[ʎ], donc ply = [pʎ]",
+    "« consonne + l + y » pour « consonne + l mouillée », Notation, au début de l'ouvrage"
+   ],
+   [
+    "py",
+    "[pj]",
+    "étape suivante, déduit"
+   ],
+   [
+    "flèche",
+    "provient de",
+    "même endroit"
+   ],
+   [
+    "œ",
+    "[œ]",
+    "valeur française, déduite"
+   ]
+  ]
+ },
+ {
+  "rang": 59,
+  "lieu": "Saint-Pierremont",
+  "code": "f038",
+  "question": "*Cʎ- est-il devenu Cj- (type PLUS > toscan più) ? Mots à lire : plein, plumon, blé, blanc.",
+  "un": "[pj], [bj]",
+  "zero": "[pl] ou [pʎ] conservé",
+  "ou": "Adam 1881, p. 18 et 19",
+  "aide": "L'énoncé est général. Dis dans la seconde question si le lieu y est nommé. Saint-Pierremont fait partie des communes dépouillées par l'auteur.",
+  "cle": [
+   [
+    "pi, bi, fi + voyelle",
+    "[pj], [bj], [fj]",
+    "« consonnes mouillées », p. 19"
+   ],
+   [
+    "ti, di + voyelle",
+    "[tj], [dj]",
+    "« dentales mouillées », p. 22"
+   ],
+   [
+    "ki, gui + voyelle",
+    "[kj], [gj]",
+    "p. 19 et 20"
+   ]
+  ]
+ },
+ {
+  "rang": 60,
+  "lieu": "Modena (Modène)",
+  "code": "f038",
+  "question": "*Cʎ- est-il devenu Cj- (type PLUS > toscan più) ? Mots à lire : PLAGA, pianta, piuma.",
+  "un": "[pj], [bj], [fj]",
+  "zero": "[pl] ou [pʎ] conservé",
+  "ou": "Bertoni 1905, p. 17 et 39",
+  "aide": "Traduction du § 101 : « cl-, gl-, pl-, bl-, fl- ont développé un phonème palatal qui a à son tour remplacé l ». Tout l'ouvrage décrit le parler de Modène.",
+  "cle": [
+   [
+    "j",
+    "[j]",
+    "classé palatale fricative sonore, tableau p. 14 ; valeur déduite"
+   ],
+   [
+    "c', cj",
+    "[tʃ]",
+    "palatale sourde, p. 14 ; valeur déduite"
+   ],
+   [
+    "ä",
+    "voyelle entre [a] et [e], proche de [æ] ou [ɛ]",
+    "§ 1, p. 17"
+   ],
+   [
+    "ọ",
+    "[o] fermé",
+    "échelle des voyelles, p. 13 ; valeur déduite"
+   ]
+  ]
+ }
+]

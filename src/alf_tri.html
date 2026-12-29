@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Tri ALF</title>
+<style>
+:root{--f:#faf8f2;--e:#23201a;--g:#6d675b;--b:#d8d2c3;--a:#1f5f8b}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--e);font:15px/1.4 system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--f);border-bottom:1px solid var(--b);padding:10px 16px}
+h1{font-size:18px;margin:0 0 6px}.l{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:6px 0}
+input,select,button{font:inherit;padding:4px 8px;border:1px solid var(--b);border-radius:5px;background:#fff;color:var(--e)}
+button{cursor:pointer}button:hover{border-color:var(--a)}:focus-visible{outline:2px solid var(--a);outline-offset:1px}
+#val button{font-size:17px;min-width:44px;border-width:2px}#aide{color:var(--g);font-size:13px}
+section{padding:10px 16px;border-bottom:1px solid var(--b)}section h2{font-size:14px;margin:0 0 6px;display:inline-block}
+section h2+button{margin-left:10px}.v{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.f{padding:2px;border:3px solid var(--b);border-radius:6px;background:#fff;text-align:left;width:166px}
+.f img{display:block;width:100%;height:66px;object-fit:cover}.f span{display:block;font-size:12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.f[aria-pressed=true]{border-color:var(--a);box-shadow:0 0 0 2px var(--a)}.f b{font-size:14px}.f.d span{color:#a33a10}
+</style></head><body>
+<header><h1 id="t"></h1>
+<div class="l"><label>Trait <input id="trait" size="14"></label><label>Valeurs, séparées par des espaces <input id="vals" size="26"></label>
+<label>Regrouper par <select id="z"><option value="debut">début de la forme</option><option value="fin">fin de la forme</option><option value="mot">forme entière</option></select></label>
+<label>Aire <select id="aire"><option value="">toute la carte</option><option value="45.7,46.75,0.1,3.95">Croissant et bordures</option><option value="42,46.75,-2,8">moitié sud</option></select></label>
+<label><input type="checkbox" id="reste"> masquer les formes triées</label></div>
+<div class="l"><span id="val"></span><button id="efface">Effacer la valeur</button><button id="exp">Exporter le CSV</button><b id="n" aria-live="polite"></b></div>
+<div id="aide">1. « Tout sélectionner » dans un groupe. 2. Cliquer sur les intrus pour les retirer. 3. Cliquer sur une valeur, ou taper son rang (1 à 9). Enregistré au fur et à mesure dans ce navigateur. En rouge : numéro de point douteux.<br>Notation de l'ALF : c barré = [ʃ], ṣ (point dessous) = [θ], ẓ = [ð], y = [j], ṅ (point dessus) = [ŋ], tilde simple = voyelle nasale, tilde ondulé = demi-nasale, petit caractère = son incomplet. Ø : pas de forme sur l'image (numéro, frontière). Un son manque ? L'ajouter dans « Valeurs ».</div></header>
+<main id="m"></main>
+<script>
+const D=/*DONNEES*/null, $=i=>document.getElementById(i), sel=new Set(); let R={};
+const cle=()=>`alf:${D.carte}:${$('trait').value.trim()}`, id=f=>f.p+'.'+f.k;
+$('t').textContent=`ALF ${D.carte} ${D.titre}`;
+const memo=JSON.parse(localStorage.getItem('alf:'+D.carte)||'{}');
+const PROP=D.formes.some(f=>f.prop); if(PROP){$('z').prepend(new Option('proposition','prop',true,true));if(memo.trait==='c02')memo.trait=memo.vals=''}
+$('trait').value=memo.trait||(PROP?'nasale':'c02'); $('vals').value=memo.vals||(PROP?[...new Set(D.formes.map(f=>f.prop)),'oral+j'].filter(v=>v!=='?').join(' ')+' ?':0)||'k tʃ ʃ ts s θ tθ st f Ø ?';
+function charge(){R=JSON.parse(localStorage.getItem(cle())||'{}');sel.clear();dessine()}
+function visible(f){const a=$('aire').value.split(',').map(Number);return !$('aire').value||(f.lat>=a[0]&&f.lat<=a[1]&&f.lon>=a[2]&&f.lon<=a[3])}
+function compte(){const v=D.formes.filter(visible);$('n').textContent=`${v.filter(f=>R[id(f)]).length} / ${v.length} formes triées, ${sel.size} sélectionnées`}
+function marque(b,f){b.setAttribute('aria-pressed',sel.has(id(f)));b.querySelector('b').textContent=R[id(f)]?`[${R[id(f)]}] `:''}
+function boutons(){$('val').replaceChildren(...$('vals').value.split(/\s+/).filter(Boolean).map(v=>{const b=document.createElement('button');b.textContent=v;b.onclick=()=>pose(v);return b}))}
+function dessine(){const G={};for(const f of D.formes)if(visible(f)&&!($('reste').checked&&R[id(f)]))(G[$('z').value==='prop'?(f.verif?'à vérifier':f.prop):f[$('z').value]]??=[]).push(f);
+ const enProp=$('z').value==='prop'; if(enProp)Object.values(G).forEach(g=>g.sort((a,b)=>a.ecart-b.ecart));
+ $('m').replaceChildren(...Object.entries(G).sort((a,b)=>(b[0]==='à vérifier')-(a[0]==='à vérifier')||b[1].length-a[1].length).map(([nom,g],i)=>{const s=document.createElement('section'),h=document.createElement('h2'),t=document.createElement('button'),v=document.createElement('div');
+ h.textContent=`${enProp?nom:'Groupe '+(i+1)}, ${g.length} forme${g.length>1?'s':''}`;t.textContent='Tout sélectionner';v.className='v';
+ const c=g.map(f=>{const b=document.createElement('button'),m=new Image,x=document.createElement('span'),r=document.createElement('b');b.className='f'+(f.doute?' d':'');b.title=`${f.p} ${f.nom}, ${f.date}`;m.src='data:image/png;base64,'+f.img;m.alt=`forme au point ${f.p}`;m.loading='lazy';
+  x.append(r,(enProp&&f.verif?`${f.prop} ? `:'')+`${f.p} ${f.nom}`);b.append(m,x);marque(b,f);b.onclick=()=>{sel.has(id(f))?sel.delete(id(f)):sel.add(id(f));marque(b,f);compte()};return b});
+ t.onclick=()=>{const tout=g.every(f=>sel.has(id(f)));g.forEach((f,j)=>{tout?sel.delete(id(f)):sel.add(id(f));marque(c[j],f)});compte()};v.append(...c);s.append(h,t);
+ if(enProp){const b=document.createElement('button');b.textContent='Valider le groupe, sauf la sélection';b.onclick=()=>{for(const f of g)if(!sel.has(id(f))&&!R[id(f)])R[id(f)]=f.prop;garde()};s.append(b)}
+ s.append(v);return s}));compte()}
+function garde(){localStorage.setItem(cle(),JSON.stringify(R));const y=scrollY;dessine();scrollTo(0,y)}
+function pose(v){for(const i of sel)v?R[i]=v:delete R[i];sel.clear();garde()}
+function regle(){localStorage.setItem('alf:'+D.carte,JSON.stringify({trait:$('trait').value.trim(),vals:$('vals').value}));boutons();charge()}
+$('trait').onchange=$('vals').onchange=regle;$('z').onchange=$('reste').onchange=dessine;$('aire').onchange=()=>{sel.clear();dessine()};$('efface').onclick=()=>pose('');
+onkeydown=e=>{if(!/INPUT|SELECT/.test(e.target.tagName)&&/^[1-9]$/.test(e.key))$('val').children[e.key-1]?.click()};
+$('exp').onclick=()=>{const q=x=>`"${String(x).replaceAll('"','""')}"`,l=[['source','carte','titre','point','lieu','lat','lon','date_enquete','rang_forme','trait','valeur','numero_douteux'],...D.formes.filter(f=>R[id(f)]).map(f=>['ALF',D.carte,D.titre,f.p,f.nom,f.lat,f.lon,f.date,f.k+1,$('trait').value.trim(),R[id(f)],f.doute])];
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+l.map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv'}));a.download=`alf_${D.carte}_${$('trait').value.trim()}.csv`;a.click()};
+if(PROP)$('aide').prepend('Valeurs déjà proposées : clique sur les erreurs d\'un groupe, puis « Valider le groupe, sauf la sélection », puis donne la bonne valeur aux erreurs. Les moins sûres sont en tête. +n : petit n ou consonne, +v : second élément vocalique nasal, +j : yod. ');
+if(D.manque.length)$('aide').append(` Points sans forme repérée : ${D.manque.join(', ')}.`);
+boutons();charge();
+</script></body></html>
