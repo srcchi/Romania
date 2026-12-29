@@ -18,7 +18,7 @@ Ce projet rassemble des données, lieu par lieu, pour cartographier ce continuum
 
 Travail en cours. Les données sont provisoires.
 
-- **Étape 1, en cours :** ajouter des points. Les traits relevés dans les études de zone comptent 4325 valeurs, pour 829 lieux et 137 traits.
+- **Étape 1, en cours :** ajouter des points. Les traits relevés dans les études de zone comptent 4325 valeurs, pour 830 lieux et 137 traits.
 - **Étape 2, pas commencée :** pondérer les traits, puis calculer les regroupements.
 
 Ces valeurs ne sont pas encore fusionnées avec la matrice de l'étude. La colonne `statut` de `data/brut/etudes_zone.csv` distingue 2302 valeurs confirmées et 2023 valeurs à revoir, qui ne doivent pas être utilisées sans le signaler. « Confirmé » veut dire que le codage proposé a été validé, pas que chaque source a été relue.

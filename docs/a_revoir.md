@@ -88,7 +88,7 @@ Huit cases seulement sont comparables, deux divergent :
 
 ## 4. Homonymes à lever avant la fusion
 Saint-Pardoux, Rochefort, Latour, Chambon, Champs, Beauregard, Neuville, Saint-Hilaire, Saint-Romain, Saint-Clément, Court, Lens, Cambrils, Viure, Molines, Fosse, Celles, Serres, Dombasle, Saint-Remy, Laneuveville, Ménil, Bures, Dampierre, Landes.
-Déjà distingués : Dompierre, Dompierre (Fribourg), Dompierre (Vosges), Roche (Vaud), Saint-Martin (Gers), Saint-Martin (Valais).
+Déjà distingués : Auzat (Puy-de-Dôme) et Auzat (Ariège), point ALF 791, Dompierre, Dompierre (Fribourg), Dompierre (Vosges), Roche (Vaud), Saint-Martin (Gers), Saint-Martin (Valais).
 
 ## 5. Restes des séances précédentes
 - f003 et c10 pour [kj] à 199, 273, 274 et 291. L'est lorrain offre un parallèle : [kj] y est attesté dans *cœur* (Adam 1881, p. 24).
