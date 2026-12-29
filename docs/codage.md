@@ -41,6 +41,7 @@ Une seule page pour toutes les zones. Les fiches de zone (`croissant.md`, `limou
 2. **Nouveaux codes** : a01c, a01d, a10 à a14 (`auvergnat.md`, F et G) ; v, g, k, p, o, i (`autres_zones.md`). Subordonnés : g01 à f022, o01 à f035, i01 à f033.
 3. **Homonymes** : précision entre parenthèses (Dompierre (Fribourg), Roche (Vaud)).
 4. **Variation selon le mot dans un groupe de contextes** : valeur majoritaire, détail en note, sauf si la règle « les deux » s'applique (f038 dans 19 communes du Calvados, `1/0`).
+5. **p01** : -V- intervocalique seulement, B et P latins devenus [v] compris ; V- initial non compté. Validé par Sami avec Gilliéron.
 
 ## Où est quoi
 - `data/brut/etudes_zone.csv` : une ligne par valeur, colonnes lieu, trait, valeur, source avec page, statut, note.

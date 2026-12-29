@@ -40,7 +40,7 @@ Toutes les sources ont été lues en texte numérisé, sans contrôle sur l'imag
 | i04 | Ŏ tonique > [œ], [ø] | [ɔ] | distinct de f093, voir `a_revoir.md` |
 | i05 | CL > [tʃ] | autre | validé par Sami ; f036 à f041 visent PL |
 
-Plusieurs codes n'ont que des 1 (v01, v05, g03 à g06, k09, k10, p01 à p03) : les sources ne signalent que la présence.
+Plusieurs codes n'ont que des 1 (v01, v05, g03 à g06, k09, k10, p02, p03) : les sources ne signalent que la présence.
 
 ## Vivaro-alpin
 172 valeurs, 17 lieux.
@@ -175,7 +175,7 @@ Sources : Griera, *Butlletí de Dialectologia Catalana* VII-X, 1919-1922. **GrOr
 Le ribagorçan garde -N final, -S et C(l) palatalisé. Aucun point aragonais hors de la Franja.
 
 ## Francoprovençal
-289 valeurs, 76 lieux.
+294 valeurs, 76 lieux.
 
 Sources : **TPPSR** Gauchat, Jeanjaquet et Tappolet 1925, 62 points de Suisse romande, une seule colonne lue (CANTATA) ; **Gil81** Gilliéron 1881, Valais.
 
@@ -183,11 +183,11 @@ Sources : **TPPSR** Gauchat, Jeanjaquet et Tappolet 1925, 62 points de Suisse ro
 |---|---|---|
 | f003 | Chevroux, Vaugondry, L'Auberson, Vallorbe, Le Sentier … (62) | – |
 | f042 | Chevroux, Vaugondry, L'Auberson, Vallorbe, Le Sentier … (31) | – |
-| f044 | Isérables, Nendaz, Lourtier, Verbier, Saxon | Saxon |
+| f044 | Isérables, Nendaz, Saxon ; `1/0` : Lourtier, Verbier | Saxon |
 | f064 | Semsales, Montbovon, Arconciel, Avry-sur-Matran, Courtepin … (31) | – |
 | c02a | Chevroux, Vaugondry, L'Auberson, Vallorbe, Le Sentier … (47) | Corcelles, Le Landeron, Savagnier, Noiraigue, La Chaux-du-Milieu … (15) |
 | c02b | Collex, Vernier, Laconnex, Veyrier, Hermance … (6) | Chevroux, Vaugondry, L'Auberson, Vallorbe, Le Sentier … (56) |
-| p01 | Nendaz, Isérables, Hérémence, Vex, Verbier … (6) | – |
+| p01 | Nendaz, Isérables, Hérémence ; `1/0` : Vex, Verbier, Lourtier | Mase, Saint-Martin (Valais), Vernamiège, Évolène, Orsières |
 | p02 | Ayer, Saint-Luc, Chippis, Réchy, Grône … (11) | – |
 | p03 | Ayer, Saint-Luc, Chippis, Réchy, Grône … (18) | – |
 

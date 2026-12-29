@@ -1,8 +1,26 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 4320 lignes : 2259 confirmées, **2061 à revoir**. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 4325 lignes : 2302 confirmées, **2023 à revoir**. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
-**Fiabilité inconnue pour l'instant, lignes confirmées comprises.** Contrôle en cours : 60 lignes au hasard relues à l'aveugle par Sami, sur l'image de la source (`data/brut/controle/`). Pas de fusion ni de nouvelle validation avant le résultat.
+**Contrôle terminé** : 60 lignes au hasard relues à l'aveugle par Sami sur l'image de la source (`data/brut/controle/`), 58 valeurs conservées. Erreur estimée à 3 %, intervalle de confiance à 95 % de 0,4 à 11,5 %. Le contrôle ne mesure ni les oublis ni les extractions automatiques.
+
+## Reprise : ce qu'il reste à faire (état au 29/12/2026)
+
+Règle : Claude propose, Sami confirme avant toute modification de valeur.
+
+**À faire par Claude, dans l'ordre**
+1. Finir l'application rétrospective de `1/0` : Morin 2016 (M16, doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
+2. Dresser la liste des valeurs qui reposent sur une formule collective (Nicolet, « Tal »), à valider avant tout retrait.
+3. Relire ce qui reste de sources entamées : autres traits de Fleischer ; Saxon f044 (Gil81 p. 18) ; Chabrand (Queyras, Villard-Saint-Pancrace).
+4. Relire les 2023 valeurs à revoir, surtout Adam (357), Schädel 1903 (296), TPPSR (248), Dauzat 1938 (229), Guerlin (187). Traits à signe fin à lire sur image, pas dans le texte numérisé.
+5. Recouper Châteauneuf-sur-Isère (f058) avec Bouvier 1976, à récupérer (section 7).
+6. Plus tard : homonymes (section 4), zones vides (section 6), puis fusion dans la matrice. La pondération des traits est l'étape 2, à ne pas anticiper. Les points de transition restent dans l'échantillon, décision de Sami.
+
+**À décider par Sami**
+- Licence du dépôt GitHub, aujourd'hui public et sans licence.
+- Prénoms de Garnier, Morin et Lieutard, manquants dans `BIBLIOGRAPHIE.md`.
+- Copie de sauvegarde hors GitHub des PDF et de `data/brut/controle/extraits/`, exclus du dépôt.
+- Nouveau tirage de contrôle ou non, voir ci-dessous.
 
 ## 1. Décisions à prendre d'abord
 1. **f003 en Italie.** L'étude met f003 = 1 à Milan, Lugano et Bologne, où CA latin reste [k]. Son exemple est *chacun* : elle code sans doute l'emprunt *ciascun*. J'ai codé 0 à Turin, Gênes, Modène, Chiavenna, Portogruaro, etc. À la fusion, les deux codages ne seront pas comparables. Garder notre lecture et le signaler, ou laisser f003 vide en Italie ?
@@ -101,4 +119,5 @@ Appliqué après accord de Sami : Latour-de-France, Maury, Vingrau, Cassagnes, P
 
 - **Calvados, f038, relu sur scan (Gue99 p. 45-67), passé à `1/0` après accord de Sami.** Mots distincts en [Cj] / [Cʎ], formes dites francisées ou influencées exclues : Anctoville 8/15, Brémoy 9/4, Caumont 14/2, Colombières 10/10, Cormolain 13/9, Feuguerolles-sur-Seulles 8/3, Grimbosq 17/3, Livry 9/14, Longraye 6/11, Maisons 4/14, Monfréville 19/2, Orbois 7/3, Rully 2/4, Saint-Denis-Maisoncelles 5/18, Saint-Georges-d'Aunay 9/10, Saint-Martin-des-Besaces 18/12, Torteval 14/7, Tracy-sur-Mer 7/14, Villers-Bocage 2/11. Marges coupées sur le scan (p. 50, 54, 56, 60, 63, 64) : comptes minimaux.
 - **Fleischer, f057 et g05**, relu sur scan et confirmé : aucun `1/0`, 29 valeurs ajoutées, mots cités en note. Ses autres traits ne sont pas relus.
-- **Sources à relire** : Gil81 p01 (6), M16 (doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
+- **Gilliéron 1881**, relu sur scan et appliqué après accord de Sami : p01 `1/0` à Vex, Verbier, Lourtier, 0 ajouté à Mase, Saint-Martin, Vernamiège, Évolène, Orsières (moins sûrs) ; f044 `1/0` à Lourtier et Verbier ; p02 et p03 confirmés. Lecture supposée : les pointillés du tableau p. 22 valent *v* conservé. Planches en couleur non consultées.
+- **Sources à relire** : M16 (doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
