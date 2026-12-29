@@ -126,20 +126,20 @@ Limite nette : f033, f031, k01 à k04 basculent ensemble entre 17 villages catal
 Le reste du languedocien est presque vide.
 
 ## Gascon
-109 valeurs, 56 lieux.
+138 valeurs, 58 lieux.
 
 Sources : **Fl13** Fleischer 1913, tiré des cartes de l'ALF ; **Le80** Lespy 1880, Béarn.
 
 | Trait | 1 | 0 |
 |---|---|---|
 | f022 | Orthez, Bielle, Accous, Aramits, Pau … (12) | – |
-| f057 | Parentis-en-Born, Hostens, Saint-Côme, Aiguillon, Layrac … (22) | Targon, La Teste-de-Buch, Pessac |
+| f057 | Parentis-en-Born, Hostens, Saint-Côme, Aiguillon, Layrac … (31) | Targon, La Teste-de-Buch, Pessac |
 | f058 | Sauveterre-de-Béarn, Oloron-Sainte-Marie, Aas, Artix, Lembeye … (24) | Houeillès, Lombez, Saint-Martin (Gers) |
 | g01 | Bielle, Accous, Aramits, Aas, Bagnères-de-Luchon … (6) | Orthez, Aramits, Pau, Sauveterre-de-Béarn, Artix … (7) |
 | g02 | Gelos | Lembeye, Lescar, Oloron-Sainte-Marie |
 | g03 | Hostens, Parentis-en-Born, Sabres, Mézos, Soustons … (8) | – |
 | g04 | Gavarnie, Bagnères-de-Luchon | – |
-| g05 | Parentis-en-Born, Pouillon, Nay, Riscle, Lannemezan … (8) | – |
+| g05 | Parentis-en-Born, Pouillon, Nay, Riscle, Lannemezan … (28) | – |
 | g06 | Oloron-Sainte-Marie, Cauterets, Lannemezan, Martres-Tolosane, Saint-Gaudens … (10) | – |
 
 Lespy oppose -LL > [tʃ] en montagne (Aspe, Ossau) à [t] en plaine. Les traits généraux du cours de Lieutard ne sont pas localisés, donc pas codés.

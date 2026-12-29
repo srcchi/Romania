@@ -1,6 +1,6 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 4291 lignes : 2197 confirmées, **2094 à revoir**. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 4320 lignes : 2259 confirmées, **2061 à revoir**. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
 **Fiabilité inconnue pour l'instant, lignes confirmées comprises.** Contrôle en cours : 60 lignes au hasard relues à l'aveugle par Sami, sur l'image de la source (`data/brut/controle/`). Pas de fusion ni de nouvelle validation avant le résultat.
 
@@ -100,4 +100,5 @@ Ces sites refusent l'accès automatique, un navigateur suffit. Ordre de priorit�
 Appliqué après accord de Sami : Latour-de-France, Maury, Vingrau, Cassagnes, Périllos (c01a, v03) ; Cubières et Mouthoumet (f014, un mot contre un mot) ; f038 retiré à Audrieu, Bréville, Bucéels, Mathieu, Saint-Contest, Tilly-sur-Seulles (preuve sur CL, GL seulement).
 
 - **Calvados, f038, relu sur scan (Gue99 p. 45-67), passé à `1/0` après accord de Sami.** Mots distincts en [Cj] / [Cʎ], formes dites francisées ou influencées exclues : Anctoville 8/15, Brémoy 9/4, Caumont 14/2, Colombières 10/10, Cormolain 13/9, Feuguerolles-sur-Seulles 8/3, Grimbosq 17/3, Livry 9/14, Longraye 6/11, Maisons 4/14, Monfréville 19/2, Orbois 7/3, Rully 2/4, Saint-Denis-Maisoncelles 5/18, Saint-Georges-d'Aunay 9/10, Saint-Martin-des-Besaces 18/12, Torteval 14/7, Tracy-sur-Mer 7/14, Villers-Bocage 2/11. Marges coupées sur le scan (p. 50, 54, 56, 60, 63, 64) : comptes minimaux.
-- **Sources à relire** : Fl13 f057 (22 lignes) et g05 (8), Gil81 p01 (6), M16 (doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
+- **Fleischer, f057 et g05**, relu sur scan et confirmé : aucun `1/0`, 29 valeurs ajoutées, mots cités en note. Ses autres traits ne sont pas relus.
+- **Sources à relire** : Gil81 p01 (6), M16 (doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
