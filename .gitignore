@@ -5,6 +5,9 @@
 data/brut/alf/images/
 data/brut/controle/extraits/
 
+# Noms de lieux de GeoNames, téléchargés par src/maillage.py
+data/brut/geonames/
+
 # Pages générées, avec images incorporées (src/alf.py, src/controle.py)
 data/produit/alf/*.html
 data/produit/controle/

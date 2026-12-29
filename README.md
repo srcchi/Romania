@@ -56,6 +56,7 @@ Python 3. Seul `alf.py` demande des bibliothèques externes : Pillow et numpy.
 python src/coder_traits.py    # code les traits lisibles dans les textes, régénère data/produit/
 python src/atlas.py           # assemble le tableau complet de l'atlas
 python src/alf.py 0233        # télécharge une carte de l'ALF et prépare sa page de tri
+python src/maillage.py        # mesure le maillage : écart entre points, couverture, trous
 python src/controle.py 51-60  # prépare une page de relecture (extraits de sources requis)
 ```
 
@@ -66,5 +67,6 @@ Les PDF des sources, les images de pages et les cartes numérisées ne sont pas 
 - **Étude et matrice :** Philippe Boula de Mareüil, Marc Evrard, Alexandre François et Antonio Romano (2025), *Computer modelling of innovations relative to Latin in contemporary Romance dialects*, Isogloss 11(3)/8, [DOI 10.5565/rev/isogloss.423](https://doi.org/10.5565/rev/isogloss.423).
 - **Atlas sonore :** [LISN, Université Paris-Saclay](https://atlas.lisn.upsaclay.fr/), sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr). Les textes de l'atlas et les fichiers qui en dérivent restent soumis à cette licence : attribution, pas d'usage commercial, partage à l'identique.
 - **ALF :** Jules Gilliéron et Edmond Edmont, cartes consultées sur [CartoDialect](https://lig-tdcge.imag.fr/cartodialect5/).
+- **GeoNames :** coordonnées utilisées par `maillage.py`, [GeoNames](https://www.geonames.org/), sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Les fichiers sont téléchargés au premier lancement, pas copiés dans le dépôt.
 
 Aucune licence n'est encore fixée pour le reste du dépôt.

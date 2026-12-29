@@ -37,9 +37,10 @@ Périmètre : occitan, gascon et Croissant, francoprovençal et oïl, catalan et
 python src/coder_traits.py   # codage des traits
 python src/atlas.py          # tableau complet de l'atlas
 python src/alf.py 0233       # page de tri d'une carte de l'ALF
+python src/maillage.py       # écart entre points, couverture, homonymes confondus (30 s)
 ```
 
-Python 3 sans dépendance, sauf `alf.py` (Pillow, numpy). `coder_traits.py` valide le codeur sur 7 points de l'étude, puis régénère `data/produit/`. Résultat actuel : 117/122, 25 indécidables. Relancer après toute modification des règles et expliquer chaque nouvel écart.
+Python 3 sans dépendance, sauf `alf.py` (Pillow, numpy). `coder_traits.py` valide le codeur sur 7 points de l'étude, puis régénère `data/produit/`. Résultat actuel : 117/122, 25 indécidables. Relancer après toute modification des règles et expliquer chaque nouvel écart. `maillage.py` cherche chaque lieu dans l'emprise de sa source : ajouter toute nouvelle source à `EMPRISES`.
 
 ## Fichiers
 
