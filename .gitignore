@@ -8,9 +8,24 @@ data/brut/controle/extraits/
 # Noms de lieux de GeoNames, téléchargés par src/maillage.py
 data/brut/geonames/
 
+# Fonds de carte et cartes générées (src/carte.py)
+data/brut/fonds/
+data/produit/cartes/
+
 # Pages générées, avec images incorporées (src/alf.py, src/controle.py)
 data/produit/alf/*.html
 data/produit/controle/
 
+# Texte numérisé, téléchargé par src/papanti.py
+data/brut/papanti/
+
 # Python
 __pycache__/
+
+# Application web : dépendances, version construite, données exportées par src/exporter_web.py
+web/node_modules/
+web/dist/
+web/public/data/
+
+# Corpus oral dialectal, CC BY-NC-ND : textes à ne pas redistribuer (src/cod.py --telecharger)
+data/brut/cod/

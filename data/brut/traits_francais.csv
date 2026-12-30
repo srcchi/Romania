@@ -1,0 +1,130 @@
+id,nom,statut
+f001,"SED « mais » remplacé par MAGIS",proposé par Claude
+f002,"MAGIS « plus » remplacé par PLUS",proposé par Claude
+f004,"SOL « soleil » remplacé par *SOLICLU",proposé par Claude
+f005,"ERA- « être », imparfait, remplacé par STABA- (de STARE)",proposé par Claude
+f006,"OMNIS « chaque » remplacé par *CATASCUNU",proposé par Claude
+f007,"Voyelle prothétique devant *sC initial",proposé par Claude
+f009,"Gorgia toscana",proposé par Claude
+f011,"Chute de *F > *H > zéro",proposé par Claude
+f012,"Diphtongaison de Ĕ, Ŏ toniques",proposé par Claude
+f013,"Diphtongaison métaphonique de Ĕ, Ŏ toniques",proposé par Claude
+f014,"Palatalisation de LL > *ʎ (> [j])",proposé par Claude
+f015,"Palatalisation de L initial > [ʎ]",proposé par Claude
+f016,"ILLE grammaticalisé en article défini",proposé par Claude
+f017,"IPSE grammaticalisé en article défini",proposé par Claude
+f018,"R initial > [R] postérieur",proposé par Claude
+f019,"L > [r] entre voyelles",proposé par Claude
+f020,"Chute de L en coda",proposé par Claude
+f021,"Vélarisation de L en coda",proposé par Claude
+f022,"Cacuminalisation de -ELLU(M) > -eth",proposé par Claude
+f023,"Vocalisation de -ELLU(M) > *-ɛaw",proposé par Claude
+f024,"-ELLU > -ea, -ia",proposé par Claude
+f025,"-ELLU > -e",proposé par Claude
+f026,"-ELLU > -(i)o",proposé par Claude
+f027,"-ICLU > *-Vʎ",proposé par Claude
+f028,"-ICLU > *-Vʎ > -ɛ",proposé par Claude
+f029,"-ICLU > *-Vʎ > -ɛw",proposé par Claude
+f030,"-ICLU > *-Vʎ > -ɛw > -o",proposé par Claude
+f031,"Délabialisation de QUA- > *ka-",proposé par Claude
+f032,"Palatalisation de *TI, CI, CE > [ʃ]",proposé par Claude
+f034,"Rhotacisme de L > [r] après consonne",proposé par Claude
+f035,"Palatalisation après obstruante, *Cl > *Cʎ",proposé par Claude
+f036,"*Cʎ- > ʎ-",proposé par Claude
+f037,"*Cʎ- > j-",proposé par Claude
+f038,"*Cʎ- > Cj-",proposé par Claude
+f039,"*Cʎ- > kj-",proposé par Claude
+f040,"*Cʎ- > tʃ-",proposé par Claude
+f041,"*Cʎ- > ʃ-",proposé par Claude
+f042,"Chute de -R à l'infinitif du 1er groupe",proposé par Claude
+f043,"Chute de R intervocalique",proposé par Claude
+f044,"Chute de L intervocalique",proposé par Claude
+f045,"F > p dans SUFFLARE",proposé par Claude
+f046,"O prétonique > [u]",proposé par Claude
+f047,"TOTA > /tut(t)(a)/",proposé par Claude
+f048,"Cacuminalisation de LL > [ɖɖ]",proposé par Claude
+f049,"Décacuminalisation, ɖɖ > d(d)",proposé par Claude
+f050,"Cristianu « homme » (pour « voyageur »)",proposé par Claude
+f052,"P > *b > v",proposé par Claude
+f054,"Affaiblissement des occlusives sourdes entre mots",proposé par Claude
+f055,"DIE(M) « jour » remplacé par *diurnu(m)",proposé par Claude
+f060,"*çt, *jt > [tʃ]",proposé par Claude
+f061,"CT, PT > *tt",proposé par Claude
+f062,"Chute de *t latin final posttonique",proposé par Claude
+f063,"Chute de *t roman final en syllabe tonique",proposé par Claude
+f064,"Chute de T intervocalique posttonique",proposé par Claude
+f065,"E > *oi",proposé par Claude
+f067,"/wɛ/ > [wa]",proposé par Claude
+f068,"GU > /ɡ/ et non /ɡw/",proposé par Claude
+f069,"Aboutissements divers de ET (POSTIU(S), etc.)",proposé par Claude
+f070,"*ecce > *accu (démonstratifs)",proposé par Claude
+f071,"IN > *intus « dans »",proposé par Claude
+f072,"IN > *de intus « dans »",proposé par Claude
+f073,"LAXĀRE > dexāre « laisser »",proposé par Claude
+f074,"Chute de la consonne dans les imparfaits en -ABA- (1er groupe)",proposé par Claude
+f075,"Chute de la consonne dans les imparfaits en -EBA- (2e groupe)",proposé par Claude
+f076,"Fusion des imparfaits, -E(B)A- généralisé au 1er groupe",proposé par Claude
+f077,"3pl de l'imparfait en -int",proposé par Claude
+f079,"3sg du prétérit généralisée en -a",proposé par Claude
+f080,"3sg du prétérit généralisée en -i(t)",proposé par Claude
+f081,"3sg du prétérit en -è(c)",proposé par Claude
+f082,"VISU > *vistu",proposé par Claude
+f083,"VISU > *vedutu",proposé par Claude
+f084,"DEBITU > *debutu « dû »",proposé par Claude
+f085,"Récit au passé composé",proposé par Claude
+f086,"FACERE > *fa(g)ere",proposé par Claude
+f087,"Cas sujet dans les formes du type viatjaire",proposé par Claude
+f089,"Chute de -E final à l'infinitif",proposé par Claude
+f090,"Apocope de E dans -ITATE(M)",proposé par Claude
+f091,"Double négation",proposé par Claude
+f092,"Métaphonie conditionnée et recul de l'accent",proposé par Claude
+f093,"Antériorisation de Ŏ tonique",proposé par Claude
+f094,"CUM > *APUD > (d)amb « avec »",proposé par Claude
+f095,"CUM > *APUD HOQUE > avec",proposé par Claude
+f097,"Possessif SUUM > *soN",proposé par Claude
+f098,"Possessif SUUM > *se(u)",proposé par Claude
+f099,"Possessif SUUM > *so(u)",proposé par Claude
+f100,"Possessif SUUM > sa",proposé par Claude
+f101,"Déterminant devant le possessif",proposé par Claude
+f102,"Pronom SE > si",proposé par Claude
+f103,"Fusion des cas nominaux",proposé par Claude
+f104,"MANTELLU(M), CAPPA(M), etc. > paletot",proposé par Claude
+f105,"*COMINITIARE > *cominciare, començar, etc.",proposé par Claude
+f106,"Épenthèse de /t/ dans *-sre (> *stre)",proposé par Claude
+f107,"G > /dʒ/ > /h/",proposé par Claude
+f109,"Participe passé du 1er groupe en /E/ tonique final",proposé par Claude
+f110,"PEREGRINU > pe(l)egrinu( )",proposé par Claude
+f111,"Chute de la latérale dans l'article défini, *lo > /o/, *la > /a/",proposé par Claude
+f112,"Diphtongaison de /e/ dans ERAT",proposé par Claude
+f113,"Relatif du type le sien qui « celui qui »",proposé par Claude
+f114,"Voyelles toniques *á > ɛw, *ó > ɔw, *í > əj",proposé par Claude
+f115,"Voisement des occlusives sourdes après nasale, NT > nd, MB > mb, etc.",proposé par Claude
+f116,"Assimilation des occlusives voisées après nasale, ND > nn, MB > mm, etc.",proposé par Claude
+f117,"Indéfini UNA(M) > uma « une »",proposé par Claude
+f118,"Palatalisation de S en coda (> [ʃ])",proposé par Claude
+f119,"Auxiliaire HABERE > *tenere",proposé par Claude
+f120,"PRIMU(M) « premier » remplacé par *primariu(m)",proposé par Claude
+f121,"Redoublement phonosyntaxique (gémination)",proposé par Claude
+f122,"Épenthèse vocalique après *-nt final de 3pl",proposé par Claude
+f123,"ILLORUM > pronom de 3pl",proposé par Claude
+f124,"d'assent pour exprimer l'accord",proposé par Claude
+f125,"Métathèse V-r dans la première syllabe de RECOGNOSCERE",proposé par Claude
+f126,"D > r",proposé par Claude
+f127,"Formation de groupes consonantiques complexes",proposé par Claude
+f128,"COGNOSCERE > conoscere « connaître »",proposé par Claude
+f129,"Aphérèse de l'article indéfini",proposé par Claude
+f130,"IN- > en-",proposé par Claude
+f131,"EN > /ã/",proposé par Claude
+f132,"Conjonction ET > /i/",proposé par Claude
+f133,"Épenthèse nasale au prétérit de MITTERE « mettre »",proposé par Claude
+f134,"L + yod > /x/",proposé par Claude
+f135,"k > θ devant i, e",proposé par Claude
+f136,"k > θ devant a",proposé par Claude
+f137,"Possessif singulier épicène",proposé par Claude
+f138,"Épenthèse dans HOMINEM > hombre « homme »",proposé par Claude
+f139,"A > [i] après palatale",proposé par Claude
+f140,"V2, verbe en deuxième position",proposé par Claude
+f141,"Redoublement du sujet par un pronom proclitique",proposé par Claude
+f142,"RT, LD, SC, St(R) > fricative latérale",proposé par Claude
+f143,"Métathèse dans SUFFLARE > *solvar > survar",proposé par Claude
+f144,"Palatalisation de CE /ke/ > /kje/ > …",proposé par Claude

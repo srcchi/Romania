@@ -26,21 +26,34 @@ Périmètre : occitan, gascon et Croissant, francoprovençal et oïl, catalan et
 
 - Nasale finale (validé) : f058, puis c09a voyelle nasalisée, puis c09b consonne effacée et c09c nasale pleine. c10 = palatalisation secondaire de /k/ (picard), distincte de f003.
 
+- Pas de déduction par zone (30/12/2026) : ne pas affecter à un point les traits connus de son aire. En revanche, relever dans un texte localisé les traits non commentés par l'auteur est admis, avec validation par lot HTML.
+
 - Priorité (28/12/2026) : bibliographie des autres zones d'abord. L'ALF vient après, sur quelques cartes ciblées. La notation brute de l'ALF est illisible pour Sami : ne plus lui faire trier de formes, lui soumettre des lectures en API. Carte 0823 MATIN mise de côté, lectures non confirmées, à ne pas fusionner.
 - Zones plus fines que les grands dialectes, demandé par Sami. Ce sont des lots de lecture, jamais des valeurs à coder ni des groupes posés d'avance.
 
-**À trancher avec Sami :** f003 et c10 pour [kj] à 199, 273, 274 et 291, source à trouver (`docs/croissant.md`, F). Imparfait d'Éguzon laissé vide.
+**[kj] (validé le 30/12/2026) :** 273, 274 comme 282, 294, 295, f003 = 0 et c10 = 1 ; 199, 291, f003 = 1. Imparfait d'Éguzon laissé vide.
 
 ## Commande
 
 ```
 python src/coder_traits.py   # codage des traits
 python src/atlas.py          # tableau complet de l'atlas
+python src/tppsr.py          # Suisse romande, 35 traits (--formes, --ecrire)
+python src/verbaalpina.py    # arc alpin, 6 atlas en API, 45 traits (--formes, --ecrire : remplace ses propres lignes à revoir)
+python src/negation.py       # négation postverbale f091, ALF et AIS (--ecrire)
+python src/alpi.py           # Galice, Portugal, nord-ouest de l'Espagne, 11 traits (--formes, --ecrire)
+python src/ais.py            # cartes de l'AIS lues sur NavigAIS, data/brut/ais/ (Sardaigne, sud de l'Italie, Sicile, --ecrire)
+python src/cod.py            # domaine catalan et Baléares, Corpus oral dialectal, 22 traits (--mots, --ecrire, 1 min 20)
+python src/papanti.py        # Italie, conte de 1875, 17 traits (--formes, --ecrire)
 python src/alf.py 0233       # page de tri d'une carte de l'ALF
 python src/maillage.py       # écart entre points, couverture, homonymes confondus (30 s)
+python src/carte.py romania  # 16 grandes isoglosses et page d'ensemble romania.html (50 s)
+python src/exporter_web.py   # données de l'application web, à relancer après tout changement de données (2 min 30, ou un trait : f003)
+cd web; npm run dev          # application web : cartes, filtres, comparaison étude / corpus (première fois : npm install)
+python src/carte.py f003     # f003:0250 pour un seul mot de l'ALF ; carte d'un trait, points et isoglosse calculée
 ```
 
-Python 3 sans dépendance, sauf `alf.py` (Pillow, numpy). `coder_traits.py` valide le codeur sur 7 points de l'étude, puis régénère `data/produit/`. Résultat actuel : 117/122, 25 indécidables. Relancer après toute modification des règles et expliquer chaque nouvel écart. `maillage.py` cherche chaque lieu dans l'emprise de sa source : ajouter toute nouvelle source à `EMPRISES`.
+Python 3 sans dépendance, sauf `alf.py` (Pillow, numpy), `carte.py` et `maillage.py` (numpy). `coder_traits.py` valide le codeur sur 7 points de l'étude, puis régénère `data/produit/`. Résultat actuel : 117/122, 25 indécidables. Relancer après toute modification des règles et expliquer chaque nouvel écart. `maillage.py` cherche chaque lieu dans l'emprise de sa source : ajouter toute nouvelle source à `EMPRISES`. Index GeoNames en cache (`data/brut/geonames/index_*.pickle`), à supprimer si les .zip changent.
 
 ## Fichiers
 
@@ -52,9 +65,15 @@ Python 3 sans dépendance, sauf `alf.py` (Pillow, numpy). `coder_traits.py` vali
   - `matrice_enrichie.csv` : étude + nouveaux points
   - `atlas_points.csv` : tout l'atlas, une ligne par texte. `perimetre` = tri large du périmètre, `motif` = raison de l'exclusion, `affiche=0` = entrée masquée sur le site, `lieu` = clé de dédoublonnage
   - `traits.csv` : les 145 traits, s'ils varient en oc, s'ils sont codables par le texte
-- `data/brut/etudes_zone.csv` : traits attestés au point dans les études de zone. Valeurs 1, 0 ou `1/0` = « les deux » (règle et seuil de deux mots dans `docs/codage.md`, validés le 29/12/2026, application rétrospective en cours, voir `docs/a_revoir.md`). Colonne `statut` : « confirmé par Sami » (2302 lignes) ou « proposé par Claude, à revoir » (2023). Ne pas utiliser les secondes sans le dire. Pas encore fusionné dans la matrice
+- `data/brut/etudes_zone.csv` : traits attestés au point dans les études de zone. Valeurs 1, 0 ou `1/0` = « les deux » (règle et seuil de deux mots dans `docs/codage.md`, validés le 29/12/2026, application rétrospective en cours, voir `docs/a_revoir.md`). Colonne `statut` : « confirmé par Sami » (2606 lignes) ou « proposé par Claude, à revoir » (25465). Ne pas utiliser les secondes sans le dire. Pas encore fusionné dans la matrice
 - `data/brut/alf/` : listes des cartes et des points, `gabarit.csv` (position des numéros), images en cache. `data/produit/alf/<carte>.html` : page de tri
-- `data/brut/controle/` : relecture à l'aveugle par Sami. `tirage.csv` = 60 lignes tirées au hasard dans tout `etudes_zone.csv`, validées ou non (graine 20261229, ne pas refaire le tirage ; contient les valeurs codées). `cas_<lot>.json` et `extraits/` = questions et images. `python src/controle.py <lot>` produit `data/produit/controle/relecture_<lot>.html`, sans les valeurs. Lot `_bis` (clé `choix`) = cas déjà relus à trancher, avec l'avis de Claude. Clé `cle` = tableau des signes non API, avec la page où l'auteur les définit : obligatoire pour chaque cas. Lots 01-10, 01-10_bis et 11-20 relus et tranchés, 21-30 relus et tranchés, 31-40 relus et tranchés, 41-50 relus et tranchés, 51-60 relus et tranchés. « Confirmé par Sami » = tableau validé, pas source relue
+- `data/brut/controle/` : relecture à l'aveugle par Sami. `tirage.csv` = 60 lignes tirées au hasard dans tout `etudes_zone.csv`, validées ou non (graine 20261229, ne pas refaire le tirage ; contient les valeurs codées). `cas_<lot>.json` et `extraits/` = questions et images. `python src/controle.py <lot>` produit `data/produit/controle/relecture_<lot>.html`, sans les valeurs. Lot `_bis` (clé `choix`) = cas déjà relus à trancher, avec l'avis de Claude. Clé `cle` = tableau des signes non API, avec la page où l'auteur les définit : obligatoire pour chaque cas. Lots 01-10, 01-10_bis et 11-20 relus et tranchés, 21-30 relus et tranchés, 31-40 relus et tranchés, 41-50 relus et tranchés, 51-60 relus et tranchés. Lots de décisions 61-82, 83-87, 88-92 et 93-106 (et leurs `_bis`) répondus et appliqués. Lot 125-140 (CA latin) et complément 141-143 appliqués. Lot 107-124 (textes de Chabrand) : export attendu. Lot 144-163 (Papanti, à l'aveugle) : export attendu, valeurs codées dans `tirage_papanti.csv`. Lot 164-183 (atlas VerbaAlpina, à l'aveugle) : export attendu, valeurs dans `tirage_verbaalpina.csv`. Ne pas montrer ces valeurs à Sami avant. Lot 184-185 (définition de f091, trait « ne maintenu ») lot 186-197 (12 cartes sardes de l'AIS), lot 198-212 (sud et Sicile, 15 cartes) et lot 213-216 (Palerme, San Fratello, Alghero, article salat de l'Empordà) : exports attendus. Une lecture corrigée se change dans `data/brut/ais/sardaigne.csv` ou `sud.csv`, puis relancer `ais.py --ecrire`. **Les exports de Sami arrivent dans `data/produit/controle/relecture_<lot>.csv`**, à copier dans `data/brut/controle/`. Toute décision demandée à Sami passe par un lot HTML de ce type, page de la source sous les yeux. « Confirmé par Sami » = tableau validé, pas source relue
+- `data/produit/cartes/<trait>.html` : une carte par trait (`src/carte.py`), trois couleurs pour 0, `1/0`, 1. L'isoglosse est interpolée entre points (pleine à moins de 30 km des deux camps, tirets jusqu'à 90 km, tirets fins jusqu'à 250 km) : illustration, jamais une source de valeurs. Montre aussi l'ALF (`*_relecture.csv`, `lecteur` = Claude si non validé, `1/0` si les mots divergent) et `data/brut/atlas_lus.csv` (formes lues dans les textes de l'atlas, validées). Hors git
+- `web/` : application React et Vite (MapLibre). Lit `web/public/data/`, produit par `src/exporter_web.py` et hors git. Règle de comparaison étude / corpus dans `web/src/comparer.js` (`npm test`). Masque les valeurs des lots à l'aveugle tant que l'export de Sami n'est pas arrivé
+- `data/brut/traits_francais.csv` : intitulés français des traits de l'étude pour l'application, proposés par Claude. Lot `intitules` (`relecture_intitules.html`) : export attendu. Une fois validé, vider `statut`, l'application retire alors la mention « à valider »
+- `data/brut/traits_ajoutes.csv` : nom et parent des traits ajoutés, recopiés de `docs/` par Claude. À compléter à chaque nouveau code, sinon l'export web s'arrête
+- `data/brut/lieux_ajoutes.csv` : généré par `verbaalpina.py`, `negation.py` et `alpi.py`, chacun gardant les lieux des autres, coordonnées des points d'atlas nommés « localité, AIS 144 » parce que GeoNames ne les donne pas sans ambiguïté
+- `data/brut/cod/` : textes du Corpus oral dialectal, CC BY-NC-ND, hors git, à ne pas redistribuer. `python src/cod.py --telecharger` les reprend
 - `docs/codage.md` : toutes les conventions de codage, validées par Sami le 29/12/2026. À lire avant de coder, à compléter à chaque nouveau choix
 - `docs/bibliographie.md` : sources consultées et à lire.
 - `BIBLIOGRAPHIE.md` : références complètes, clé des abréviations de la colonne `source`. À compléter à chaque nouvelle source codée

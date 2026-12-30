@@ -1,0 +1,84 @@
+id,nom,parent
+a01,"-L- intervocalique vélarisé (pala > pava)",
+a01b,"-L- vélarisé, aboutissement [w]",a01
+a01c,"-L- vélarisé, aboutissement [g] (paga)",a01
+a01d,"-L- vélarisé, aboutissement [ʁ] (para)",a01
+a01e,"-L- vélarisé, aboutissement [rl]",a01
+a02,"-R- intervocalique affaibli, entre [r] et [z]",
+a03,"K, G palatalisés devant [y] (agulha)",
+a04,"F, V palatalisés devant [i] (vi, fi)",
+a04b,"F, V palatalisés, aboutissement sifflant [fs], [vz]",a04
+a05,"S > [ʃ] devant [y] (susar)",
+a06,"-SCA > chuintante simple (mosca), si f008 = 0",f008
+a07,"-D- intervocalique > [z], sur SUDARE (susar)",
+a08,"A tonique libre > [o]",
+a09,"A tonique libre > [ɛ] (tombada)",
+a10,"P, B palatalisés devant [i] (pi)",
+a10b,"P, B palatalisés, aboutissement [ps], [bz]",a10
+a11,"S > [r] devant n, d (almorna, cordura)",
+a12,"-L final > [r]",
+a13,"E fermé > [i]",
+a14,"-V- > [g]",
+c01a,"A posttonique > [ə], ou au-delà",
+c01b,"A posttonique, [ə] > zéro",c01a
+c02a,"CA latin, avancée [tʃ] > [ts]",f003
+c02b,"CA latin, désaffrication ([tʃ] > [ʃ], [ts] > [s])",f003
+c03,"Oxytonie à la 3pl (type [ʃɑ̃ˈtɑ̃])",
+c04,"AL tonique > [o] (jau, sausse)",
+c05,"Pluriels sensibles",
+c06,"« moi » tonique [mɛ̃]",
+c07,"Genre distingué à l'article défini pluriel",
+c08,"-ELLU > [-aj]",
+c09a,"Nasale finale, voyelle nasalisée",f058
+c09b,"Nasale finale, consonne effacée",f058
+c09c,"Nasale finale, nasale pleine (demi-nasale = 0)",f058
+c10,"Palatalisation secondaire de /k/",
+g01,"-LL final > [tʃ]",f022
+g02,"J, G initial > [j]",
+g03,"E fermé tonique > [œ], [ø] ou [ə]",
+g04,"que énonciatif",
+g05,"Prothèse arr-",
+g06,"Article era(s), et",
+i01,"U > [i]",f033
+i02,"-N- intervocalique > [ŋ] ou [ŋn]",
+i03,"E fermé libre > [ej]",
+i04,"Ŏ tonique > [œ], [ø]",
+i05,"CL > [tʃ]",
+k01,"AU > [o]",
+k02,"A + yod > [ɛ] (fet)",
+k03,"Ĕ, Ŏ + palatale > [i], [u] (sis)",
+k04,"-D- > [z]",
+k05,"A posttonique > [ɛ] ou [e]",
+k06,"-AS > -is, -es",
+k07,"-CL-, -LI- : [ʎ] > [j]",
+k08,"[z] intervocalique > [s]",
+k09,"J, G initial > [tʃ]",
+k10,"-RN > [rt]",
+k11,"O fermé tonique > [u]",
+l01,"A nasal > [õ] (orgen, plontado)",
+l02,"A bref prétonique > [ɔ] ou [o] (comorado)",
+l03,"A long tonique > [ɛː], [æː], infinitifs en -ar",
+l04,"-ES > [ej] (tenes > tenei)",
+l05,"-L final vocalisé en [w]",
+l06,"-IL- > [jal] (fial, cial)",
+l07,"T, D palatalisés devant [i] et [y]",
+l08,"S, Z > [ʃ], [ʒ] devant i, u + voyelle",
+l08b,"S, Z > [ʃ], [ʒ] hors de ce contexte",l08
+l09,"-LH final > [j] (janouei)",
+l10,"Prétérit des verbes en -ir élargi en -gu- (finigué)",
+l11,"Prétérit en -t- au lieu de -r- (beguetem)",
+l12,"3pl en [-u] au lieu de -en, -an",
+l13,"« nous sommes » soum",
+l14,"Aphérèse systématique de A- initial atone (gulho, veno)",
+l15,"AI tonique > [ej] (aiga)",
+o01,"CL, GL > [tj], [dj]",f035
+o02,"S, X, -RS- palatalisés > [χ], [x] ou [h]",
+p01,"Chute de -V-",
+p02,"Consonne finale conservée ou [k] parasite",
+p03,"Article défini à deux cas",
+v01,"-ELLU > [-ek] (Die)",
+v02,"-S final du pluriel conservé",
+v03,"A posttonique > [o], [ɔ] ou [u]",
+v04,"AN > [en]",
+v05,"-N- intervocalique > [r]",
+v06,"-TR- > [r] (père [par])",
