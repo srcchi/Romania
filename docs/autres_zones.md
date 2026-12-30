@@ -255,7 +255,14 @@ Sources : **Gue99** Guerlin de Guer 1899, Calvados, groupes consonne + L ; **Ad8
 
 Calvados : listes de communes extraites automatiquement du texte. f038 donne la valeur majoritaire entre les cinq groupes, le détail est en note. f003 repose sur *cloche* et f032 sur *glace*, un seul mot chacun.
 Lorraine : trois aires pour CL et GL, [kj] à l'est, mélange au centre, [tj] à l'ouest. La palatalisation secondaire de /k/ (c10) touche le Saintois et le Lunévillois, donc pas seulement le picard.
-Picard, champenois, bourguignon, franc-comtois et ouest : rien. Bruneau (Ardennes, 93 villages) est sondé, pas exploité.
+Bruneau (Ardennes, 93 villages) est sondé, pas exploité.
+
+### Atlas sonore, tout le domaine d'oïl (30/12/2026, à revoir)
+
+`src/atlas_oil.py` : 179 lieux nommés « X, atlas sonore », 2291 valeurs, 23 traits, lus dans les textes de la fable. Un seul texte court par lieu, donc souvent un seul mot par trait.
+
+- Graphie des locuteurs : seuls les mots dont l'écriture dit la prononciation sont comptés. « vent, moment » écrits à la française ne comptent pas pour f131.
+- Contrôle sur 17 points de l'étude : 204 accords, 14 écarts (Vireux-Molhain f008, f012, f023 ; Mouzaive f008, f131 ; Liège f024, f025, f133 ; Athée f124, f133 ; Dour et Labaroche f125 ; Saint-Pardoux f008 ; Banvillars f032). Les règles ont été écrites en voyant ces textes, l'accord est donc optimiste.
 
 ## Italie du Nord
 348 valeurs, 62 lieux.
@@ -442,6 +449,23 @@ Codage automatique (`src/verbaalpina.py`) sur les formes en API de VerbaAlpina. 
 - Non codés : f057 et f046 sur *abandonar* (mot savant), LL sur *callar* (étymon grec, L simple au Portugal), « se tío » d'Estrémadure (*seu* ou *su* affaibli), S aspiré pour f008 et f118.
 - 23 points sans place sûre (absents de GeoNames ou homonymes dans la même province) : codés, absents des cartes. Liste affichée par le script.
 - Écart avec l'étude : f099 vaut 0 ([su]) à deux points à 25 et 29 km d'Oviedo, codé 1.
+
+### Krüger 1914, Estrémadure et ouest de Zamora (30/12/2026, à revoir)
+
+`src/krueger.py` : 44 villages, 675 valeurs, 20 traits, enquêtes de 1912. Formes extraites du texte numérisé, signes parfois mal reconnus.
+
+- Contrôle avec l'ALPI à moins de 12 km : 63 accords, aucun écart.
+- Zarza près de Mérida (n° 20) écartée, non identifiée.
+- f008 : -S final tombé compté 1, [s] compté 0, [h] non compté (lot 229-242).
+
+### Leite de Vasconcellos et *Revista Lusitana*, Portugal et frontière (30/12/2026, à revoir)
+
+36 lieux, 221 valeurs saisies à la main, avec volume et pages. Enquêtes de 1880 à 1910 environ, souvent un seul informateur ; San Martín de Trevejo est plus tardif (volume XXVI).
+
+- Contrôle avec l'ALPI à moins de 18 km : 50 accords, 4 écarts. f098 à Ligares et San Martín de Trevejo contre des villages voisins d'Espagne, f118 à Parada do Monte contre Paderne, f046 à Hermisende contre Padornelo.
+- f033 = 1 à Portalegre, Castelo de Vide, Vila do Bispo, Aldeia de Santa Margarida et Arrifes (Açores) ; 0 à Avis et Vimioso. Leite et Gonçalves Viana entendent un « u français » à Arrifes, un son plus proche de [ʉ] ailleurs (lot 229-242).
+- f012 = 1 à Rio de Onor et Guadramil, comme le léonais.
+- Non codé : « Terra de Miranda » et Maragatería, descriptions d'aire ; Rio Frio, Valpaços, Murça, Penedono, Vila Real, lus seulement.
 
 ## Sardaigne, AIS (30/12/2026, à revoir)
 

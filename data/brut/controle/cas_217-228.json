@@ -1,0 +1,530 @@
+[
+ {
+  "rang": 217,
+  "lieu": "Amiens",
+  "code": "17 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:28, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nEche vint d'froèdure é pis ch'solé i s'accreutchoaite, èque chatchun i promettoait qu'ch'étoait li ch'pus fort, pis à un momint vlo qu'i voèyte un voèyageu qu'i s'avinche, intorsillé dins un long mintieu. I se sont intindus qu'èchti qu'arrivroait èl preume à foaire inlver sin mantieu à ch'voèyageu, a sro chtilo qu'o diroait qu'ch'est ch'pus fort. Adonc èche vint d'froèdure il o cminché à souffler tout ch'qu'i povoait, mais à plus qu'a souffloait, à plus qu'éch voèyageu i serroait ch'mantieu autour éde li, pis à l'fin des fins, èche vint il o ernonché à li foaire inlver. A ch'momint lo ch'solé il o cminché à pérouaite pis après un momint èche voèyageu l'étoait rékeufé, pis il o inlvé sin mantieu. A foait qu'èche vint d'froèdure il o té forché d'erconnoaite qu'èche solé l'étoait ch'pu fort des deux.\n\nMES VALEURS\nf002 = 1 : plus : pus, plus (MAGIS « plus » remplacé par PLUS)\nf003 = 0 : chauffer : keufé (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : étoait ; S devant T dans « était » (Deletion of S in codas)\nf012 = 0 : fort : fort ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf023 = 1 : manteau : mantieu (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : mantieu (-ELLU > -ea, -ia)\nf025 = 0 : manteau : mantieu (-ELLU > -e)\nf032 = 1 : commencer : cminché; renoncer : ernonché (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : souffler, souffloait (F > p dans SUFFLARE)\nf074 = 1 : souffler : souffloait; serrer : serroait (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : souffler : souffloait; serrer : serroait ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf097 = 1 : son : sin ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : sin ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 0 : celui qui : chtilo (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : preume (PRIMU(M) « premier » remplacé par *primariu(m))\nf125 = 1 : reconnaître : erconnoaite (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf131 = 0 : moment : momint; vent : èche vint ; graphies « vent, moment » non comptées, calquées sur le français (EN > /ã/)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 218,
+  "lieu": "Valenciennes",
+  "code": "20 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:47, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nL'bise et pis l'solel, i s'disputotent. I s'capougnottent. Chacun, i-assurot qu'i-étot l'pus fort, quand i z'ont vu un voïageur qui avinchot, inv'loppé dins sin mantiau. I sont quéus d'accord que ch'ti qu'i arriverot l'premier à i faire inl'ver s'mantiau au voïageur, i s'rot ravisé comme el'pus fort. Adès, l'bise, alle s'a mis à souffler d'toutes ses forches, mais pus alle choufflot, pus l'voïageur, i serrot sin mantiau autour ed'li, et, à la fin, l'bise, alle a arnonché d'li faire ôter. Alors, el'solel, i-a comminché à briller, et au bout d'un momint, l'voïageur, récauffé, i-a inl'vé sin mantiau. Ainsin, l'bise, alle a du r'connaîte que l'solel, i-étot l'pus fort des deux.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 0 : chauffer : cauffé (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : étot ; S devant T dans « était » (Deletion of S in codas)\nf012 = 0 : fort : fort ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf023 = 1 : manteau : mantiau (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : mantiau (-ELLU > -ea, -ia)\nf025 = 0 : manteau : mantiau (-ELLU > -e)\nf032 = 1 : commencer : comminché; force : forches; renoncer : arnonché (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : souffler, choufflot (F > p dans SUFFLARE)\nf074 = 1 : souffler : choufflot; serrer : serrot (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : souffler : choufflot; serrer : serrot ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf083 = 1 : vu : vu (VISU > *vedutu)\nf097 = 1 : son : sin ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : sin ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 0 : celui qui : ch'ti (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : premier (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'accord (d'assent pour exprimer l'accord)\nf125 = 0 : reconnaître : r'connaîte (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf131 = 0 : moment : momint ; graphies « vent, moment » non comptées, calquées sur le français (EN > /ã/)\nf133 = 0 : mettre : a mis ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 219,
+  "lieu": "Verviers",
+  "code": "20 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:126, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nLu bîhe èt lu solo su duspitît, chacôke assèrtinant èsse lu pus fwèrt, cwand il ont vèyou on voyèdjeûr qui s'avancéve, èwalpé è su mantê. I sont toumés d'acwèrd quu l'ci qu'ariv'reût lu prumî a fé bodjî s'mantê å voyèdjeûr sèreût loukî come lu pus fwêrt. Adon,lu bîhe s'a mètou a soflér du tot su pus fwêrt mais å pus'-èle sofléve, å pus' lu voyèdjeûr sèréve su mantê åtoûr du lu èt, a-l'fin, lu bîhe a runôci a lî fé wèstér. Adon lu solo a-st-ataké a ruglati èt après on moumint, lu voyèdjeûr, rèhandi a wèsté s'mantê. Ainsi,lu bîhe a d'vou ruc'noh' quu l'solo èsteût lu pus fwèrt du zèls deûs'.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 1 : réchandi : rèhandi (Velar palatalisation: k > *ky / _a)\nf008 = 0 : était : èsteût ; S devant T dans « était » (Deletion of S in codas)\nf012 = 1 : fort : fwèrt, fwêrt ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf023 = 0 : manteau : mantê (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : mantê (-ELLU > -ea, -ia)\nf025 = 1 : manteau : mantê (-ELLU > -e)\nf045 = 0 : souffler : soflér, sofléve (F > p dans SUFFLARE)\nf074 = 0 : souffler : sofléve; serrer : sèréve; avancer : avancéve (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 0 : souffler : sofléve; serrer : sèréve; avancer : avancéve ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 1 : imparfait, 3e pers. du pl. : duspitît ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vèyou (VISU > *vedutu)\nf097 = 0 : son : su ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : su ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 0 : celui qui : ci (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : prumî (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'acwèrd (d'assent pour exprimer l'accord)\nf125 = 0 : reconnaître : ruc'noh (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf131 = 0 : moment : moumint ; graphies « vent, moment » non comptées, calquées sur le français (EN > /ã/)\nf133 = 0 : mettre : a mètou ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 220,
+  "lieu": "Namur",
+  "code": "20 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:160, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nSavoz bin qu'on djoû l' vint èt l' solia s' dispètronin.n' ? Oyi, ça, i v'lin.n' sawè quî-ç' qu'èsteut l' pus fwârt dès deûs. Li vint ataque èt dîre : \"Dji vos va d'ner lès preûves qui l' pus fwârt, c'èst mi. Vos vèyoz l' vî ome vélà ? Dji vou bin wadjî qui djè lî va fé rôster s' paletot brâmint pus rade qui vos nè l' saurîz fé.\" Do côp, v'là l' solia qui s' catche padrî lès nuwadjes èt l' vint qui c'mince à sofler, sofler ; i sofleut d' tot sès pus fwârt èt toûrner à sauvadje vint èt l'ome, li, i s' ravôtiyeut todi one miète dipus didins s' pèlisse. Al fin dès fins, li vint, qu'ènn'aveut s' sô, a lèyî ouve. Adon, l' solia s'a mètu à lûre, il a faît one clignète èt sorîre tot doûcemint au voyadjeû. Bin rade, l'ome s'a r'chandi, il a r'ssuwé s' front èt rôsté s' paletot. Li solia èsteut bin l' pus fwârt èt il a mostré insi au vint qu'i vaut brâmint mia yèsse doû come dèl laume qui d'yèsse arèdjî.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 1 : chauffer : tchåfé, tchåfe; réchandi : r'chandi; choir : tchaîr (Velar palatalisation: k > *ky / _a)\nf008 = 0 : était : èsteut, esteuve ; S devant T dans « était » (Deletion of S in codas)\nf012 = 1 : fort : fwârt ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf023 = 0 : manteau : mantea (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 1 : manteau : mantea (-ELLU > -ea, -ia)\nf025 = 0 : manteau : mantea (-ELLU > -e)\nf032 = 0 : commencer : c'mincî, c'mince; force : foices (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : sofler, sofleut, shofler, shofléve (F > p dans SUFFLARE)\nf074 = 1/0 : souffler : sofleut; serrer : rèyussireut / souffler : shofléve; serrer : seréve (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1/0 : souffler : sofleut; serrer : rèyussireut / souffler : shofléve; serrer : seréve ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 1 : imparfait, 3e pers. du pl. : margayént, dispètronin ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vèyu, vu, veyou (VISU > *vedutu)\nf097 = 0 : son : si ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : si ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 0 : celui qui : cia (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : prumî (PRIMU(M) « premier » remplacé par *primariu(m))\nf125 = 0 : reconnaître : r'conèche, rconoxhou (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf131 = 0 : vent : Li vint, li vint ; graphies « vent, moment » non comptées, calquées sur le français (EN > /ã/)\nf133 = 0 : mettre : a mètu, a metou ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 221,
+  "lieu": "Charleroi",
+  "code": "16 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:167, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nÈl bîje èyèt l' solia s'amarvoyît èchène, chakin acèrtinant qu'i steut pus fôrt qui l'ôte, quand is-ont vu in-ome arivér dilé yeûsses, bén calmuchî didins s' pal'tot. Is sont tcheûs d'acôrd pou dîre qui l' cén qui ariv'reut à lyi fé r'satchî s' pal'tot s'reut r'wétî come èl pus fôrt ! Adon, èl bîje s'a mètu à souflér, souflér di toutes sès fôces, ostant qu'èle pouveut mins, pus' qu'èle soufleut, pus' qui l'ome sèreut s' pal'tot à l'intoûr di li, si bén qui pou fini, èl bîje a r'noncî à lyi fé r'satchî. Adon, èl solia a cominchî à r'lûre di pus' an pus fôrt, si bén qu'ô bout d'in momint, l'ome, bén r'tchôfè, a r'satchî s' pal'tot. Insi, èl bîje a du ad'mète qui l' solia èsteut l' pus fôrt dès deûs !\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 1 : chauffer : tchaufè, tchôfè; choir : tcheût, tcheûs (Velar palatalisation: k > *ky / _a)\nf008 = 0 : était : èsteut, esteut ; S devant T dans « était » (Deletion of S in codas)\nf012 = 0 : fort : fôrt ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf032 = 0 : commencer : cominchî / commencer : cmincî; force : fôrce, foice, fôces; renoncer : r'noncî, rnoncî (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : chouflér, choufleut, shofler, shofleut (F > p dans SUFFLARE)\nf074 = 1 : souffler : choufleut, shofleut, soufleut; avancer : avanceut (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : souffler : choufleut, shofleut, soufleut; avancer : avanceut ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 1 : imparfait, 3e pers. du pl. : margayént, amarvoyît ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vèyu, vu, veyou (VISU > *vedutu)\nf113 = 0 : celui qui : cén, ci (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : preumî, prumî (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'acôrd, d' acoird (d'assent pour exprimer l'accord)\nf125 = 0 : reconnaître : r'conèche, ricnoxhe (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf131 = 0 : moment : momint, moumint ; graphies « vent, moment » non comptées, calquées sur le français (EN > /ã/)\nf133 = 0 : mettre : a mètu, s' ont metou, a metou ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 222,
+  "lieu": "Tournai",
+  "code": "13 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:247, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nEl biss' et l' solèl s' batcheott'nt à queoss' qu'ein diseot qu'i-éteot pu har que l'eaut'. Quanc' qu'i apercheot'nt ein voyageu qui s'avancheot, imballé dins s' casaque. I seont qués d'accord que l' ceu qui arrivreot l' prumier à fair' orsaquer s' casaque au voyageu i s'reot ravisé comm' el meilleu. Adeon, l' biss', i soufiell' du pu qu'i sait mais au pu qu'i soufleot, au pu que l' voyageu i-orserreot s' cassaque jusqu'au moumint que l' biss' i-a ornonché à li fair' orsaquer. Adeon, l' solèl i-a c'minché à lur' et au d'beout d'einn moumint, l' voyageu, récauffé, i-a orsaqué s' casaque. Ch' t'ainsin que l' biss' i-a du orconnait' que l' solèl i-éteot l' pu har d'eusses deux.\n\nMES VALEURS\nf002 = 1 : plus : pu (MAGIS « plus » remplacé par PLUS)\nf003 = 0 : chauffer : cauffé (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : éteot ; S devant T dans « était » (Deletion of S in codas)\nf032 = 1 : commencer : c'minché; renoncer : ornonché (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : soufiell, soufleot (F > p dans SUFFLARE)\nf074 = 1 : souffler : soufleot; avancer : avancheot (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : souffler : soufleot; avancer : avancheot ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 0 : imparfait, 3e pers. du pl. : batcheott'nt, apercheot'nt ; première phrase seulement (3pl de l'imparfait en -int)\nf113 = 0 : celui qui : ceu (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : prumier (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'accord (d'assent pour exprimer l'accord)\nf125 = 1 : reconnaître : orconnait (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf131 = 0 : moment : moumint ; graphies « vent, moment » non comptées, calquées sur le français (EN > /ã/)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 223,
+  "lieu": "Bricquebec-en-Cotentin",
+  "code": "20 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:87, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nLe vent d'amount et le solé se capuchaient, chaqueun assuraunt qu'il 'tait le pus roguu, mais qu'i vîtent eun viageus qui s'accachait, anichi dauns sen maunté. I se mîntent d'accord qué le syin qui serait dauns le câs le prémyi de faire décapelaer sen manté oû viageus serait assuraé coumé le pus fort. Alors le vent d'amount s'est mins à soufflli de touote sa forche mais pus qu'i souffllit, pus que le viageus serrait sen maunté âotou de li et à fène forche dé chenna, le vent d'amount renounchit à li faire enlevaer.Alors le solé quemenchit à brilli et, byintôt, le viageus, récâoffaé, ôtit sen maunté. Ainchin, le vent d'amount fut oblligi d'arcounaîte qué le solé était le pus fort des déeus.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 0 : chauffer : câoffaé (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : 'tait, était ; S devant T dans « était » (Deletion of S in codas)\nf012 = 0 : fort : fort ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf023 = 0 : manteau : manté (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : manté (-ELLU > -ea, -ia)\nf025 = 1 : manteau : manté (-ELLU > -e)\nf032 = 1 : commencer : quemenchit; force : forche; renoncer : renounchit (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : soufflli, souffllit (F > p dans SUFFLARE)\nf074 = 1 : serrer : serrait (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : serrer : serrait ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 0 : imparfait, 3e pers. du pl. : capuchaient ; première phrase seulement (3pl de l'imparfait en -int)\nf080 = 1 : prétérit : souffllit, renounchit, quemenchit, ôtit ; seulement si le récit est au prétérit (3sg du prétérit généralisée en -i(t))\nf097 = 1/0 : son : sen / son : se ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : se, sen ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 1 : celui qui : le syin (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : prémyi (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'accord (d'assent pour exprimer l'accord)\nf125 = 1 : reconnaître : arcounaîte (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf133 = 1 : mettre : est mins ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 224,
+  "lieu": "Yvetot",
+  "code": "12 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:82, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nEune feis eul roux-vent pis eul solei s'attinchaient l'eun l'âote, à savei qui qu'était eul meilleu ; mès qu'is ont aperchu eul viâgeu qu'avanchait embobinè dans sen paletot. I sont teumbès d'accord, chacun à sa fachon, pou' l'fai' s'dépétrailler. Adonc la bise a soufflè aveu forche, pus qu'a soufflait pus qu'le por manant s'empourquait dans sen paletot. Alle a biè vu qu'alle était pin d'la ruffle pou s'tirer d'affé. Sitôt cha eul solei a c'mmenchè à enviyer cha caleu, l'por gâs s'sentait pus d'aise, qu'i s'est débillè ! Sus l'fait, la bise a coprins qu'a n'était d'la r'torne, qu'le solei li était biè pus coriâche, pis qu'il avait gangnè sen pari.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf008 = 1 : était : était ; S devant T dans « était » (Deletion of S in codas)\nf032 = 1 : commencer : c'mmenchè; force : forche (Palatalisation de *TI, CI, CE > [ʃ])\nf042 = 1 : souffler : a soufflè (Chute de -R à l'infinitif du 1er groupe)\nf045 = 0 : souffler : soufflè, soufflait (F > p dans SUFFLARE)\nf074 = 1 : souffler : soufflait; avancer : avanchait (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : souffler : soufflait; avancer : avanchait ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 0 : imparfait, 3e pers. du pl. : attinchaient ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vu (VISU > *vedutu)\nf097 = 1 : son : sen ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : sen ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf124 = 0 : d'accord : d'accord, (d'assent pour exprimer l'accord)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 225,
+  "lieu": "Pommeret",
+  "code": "17 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:76, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nLe vent et le soulaïe s'pouillint enter yeues, chaqhiun dizant q'étaet lu le pus qheuru, qand i vitent un voyajou, rnucé dan son mantiao, v'ni devèr yeûs. I futent d'aviz qe lu qi s'en cheviraet le permier à mettr le voyajou a décap'ler son mantiao, stula seraet le pus qheuru. Alôr le vent d'a haot s'mint a soufler du pus q'i pouaet, més tant pus come i souflaet, tant pus le voyajou se muçait dan son mantiao, e pour fini, le vent d'a haot bourdit. Alours le soulaïe comencit à achaler. et une boutée de temp pu târd, le voyajou erchaofè ertirit son mantiao. E de méme le vent d'a haot deûe erconéute q'étaet le soulaïe le métr.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 1 : chauffer : chaofè (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : étaet ; S devant T dans « était » (Deletion of S in codas)\nf023 = 1 : manteau : mantiao (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : mantiao (-ELLU > -ea, -ia)\nf025 = 0 : manteau : mantiao (-ELLU > -e)\nf032 = 0 : commencer : comencit (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : soufler, souflaet (F > p dans SUFFLARE)\nf074 = 1 : souffler : souflaet (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : souffler : souflaet ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 1 : imparfait, 3e pers. du pl. : pouillint ; première phrase seulement (3pl de l'imparfait en -int)\nf080 = 1 : prétérit : comencit ; seulement si le récit est au prétérit (3sg du prétérit généralisée en -i(t))\nf097 = 1 : son : son ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : son ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf120 = 1 : premier : permier (PRIMU(M) « premier » remplacé par *primariu(m))\nf125 = 1 : reconnaître : erconéute (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf133 = 1 : mettre : s'mint ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 226,
+  "lieu": "Angers",
+  "code": "14 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:96, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nLe vent agapi et le soulé is diguenâillaient, châqueun s'proumettant d'êt' le pus férieux, quand is n'ont vu ein voéyageux qui allait devant embourré en son mantiau. Is avont été d'assent que ceté-là qui, le promier, parfinirait à faire oûter le sieun d'mantiau ou voéyageux, s'rait étimagé coume le pus férieux. Adonc, le vent agapi s'é mins à buffer o tote sa raidine force s'ment pus i buffait pus le voéyageux sappait le sieun d'mantiau environ li et, en dargnier, le vent at renoncié à le li faire dépouiller. Adonc le soulé at coumencé à mirer et ou bout d'ein moument, le voéyageux, réchalé, at dépouillé le sieun d'mantiau. Par ainsi, le vent agapi at dû r'counaitre que l'soulé était le pus férieux des deusses.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf008 = 1 : était : était ; S devant T dans « était » (Deletion of S in codas)\nf023 = 1 : manteau : mantiau (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : mantiau (-ELLU > -ea, -ia)\nf025 = 0 : manteau : mantiau (-ELLU > -e)\nf032 = 0 : commencer : coumencé; force : force; renoncer : renoncié (Palatalisation de *TI, CI, CE > [ʃ])\nf077 = 0 : imparfait, 3e pers. du pl. : diguenâillaient ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vu (VISU > *vedutu)\nf097 = 1 : son : son ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : son ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf120 = 1 : premier : promier (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 1 : d'accord : d'assent (d'assent pour exprimer l'accord)\nf125 = 0 : reconnaître : r'counaitre (Métathèse V-r dans la première syllabe de RECOGNOSCERE)\nf133 = 1 : mettre : é mins ; prétérit ou participe (Épenthèse nasale au prétérit de MITTERE « mettre »)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 227,
+  "lieu": "Le Val-d'Ajol",
+  "code": "14 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:367, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nLè bihhe peu lé s'rouille sé chèmaillïnt, chaicün ehhurant qu'èl étâ lé pu fouôt, quand èl ont vu ïn wouèyègeoux qu'erriva, ébigouna dans sé manté. È s'bôttérent d'eccouaûd tu lâs doux qué lé sute qué jouêrâ lé preumeye dé faire bôtte fieu lé manté y wouèyègeoux sérâ réwouètié c'ment lé pu fouôt. Alors lè bihhe s'bôtté è tîré dé taûte sè fouôhhe, mâ pu qu'èl tîra pu qué lé wouèyègeoux r'serra sé manté autouaû dé lu, peu è lè fïn, lè bihhe èbandné dé li faire enleva. Alors lé s'rouille ékmensé è lure, peu, y bout d'ïn moment, lé wouèyègeoux, réhhauffâ, bôtté fieu sé manté. Dîna, lè bihhe é dû réknohhe qué lé s'rouille éta lé pu fouôt dâs doux.\n\nMES VALEURS\nf002 = 1 : plus : pu (MAGIS « plus » remplacé par PLUS)\nf003 = 1 : chauffer : hhauffâ (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : étâ ; S devant T dans « était » (Deletion of S in codas)\nf023 = 0 : manteau : manté (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : manté (-ELLU > -ea, -ia)\nf025 = 1 : manteau : manté (-ELLU > -e)\nf077 = 1 : imparfait, 3e pers. du pl. : chèmaillïnt ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vu (VISU > *vedutu)\nf097 = 0 : son : sé ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : sé ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 0 : celui qui : sute (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : preumeye (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'eccouaûd (d'assent pour exprimer l'accord)\nf125 = 0 : reconnaître : réknohhe (Métathèse V-r dans la première syllabe de RECOGNOSCERE)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 228,
+  "lieu": "L'Isle-sur-le-Doubs",
+  "code": "19 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Atlas sonore des langues régionales, entrée atlas:360, texte écrit par le locuteur ou un relecteur",
+  "aide": "TEXTE\nLai bise et le soureil se disputïnt, tchécun assurant qu'èl était lou pus fô, quand els ant vu ïn voiyaidgu qui s'aivançait, env'loppè dans son manté. Es sont tchu d'aiccord que c'tu qu'airriveré lou premie è faire ôtaie son manté â voiyaidgu, seré voétie c'ment lou pus fô. Alors, lai bise s'ât mis è sôffiaie de toute sai force mais pus elle sôffié pus lou voiyadgeur serré son manté alentou d' lu ; è lai fïn, lai bise é renoncè è lu faire ôtaie. Alors, lou soureil é c'mencie è braiyie et â bout d'ïn môment, le voiyadgu, rétchâffè, é ôtè son manté. Ainsi, lai bise é dû r'cognâtre que lou soureil était lou pus fort des dous.\n\nMES VALEURS\nf002 = 1 : plus : pus (MAGIS « plus » remplacé par PLUS)\nf003 = 1 : chauffer : tchâffè (Velar palatalisation: k > *ky / _a)\nf008 = 1 : était : était ; S devant T dans « était » (Deletion of S in codas)\nf012 = 0 : fort : fort ; O ouvert entravé dans « fort » (Diphtongaison de Ĕ, Ŏ toniques)\nf023 = 0 : manteau : manté (Vocalisation de -ELLU(M) > *-ɛaw)\nf024 = 0 : manteau : manté (-ELLU > -ea, -ia)\nf025 = 1 : manteau : manté (-ELLU > -e)\nf032 = 0 : commencer : c'mencie; force : force; renoncer : renoncè (Palatalisation de *TI, CI, CE > [ʃ])\nf045 = 0 : souffler : sôffiaie, sôffié (F > p dans SUFFLARE)\nf074 = 1 : avancer : aivançait (Chute de la consonne dans les imparfaits en -ABA- (1er groupe))\nf076 = 1 : avancer : aivançait ; même forme que f074 : l'imparfait en -eve se maintient ou cède (Fusion des imparfaits, -E(B)A- généralisé au 1er groupe)\nf077 = 1 : imparfait, 3e pers. du pl. : disputïnt ; première phrase seulement (3pl de l'imparfait en -int)\nf083 = 1 : vu : vu (VISU > *vedutu)\nf097 = 1 : son : son ; devant « manteau, paletot, etc. » (Possessif SUUM > *soN)\nf099 = 0 : son : son ; devant « manteau, paletot, etc. » (Possessif SUUM > *so(u))\nf113 = 0 : celui qui : c'tu (Relatif du type le sien qui « celui qui »)\nf120 = 1 : premier : premie (PRIMU(M) « premier » remplacé par *primariu(m))\nf124 = 0 : d'accord : d'aiccord (d'assent pour exprimer l'accord)\nf125 = 0 : reconnaître : r'cognâtre (Métathèse V-r dans la première syllabe de RECOGNOSCERE)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ }
+]

@@ -75,6 +75,7 @@ Sources lues en texte numérisé, par passages. Toutes viennent d'archive.org ou
 - TPPSR, Gauchat, Jeanjaquet, Tappolet (1925), *Tableaux phonétiques des patois suisses romands* : 62 points, 35 traits, d'après les formes en API de Lexibank
 - Pescarini 2022, négation dans l'ALF et l'AIS (Zenodo 5820466), fourni par Sami, copié dans `data/brut/negation/` : exploité pour f091 (`src/negation.py`).
 - ALPI, extraits de Dubert-García (Zenodo 13898138 et 22707751), copiés dans `data/brut/alpi/` : exploités (`src/alpi.py`). Le site alpi.csic.es ne répondait pas le 30/12/2026.
+- Krüger 1914 (`studienzurlautge00krge`), Leite de Vasconcellos 1901 (`esquissedunedia00vascgoog`), Revista Lusitana 2, 3, 4, 5, 7, 11, 26 (`RevistaLusitana<n>`) : exploités. À lire : volumes 6, 8 à 10, 12 à 24 (Vila Real, Arcos de Valdevez, Barroso, Santo Tirso, Soajo, Monção) et *Estudos de philologia mirandesa* (`estudosdephilolo01vascuoft`, `02`).
 - BDLC (Corse et Gallura) : consultable, mais les mentions légales réservent la reproduction de la base. Pas de relevé systématique sans l'accord du laboratoire LISA.
 - Atlas linguistique de la Wallonie : en libre accès sur alw.uliege.be selon un compte rendu de 2024, site injoignable depuis cette machine le 30/12/2026. La copie d'archive.org vient d'un particulier, sans licence : ne pas l'utiliser.
 - Atlas picard (ALPic) : site APPI, anr-appi.univ-lille.fr, injoignable le 30/12/2026.

@@ -1,6 +1,6 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 28071 lignes au 30/12/2026 : 2606 confirmées, **25465 à revoir**, dont 1756 des TPPSR, 2928 de Papanti , 13158 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 1691 de l'ALPI et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 31258 lignes au 30/12/2026 : 2606 confirmées, **28652 à revoir**, dont 1756 des TPPSR, 2928 de Papanti , 13158 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 1691 de l'ALPI, 2291 de l'atlas sonore (oïl), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
 **Contrôle terminé** : 60 lignes au hasard relues à l'aveugle par Sami sur l'image de la source (`data/brut/controle/`), 58 valeurs conservées. Erreur estimée à 3 %, intervalle de confiance à 95 % de 0,4 à 11,5 %. Le contrôle ne mesure ni les oublis ni les extractions automatiques.
 
@@ -14,6 +14,8 @@ Règle : Claude propose, Sami confirme avant toute modification de valeur.
 3. Relire ce qui reste de sources entamées : Chabrand, Villard-Saint-Pancrace et les 17 valeurs du Queyras propres à une commune (p. 9). Fleischer et Saxon f044 : faits.
 4. Lots 144-163 (Papanti) et 164-183 (atlas VerbaAlpina), 20 valeurs au hasard chacun, à l'aveugle : exports attendus de Sami. À décider : f003 en Surselva, `1/0` ou 1 (contexte accentuel). Contrôle par échantillon des TPPSR à préparer. Relire les 1824 valeurs plus anciennes à revoir, surtout Adam (357), Schädel 1903 (296), TPPSR (248), Dauzat 1938 (229), Guerlin (187). Traits à signe fin à lire sur image, pas dans le texte numérisé.
    Lot 184-185 : définition de f091 et trait subordonné « ne maintenu », à trancher. Lot 186-197 : lectures des douze cartes sardes, à valider. Lot 198-212 : quinze mots ou titres du sud et de la Sicile, à valider. Lot 213-216 : Palerme, San Fratello, Alghero, article salat de l'Empordà, à trancher.
+   Lot 217-228 : douze textes d'oïl de l'atlas sonore. Lot 229-242 : trois villages de Krüger, cinq villages portugais ou frontaliers, et six questions : -S final variable en Estrémadure, ü portugais pour f033 (deux cas), á > é à Avis, -S final à Cabanas de Tavira, possessif sõu à Chaves.
+   Hors lot, à savoir : f125 (métathèse de re-) sort 1 à Dour et Labaroche où l'étude met 0, f124 et f133 sortent 0 où l'étude met 1. Le texte ne donne qu'un mot, la règle est peut-être plus large que celle de l'étude.
 5. Recouper Châteauneuf-sur-Isère (f058) avec Bouvier 1976, à récupérer (section 7).
 6. Plus tard : homonymes (section 4), zones vides (section 6), puis fusion dans la matrice. La pondération des traits est l'étape 2, à ne pas anticiper. Les points de transition restent dans l'échantillon, décision de Sami.
 

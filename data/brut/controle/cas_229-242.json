@@ -1,0 +1,763 @@
+[
+ {
+  "rang": 229,
+  "lieu": "Montehermoso",
+  "code": "14 valeurs",
+  "question": "Ces valeurs tirées de Krüger te conviennent-elles ?",
+  "ou": "Krüger 1914, formes relevées en 1912, dispersées dans tout le livre. Page 80 donnée en exemple de sa présentation : la forme, puis les numéros des villages.",
+  "aide": "Numéros des villages p. 15-17. Une personne par lieu en général.\n\nf003 = 0 : maison [kasa], cheval [kabal'u], tête [kabe^a] (Velar palatalisation: k > *ky / _a)\nf008 = 1/0 : 5 mots contre 2 ; deux [do], trois [tre], lundi [luni], mardi [martj], six [sei] / mercredi [myerkulis], mois [mesis] ; [h] ni conservé ni tombé, non compté ; la forme finale dépend du mot suivant (Deletion of S in codas)\nf010 = 1 : figue [higu], fil [hilu], four [hornu], foie [higau], faim [hambri], fève [haba] ; [h] ou zéro comptés 1 (Debuccalisation: *F > *H)\nf011 = 0 : figue [higu], fil [hilu], four [hornu], foie [higau], faim [hambri], fève [haba] ; [h] compté 0 (Chute de *F > *H > zéro)\nf012 = 1 : porte [pwerta], temps [txempu] (Diphtongaison de Ĕ, Ŏ toniques)\nf014 = 1 : cheval [kabal'u], poulet [pol'u] ; [ʎ] ou [j] comptés 1 (Palatalisation de LL > *ʎ (> [j]))\nf015 = 0 : lune, lundi [luni] (Palatalisation de L initial > [ʎ])\nf034 = 1 : plante [pranta], plume [pruma], plomb [promu], clair [kraru], blanc [. . branku], double [dobri] ; L après consonne (Rhotacisme de L > [r] après consonne)\nf046 = 0 : abeille ou brebis [obeha] ; O prétonique (O prétonique > [u])\nf058 = 0 : charbon [karbon] (n > 0 / V_#)\nf060 = 1 : nuit [noci], toit [tecu] (*çt, *jt > [tʃ])\nf088 = 0 : nuit [noci] (Drop of final unstressed vowels other than A)\nf134 = 1 : œil [ohu], femme [muheri], tuile [teha] ; [x] ou [h] comptés 1 (L + yod > /x/)\nf135 = 1 : tête [kabe^a] ; d'après l'opposition entre s et le signe de l'interdentale (k > θ devant i, e)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré ou à crochet",
+    "[tʃ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "l’ ",
+    "[ʎ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "h",
+    "[h]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "x",
+    "[x]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "signe rendu par ^ ou />",
+    "[θ]",
+    "Krüger p. 42-53, mal numérisé"
+   ],
+   [
+    "Q dans mes notes",
+    "[o] ou [ɔ]",
+    "Erreur de numérisation"
+   ]
+  ]
+ },
+ {
+  "rang": 230,
+  "lieu": "Fermoselle",
+  "code": "18 valeurs",
+  "question": "Ces valeurs tirées de Krüger te conviennent-elles ?",
+  "ou": "Krüger 1914, formes relevées en 1912, dispersées dans tout le livre. Page 80 donnée en exemple de sa présentation : la forme, puis les numéros des villages.",
+  "aide": "Numéros des villages p. 15-17. Une personne par lieu en général.\n\nf003 = 0 : chèvre [kabra], maison [kasa], cheval [kabal^], tête [kabe/>a, kabe^a] (Velar palatalisation: k > *ky / _a)\nf008 = 0 : 1 mots contre 6 ; six [sei] / lundi [lunes], mardi [martes], mercredi [myerkoles], mois [meses], six [seis], même [mezmo] ; [h] ni conservé ni tombé, non compté ; la forme finale dépend du mot suivant (Deletion of S in codas)\nf010 = 1 : four [orno], foie [igado], faim [ambri], fond [ondo], fève [laba] ; [h] ou zéro comptés 1 (Debuccalisation: *F > *H)\nf011 = 1 : four [orno], foie [igado], faim [ambri], fond [ondo], fève [laba] ; [h] compté 0 (Chute de *F > *H > zéro)\nf012 = 1 : porte [pwerta], temps [txempo] (Diphtongaison de Ĕ, Ŏ toniques)\nf014 = 1 : selle [sil'a] ; [ʎ] ou [j] comptés 1 (Palatalisation de LL > *ʎ (> [j]))\nf015 = 0 : lune, lundi [lunes], loup [loba], laitue [lecuga] (Palatalisation de L initial > [ʎ])\nf031 = 0 : quarante, quart [kwarenta, kwarto] (Délabialisation de QUA- > *ka-)\nf034 = 1 : plante [pranta], plume [pruma], plomb [promo], double [dobre], village [pwebro] ; L après consonne (Rhotacisme de L > [r] après consonne)\nf036 = 1 : flamme [l'ama], pleurer [l'ora] (*Cʎ- > ʎ-)\nf037 = 0 : flamme [l'ama], pleurer [l'ora] (*Cʎ- > j-)\nf042 = 0 : nager [nadar], acheter [komprar] (Chute de -R à l'infinitif du 1er groupe)\nf046 = 0 : 1 mots contre 3 ; nous [nusotros] / bague [sortixa], abeille ou brebis [obexa], oreille [o-rexa, orexa] ; O prétonique (O prétonique > [u])\nf053 = 1 : voyage [byaxe], neige [nyeba] (Betacism: V > [b])\nf058 = 0 : pain [pan], charbon [karbon] (n > 0 / V_#)\nf060 = 1 : huit [oco], droite [dereca] (*çt, *jt > [tʃ])\nf134 = 1 : œil [oxo], abeille [abexa], oreille [o-rexa, orexa], tuile [texa] ; [x] ou [h] comptés 1 (L + yod > /x/)\nf135 = 1 : 3 mots contre 1 ; tête [kabe/>a, kabe^a], bras [bra^o], treize [trejfe] / huile [aseite] ; d'après l'opposition entre s et le signe de l'interdentale (k > θ devant i, e)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré ou à crochet",
+    "[tʃ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "l’ ",
+    "[ʎ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "h",
+    "[h]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "x",
+    "[x]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "signe rendu par ^ ou />",
+    "[θ]",
+    "Krüger p. 42-53, mal numérisé"
+   ],
+   [
+    "Q dans mes notes",
+    "[o] ou [ɔ]",
+    "Erreur de numérisation"
+   ]
+  ]
+ },
+ {
+  "rang": 231,
+  "lieu": "Villardiegua de la Ribera",
+  "code": "18 valeurs",
+  "question": "Ces valeurs tirées de Krüger te conviennent-elles ?",
+  "ou": "Krüger 1914, formes relevées en 1912, dispersées dans tout le livre. Page 80 donnée en exemple de sa présentation : la forme, puis les numéros des villages.",
+  "aide": "Numéros des villages p. 15-17. Une personne par lieu en général.\n\nf003 = 0 : maison [kasa], cheval [kabal'u] (Velar palatalisation: k > *ky / _a)\nf008 = 0 : 1 mots contre 6 ; six [sei] / lundi [lunes], mardi [martes], mercredi [myerkoles], six [seis], même [mizmu], Pâques [paskwa] ; [h] ni conservé ni tombé, non compté ; la forme finale dépend du mot suivant (Deletion of S in codas)\nf010 = 1/0 : 4 mots contre 2 ; fumée [umu], four [ornu], fourmi [urmiga], fond [ondo] / figue [figu], fenouil [fenoxo] ; [h] ou zéro comptés 1 (Debuccalisation: *F > *H)\nf011 = 1/0 : 4 mots contre 2 ; fumée [umu], four [ornu], fourmi [urmiga], fond [ondo] / figue [figu], fenouil [fenoxo] ; [h] compté 0 (Chute de *F > *H > zéro)\nf012 = 1 : temps [txempu], terre, fer, etc. [fxerQ] (Diphtongaison de Ĕ, Ŏ toniques)\nf014 = 1 : cheval [kabal'u], poulet [pol'o, poyu] ; [ʎ] ou [j] comptés 1 (Palatalisation de LL > *ʎ (> [j]))\nf015 = 0 : 1 mots contre 2 ; lèvre [l'abes] / lune, lundi [lunes], laitue [lecuga] (Palatalisation de L initial > [ʎ])\nf031 = 0 : carême [kwarezma] (Délabialisation de QUA- > *ka-)\nf034 = 1 : plante [pranta], plume [pruma], plomb [promo], clair [kraro], blanc [. . branku], double [dobre] ; L après consonne (Rhotacisme de L > [r] après consonne)\nf036 = 1 : flamme [l'ama] (*Cʎ- > ʎ-)\nf037 = 0 : flamme [l'ama] (*Cʎ- > j-)\nf042 = 0 : nager [nadar] (Chute de -R à l'infinitif du 1er groupe)\nf046 = 1 : 4 mots contre 1 ; fourmi [urmiga], bague [surtixa], abeille ou brebis [ubexa], nous [nusotrus] / oreille [o-rexa, orexa] ; O prétonique (O prétonique > [u])\nf053 = 1 : voyage [byaxe], neige [nyeba] (Betacism: V > [b])\nf060 = 1 : nuit [noce] (*çt, *jt > [tʃ])\nf088 = 0 : nuit [noce] (Drop of final unstressed vowels other than A)\nf134 = 1 : œil [oxu], oreille [o-rexa, orexa], tuile [texa] ; [x] ou [h] comptés 1 (L + yod > /x/)\nf135 = 1 : treize [tre^e] ; d'après l'opposition entre s et le signe de l'interdentale (k > θ devant i, e)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré ou à crochet",
+    "[tʃ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "l’ ",
+    "[ʎ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "h",
+    "[h]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "x",
+    "[x]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "signe rendu par ^ ou />",
+    "[θ]",
+    "Krüger p. 42-53, mal numérisé"
+   ],
+   [
+    "Q dans mes notes",
+    "[o] ou [ɔ]",
+    "Erreur de numérisation"
+   ]
+  ]
+ },
+ {
+  "rang": 232,
+  "lieu": "Krüger, tous les villages",
+  "code": "f008",
+  "question": "Comment coder -S final quand il tombe dans « deux, trois, lundi » mais reste [s] devant voyelle ?",
+  "ou": "Krüger 1914, formes citées aux villages d'Estrémadure",
+  "aide": "À Montehermoso : [do], [tre], [luni], mais [mesis], [myerkulis]. J'ai compté zéro = 1, [s] = 0, et ignoré [h].\nLa variation dépend peut-être du mot suivant, donc d'un contexte régulier.",
+  "choix": [
+   [
+    "garder",
+    "Garder ce compte, 1/0 quand les deux formes existent"
+   ],
+   [
+    "un",
+    "Mettre 1 dès que la chute existe"
+   ],
+   [
+    "vide",
+    "Laisser vide en Estrémadure"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré ou à crochet",
+    "[tʃ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "l’ ",
+    "[ʎ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "h",
+    "[h]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "x",
+    "[x]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "signe rendu par ^ ou />",
+    "[θ]",
+    "Krüger p. 42-53, mal numérisé"
+   ],
+   [
+    "Q dans mes notes",
+    "[o] ou [ɔ]",
+    "Erreur de numérisation"
+   ]
+  ]
+ },
+ {
+  "rang": 233,
+  "lieu": "Portalegre et Castelo de Vide",
+  "code": "f033",
+  "question": "Ce ü vaut-il 1 pour f033 (Ū > [y]) ?",
+  "ou": "Revista Lusitana IV, p. 15 (Portalegre commence p. 14)",
+  "aide": "Leite note rüa, düas, üma. Mais il parle du u « norvégien », [ʉ] plutôt que [y].\nMême question à Aldeia de Santa Margarida (RL2 p. 241) et Vila do Bispo (page suivante de ce lot).",
+  "choix": [
+   [
+    "un",
+    "Oui, 1"
+   ],
+   [
+    "sub",
+    "Non : trait ajouté, subordonné à f033"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 234,
+  "lieu": "Vila do Bispo",
+  "code": "f033",
+  "question": "Nunes dit « parecido com o u francês ». f033 = 1 ?",
+  "ou": "Revista Lusitana VII, p. 34, voyelle u, « rüa, lünéta »",
+  "aide": "J'ai mis 1. Seule valeur codée pour ce lieu.",
+  "choix": [
+   [
+    "un",
+    "Oui, 1"
+   ],
+   [
+    "sub",
+    "Non : trait ajouté, subordonné à f033"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 235,
+  "lieu": "Avis",
+  "code": "f108, f109",
+  "question": "Que faire de á tonique > é (busquér, tirér, cruzédo) ?",
+  "ou": "Revista Lusitana IV, p. 217-218, § 12",
+  "aide": "Les exemples ont presque tous i ou u dans la syllabe précédente. Ce serait un contexte phonétique régulier, pas la terminaison -er du français.\nJe n'ai donc rien codé. Même fait à Aldeia de Santa Margarida.",
+  "choix": [
+   [
+    "rien",
+    "Ne rien coder"
+   ],
+   [
+    "ajout",
+    "Créer un trait ajouté pour ce á > é"
+   ],
+   [
+    "un",
+    "Coder f108 = 1 et f109 = 1"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 236,
+  "lieu": "Cabanas de Tavira",
+  "code": "f118",
+  "question": "-S final : [ʃ] chez les uns, [s] chez les autres. 1/0 ?",
+  "ou": "Revista Lusitana IV, p. 325, § 1 c",
+  "aide": "Leite a fait parler des personnes des deux groupes devant lui. J'ai mis 1/0.",
+  "choix": [
+   [
+    "deux",
+    "Oui, 1/0"
+   ],
+   [
+    "un",
+    "1, l'auteur pense que c'est la majorité"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 237,
+  "lieu": "Chaves",
+  "code": "f098, f099",
+  "question": "Possessif sõu : *seu ou *sou ?",
+  "ou": "Revista Lusitana III, p. 60, § 14",
+  "aide": "Leite rattache môu, tôu, sôu à *mou, *tou, *sou, comme en mirandais. Je n'ai rien codé.",
+  "choix": [
+   [
+    "f099",
+    "f099 = 1, f098 = 0"
+   ],
+   [
+    "f098",
+    "f098 = 1, f099 = 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 238,
+  "lieu": "Vimioso",
+  "code": "7 valeurs",
+  "question": "Ces valeurs te conviennent-elles ?",
+  "ou": "Revista Lusitana III, p. 65-67",
+  "aide": "f040 = 1 : CL-, PL-, FL- > ch [tʃ], distinct de x (*Cʎ- > tʃ-)\nf041 = 0 : CL-, PL-, FL- > ch [tʃ], distinct de x (*Cʎ- > ʃ-)\nf053 = 1 : binho, uba, bintãi (Betacism: V > [b])\nf012 = 0 : pè, pèdra, pòdre (Diphtongaison de Ĕ, Ŏ toniques)\nf118 = 0 : caspa ; s atténué (Palatalisation de S en coda (> [ʃ]))\nf033 = 0 : « não existe o som ü » (Fronting of U > ü [y])\nf058 = 1 : bintãi, tãi (n > 0 / V_#)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 239,
+  "lieu": "Parada do Monte",
+  "code": "8 valeurs",
+  "question": "Ces valeurs te conviennent-elles ?",
+  "ou": "Revista Lusitana VII, p. 134-137",
+  "aide": "L'ALPI a [ʃ] en coda à Paderne, tout près : f118 y vaut 1.\n\nf040 = 1 : ch « quasi tx », chúbia (*Cʎ- > tʃ-)\nf041 = 0 : ch « quasi tx », chúbia (*Cʎ- > ʃ-)\nf053 = 1 : binheche, bintê, biste-te (Betacism: V > [b])\nf012 = 0 : dêç, pôrco, pôde (Diphtongaison de Ĕ, Ŏ toniques)\nf058 = 1 : cã, pã, tê, carbõ (n > 0 / V_#)\nf057 = 1 : boa, irmã (n > 0 / V_V)\nf118 = 0 : tres chapéus, luç (Palatalisation de S en coda (> [ʃ]))\nf088 = 0 : pôde, dize, trabalhe (Drop of final unstressed vowels other than A)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 240,
+  "lieu": "Hermisende",
+  "code": "13 valeurs",
+  "question": "Ces valeurs te conviennent-elles ?",
+  "ou": "Revista Lusitana VII, p. 139-143, phonologie p. 141",
+  "aide": "f053 = 1 : bamos, bez, iba, staba (Betacism: V > [b])\nf040 = 1 : chão, achou ; ch « comme en portugais populaire » (*Cʎ- > tʃ-)\nf041 = 0 : chão, achou (*Cʎ- > ʃ-)\nf012 = 0 : pórca, corpo, egua, pé (Diphtongaison de Ĕ, Ŏ toniques)\nf046 = 1 : comer [kumer], botar [butar] (O prétonique > [u])\nf042 = 0 : botar, fartar, bautizar (Chute de -R à l'infinitif du 1er groupe)\nf117 = 0 : ũa (Indéfini UNA(M) > uma « une »)\nf058 = 1 : be, tamê, cã, pã (n > 0 / V_#)\nf057 = 1 : ũa, são (n > 0 / V_V)\nf098 = 1 : seu pai (Possessif SUUM > *se(u))\nf060 = 0 : óito, feito (*çt, *jt > [tʃ])\nf001 = 1 : más foi o arrieiro (SED « mais » remplacé par MAGIS)\nf088 = 0 : parece, conforme (Drop of final unstressed vowels other than A)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 241,
+  "lieu": "San Martín de Trevejo",
+  "code": "19 valeurs",
+  "question": "Ces valeurs te conviennent-elles ?",
+  "ou": "Revista Lusitana XXVI, p. 247-254",
+  "aide": "Deux points à regarder : f042 = 0 alors que -R > -l (cantal, § 9), et f014 = 0, car LL > [l] (galo). L'étude met pourtant f014 = 1 à Lisbonne, où LL donne aussi [l].\n\nf012 = 0 : égua, corpo (Diphtongaison de Ĕ, Ŏ toniques)\nf044 = 1 : rôu, múa, muel, soel, deu « ciel » (Chute de L intervocalique)\nf057 = 1 : lã, rã (n > 0 / V_V)\nf058 = 1 : bẽ, carbõ, tiθõ (n > 0 / V_#)\nf064 = 1 : prau, sóbau, pare, θidái (Chute de T intervocalique posttonique)\nf053 = 1 : bai, binho (Betacism: V > [b])\nf135 = 1 : θeia, cabeθa ; [ð] pour z portugais (k > θ devant i, e)\nf134 = 0 : alho, folha, agulha, òbelha (L + yod > /x/)\nf060 = 0 : feito, ôito, leituga ; dicha emprunt (*çt, *jt > [tʃ])\nf040 = 1 : chorar, chabi ; ch affriqué (*Cʎ- > tʃ-)\nf041 = 0 : chorar, chabi ; ch affriqué (*Cʎ- > ʃ-)\nf014 = 0 : galo, galinha, anelo (Palatalisation de LL > *ʎ (> [j]))\nf031 = 0 : quatro, quarenta (Délabialisation de QUA- > *ka-)\nf117 = 0 : ua (Indéfini UNA(M) > uma « une »)\nf088 = 0 : fortis, nobi, matri > mairi (Drop of final unstressed vowels other than A)\nf042 = 0 : cantal, dal, estal ; -R > -l (Chute de -R à l'infinitif du 1er groupe)\nf098 = 1 : sei < seu (Possessif SUUM > *se(u))\nf010 = 0 : feito, fel, foici, folha (Debuccalisation: *F > *H)\nf011 = 0 : feito, fel, foici, folha (Chute de *F > *H > zéro)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ],
+   [
+    "θ ; b, d, g fricatifs",
+    "[θ] ; [β], [ð], [ɣ]",
+    "RL26 p. 248"
+   ]
+  ]
+ },
+ {
+  "rang": 242,
+  "lieu": "Rio de Onor",
+  "code": "10 valeurs",
+  "question": "Ces valeurs te conviennent-elles ?",
+  "ou": "Leite de Vasconcellos 1901, p. 199",
+  "aide": "f012 = 1 : dieç, puosto (Diphtongaison de Ĕ, Ŏ toniques)\nf040 = 1 : chẽ, chabe (*Cʎ- > tʃ-)\nf041 = 0 : chẽ, chabe (*Cʎ- > ʃ-)\nf044 = 0 : solo (Chute de L intervocalique)\nf057 = 1/0 : luna, tronar contre mão, rã (n > 0 / V_V)\nf058 = 1 : pã, chẽ (n > 0 / V_#)\nf060 = 0 : peito (*çt, *jt > [tʃ])\nf064 = 1 : binau < venatu (Chute de T intervocalique posttonique)\nf053 = 1 : binau, labéi (Betacism: V > [b])\nf134 = 0 : uriya « oreille » (L + yod > /x/)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ }
+]

@@ -89,6 +89,15 @@ Formes tirées de Krefeld, Thomas et Stephan Lücke (dir.), *VerbaAlpina*, versi
 | Abréviation | Référence |
 |---|---|
 | ALPI | García Mouton, Pilar (coord.) et al. (2016), *ALPI-CSIC*, édition numérique de Tomás Navarro Tomás (dir.), *Atlas Lingüístico de la Península Ibérica*, d'après les extraits de Francisco Dubert-García, CC BY 4.0, Zenodo [13898138](https://doi.org/10.5281/zenodo.13898138) et [22707751](https://doi.org/10.5281/zenodo.22707751) |
+| Kru14 | Krüger, Fritz (1914), *Studien zur Lautgeschichte westspanischer Mundarten*, Hambourg. [Archive.org](https://archive.org/details/studienzurlautge00krge). Suivi du numéro du village, p. 15-17 |
+| Leite1901 | Leite de Vasconcellos, José (1901), *Esquisse d'une dialectologie portugaise*, Paris. [Archive.org](https://archive.org/details/esquissedunedia00vascgoog). Suivi des pages |
+| RL2, RL3, etc. | *Revista Lusitana*, volumes 2, 3, 4, 5, 7, 11 et 26, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+
+### Domaine d'oïl, atlas sonore
+
+| Abréviation | Référence |
+|---|---|
+| AtlS | *Atlas sonore des langues régionales de France* et ses extensions, LISN, CNRS, textes de la fable, CC BY-NC-SA 4.0. Suivi de l'identifiant de l'entrée |
 
 ### Sardaigne, sud de l'Italie, Sicile
 
