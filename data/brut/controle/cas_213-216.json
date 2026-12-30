@@ -1,0 +1,152 @@
+[
+ {
+  "rang": 213,
+  "lieu": "Palerme",
+  "code": "f012, f118",
+  "question": "Garder les valeurs de l’AIS à côté de celles de l’étude ?",
+  "ou": "AIS, cartes 0342 « notte », 0287 « sette ; otto », 0872 « scala », point 803",
+  "aide": "L'étude met f012 = 0 à Palerme. Je lis [a nwɔtti], [siɛtti], [wɔttu] : diphtongue aussi devant -E final, donc hors métaphonie, f012 = 1.\nf118 : [ʃ] dans « spunta », [s] dans « scala », soit 1/0 ; l'étude a une seule valeur.\nLes enquêtes de l'AIS datent des années 1920, le locuteur de l'étude est récent.",
+  "choix": [
+   [
+    "deux",
+    "Garder les deux valeurs, chacune avec sa source"
+   ],
+   [
+    "etude",
+    "Garder seulement l'étude à Palerme"
+   ],
+   [
+    "ais",
+    "Je lis autre chose sur la carte (à préciser)"
+   ]
+  ],
+  "cle": [
+   [
+    "w devant voyelle",
+    "[w]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "ọ crochet sous la voyelle",
+    "voyelle ouverte",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "š",
+    "[ʃ]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ]
+  ]
+ },
+ {
+  "rang": 214,
+  "lieu": "San Fratello",
+  "code": "f003",
+  "question": "[kç] devant A, dans « chien » et « échelle » : palatalisation ou non ?",
+  "ou": "AIS, cartes 1097 « cane », 0872 « scala », 1045 « vacca », point 817",
+  "aide": "Je lis [u kçɛŋ] « chien », [la ʃkçɛla] « échelle », mais [vaka] « vache ».\nf003 est codé 0 d'après « vache » seul, « chien » n'est pas compté.\nTu as validé que [kj] à lui seul donne f003 = 0 et c10 = 1. [kç] me semble du même ordre, suivi d'un A passé à [ɛ].",
+  "choix": [
+   [
+    "c10",
+    "Comme [kj] : f003 = 0, c10 = 1"
+   ],
+   [
+    "f003",
+    "Palatalisation : f003 = 1/0"
+   ],
+   [
+    "vide",
+    "Ne pas coder ces deux mots (codage actuel)"
+   ]
+  ],
+  "cle": [
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "š",
+    "[ʃ]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "ń, ṅ",
+    "[ɲ], [ŋ]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ]
+  ]
+ },
+ {
+  "rang": 215,
+  "lieu": "Alghero",
+  "code": "f015, f019, f034, f042",
+  "question": "Quatre désaccords avec l’étude : garder les deux valeurs ?",
+  "ou": "Corpus oral dialectal, L’Alguer, deux conversations, université de Barcelone",
+  "aide": "f015, l'étude met 0 : je lis [ʎok] lloc, [ʎet] llet, [ʎeŋɡwa] llengua, soit 1.\nf019, l'étude met 0 : [skoɾa] escola, [kataɾa] català (et une fois [katala]), soit 1.\nf034, l'étude met 0 : [bɾaŋk] blanc, trois fois, mais [kla] clar, soit 1/0.\nf042, l'étude met 0, comme le conte de Papanti (1875) : [parla], [kumpɾa], [na] anar, soit 1.\nOn retrouve certaines de ces formes sur les deux pages montrées, pas toutes.",
+  "choix": [
+   [
+    "deux",
+    "Garder les deux valeurs, chacune avec sa source"
+   ],
+   [
+    "etude",
+    "Garder seulement l'étude"
+   ],
+   [
+    "cod",
+    "Le corpus me paraît le plus sûr ici"
+   ]
+  ],
+  "cle": [
+   [
+    "ʎ",
+    "[ʎ]",
+    "Corpus oral dialectal, critères de transcription, API"
+   ],
+   [
+    "ɾ",
+    "[ɾ]",
+    "Corpus oral dialectal, critères de transcription, API"
+   ],
+   [
+    "trait vertical avant la syllabe",
+    "accent tonique",
+    "Corpus oral dialectal, critères de transcription, API"
+   ]
+  ]
+ },
+ {
+  "rang": 216,
+  "lieu": "Bas-Empordà",
+  "code": "f017",
+  "question": "Article es, sa : quel état coder là où les témoignages se contredisent ?",
+  "ou": "Busquet 2010, thèse, université de Barcelone, p. 26, 27 et 109",
+  "aide": "Alcover, 1917-1918 : on emploie es, sa à Esclanyà, Gualta, La Pera, Sant Feliu de Boada et Serra de Daró. En 2007, aucun habitant de plus de 65 ans ne s'en souvient.\nMême cas à Roses (Alcover oui, Carbó 1918 non) et à la Vall de Gallinera (1902 oui, 2007 éteint).\nPour l'instant, deux lignes, 1 et 0, chacune avec sa date.",
+  "choix": [
+   [
+    "deux",
+    "Garder les deux lignes datées"
+   ],
+   [
+    "ancien",
+    "Coder l’état ancien, vers 1900-1920, seulement"
+   ],
+   [
+    "recent",
+    "Coder l’état récent seulement"
+   ],
+   [
+    "1/0",
+    "Fusionner en 1/0"
+   ]
+  ],
+  "cle": [
+   [
+    "salar",
+    "employer es, sa, issus de IPSE",
+    "Busquet 2010, introduction"
+   ]
+  ]
+ }
+]

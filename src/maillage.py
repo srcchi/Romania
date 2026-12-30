@@ -8,13 +8,15 @@ Lit    data/brut/etudes_zone.csv, data/brut/matrice_etude.csv
 
 Un lieu est cherché par son nom dans l'emprise de sa source (EMPRISES). Une nouvelle source doit y être ajoutée.
 """
-import csv, math, re, statistics, unicodedata, urllib.request, zipfile
+import csv, math, pickle, re, statistics, unicodedata, urllib.request, zipfile
 from collections import defaultdict
 from pathlib import Path
 
+import numpy as np
+
 RACINE = Path(__file__).resolve().parent.parent
 GEO = RACINE / "data/brut/geonames"
-PAYS = {"France": "FR", "Belgium": "BE", "Switzerland": "CH", "Spain": "ES", "Italy": "IT", "Andorre": "AD"}
+PAYS = {"France": "FR", "Belgium": "BE", "Switzerland": "CH", "Spain": "ES", "Italy": "IT", "Andorre": "AD", "Portugal": "PT"}
 
 # source : pays, latitudes min et max, longitudes min et max
 CROISSANT = ("FR", 45.6, 47, 0, 4)
@@ -33,7 +35,13 @@ EMPRISES = {
     "TPPSR": ("CH FR", 45.8, 47.6, 5.8, 7.7), "Gil81": ("CH", 45.9, 46.5, 6.8, 7.8),
     "Ku35": ("FR", 45, 45.5, 6.2, 7.1), "Ad81": ("FR", 47.7, 49.6, 5, 7.4), "Gue99": ("FR", 48.7, 49.5, -1.3, .5),
     "Sch03": ("IT FR", 43.7, 46, 6.8, 9.2), "Nic29": ("IT", 45.9, 46.3, 8, 8.5),
-    "Bert05": ("IT", 44.4, 44.8, 10.7, 11.1), "Gar10": ("IT CH", 45.5, 47.1, 8.5, 13.7)}
+    "Bert05": ("IT", 44.4, 44.8, 10.7, 11.1), "Pap75": ("IT CH", 36.4, 47, 6.6, 18.6), "Gar10": ("IT CH", 45.5, 47.1, 8.5, 13.7),
+    "AIS": ("IT CH FR", 37.5, 47, 6.6, 18.4), "ALF": ("FR IT CH", 42.4, 46.5, -1, 7.8), "ALD": ("IT CH", 45.6, 46.9, 9.9, 12.9), "ASLEF": ("IT", 45.7, 46.6, 12.3, 13.7),
+    "ALJA": ("FR", 44.7, 47, 5.1, 7.1), "ALP": ("FR IT", 43.4, 45.4, 5.1, 7.7),
+    "COD": ("ES FR AD IT", 37.9, 42.8, -1, 8.6), "Bus10": ("ES", 38.5, 42.6, -.5, 3.4), "Barn": ("ES", 38.5, 40.2, 1, 4.5), "DCVB": ("ES", 38.5, 40.2, 1, 4.5), "Atlas": ("ES", 38.5, 40.2, 1, 4.5),
+    "AISn": ("IT", 36.5, 47, 6.6, 18.6), "ALPI": ("ES PT", 36.8, 43.9, -9.6, -2.5), "Neg22": ("FR IT CH BE", 36.5, 51.3, -5.3, 18.6)}
+# points.json de l'ALF place Le Pont hors du canton de Vaud , Saint-Amour hors du Jura, Bernex hors de Genève
+ALF_CORRIGES = {"40": (46.65, 6.3167), "918": (46.4364, 5.3439), "936": (46.17617, 6.07188)}
 ZONES = {"Croissant": "Q21 QGB23 B21 G20 Q97", "Limousin": "C76 L", "Auvergne": "D38 D06 R20 R77",
          "Vivarais et Drôme": "M16 G22 Cl83 Bo73", "Alpes d'oc et Nice": "ChR77 DG22", "Gascogne": "Fl13 Le80",
          "Corbières et Roussillon": "Sal12 GrRo", "Catalogne et Franja": "GrOc GrOr", "Pays valencien": "GrVa",
@@ -52,19 +60,27 @@ def cle(s):
 def charger_geonames():
     """Index nom -> lieux (pays, lat, lon, classe, population, département), et communes de France."""
     GEO.mkdir(parents=True, exist_ok=True)
-    noms, communes = defaultdict(list), []
-    for p in PAYS.values():
-        z = GEO / f"{p}.zip"
-        if not z.exists():
-            tmp = z.with_suffix(".part")
-            urllib.request.urlretrieve(f"https://download.geonames.org/export/dump/{p}.zip", tmp)
-            tmp.replace(z)
-        for ligne in zipfile.ZipFile(z).open(f"{p}.txt"):
-            f = ligne.decode().rstrip("\n").split("\t")
-            if f[6] not in "PA" or f[7] in ("PPLX", "ADM1", "ADM2", "ADM3H", "ADM4H") or (p == "FR" and f[7] == "ADM3"): continue
-            r = (p, float(f[4]), float(f[5]), f[6], int(f[14] or 0), f[11], f[1])
-            for n in {cle(f[1]), *map(cle, f[3].split(","))}: noms[n].append(r)
-            if p == "FR" and f[7] == "ADM4": communes.append(r)
+    index = GEO / f"index_{'_'.join(PAYS.values())}.pickle"       # produit ici même ; à supprimer si les .zip changent
+    if index.exists():
+        noms, communes = pickle.loads(index.read_bytes())
+    else:
+        noms, communes = defaultdict(list), []
+        for p in PAYS.values():
+            z = GEO / f"{p}.zip"
+            if not z.exists():
+                tmp = z.with_suffix(".part")
+                urllib.request.urlretrieve(f"https://download.geonames.org/export/dump/{p}.zip", tmp)
+                tmp.replace(z)
+            for ligne in zipfile.ZipFile(z).open(f"{p}.txt"):
+                f = ligne.decode().rstrip("\n").split("\t")
+                if f[6] not in "PA" or f[7] in ("PPLX", "ADM1", "ADM2", "ADM3H", "ADM4H") or (p == "FR" and f[7] == "ADM3"): continue
+                r = (p, float(f[4]), float(f[5]), f[6], int(f[14] or 0), f[11], f[1])
+                for n in {cle(f[1]), *map(cle, f[3].split(","))}: noms[n].append(r)
+                if p == "FR" and f[7] == "ADM4": communes.append(r)
+        index.write_bytes(pickle.dumps((noms, communes), -1))
+    # points d'atlas que GeoNames ne donne pas sans ambiguïté : nom unique « localité, atlas n° », coordonnées de VerbaAlpina
+    if (ajouts := RACINE / "data/brut/lieux_ajoutes.csv").exists():
+        for r in csv.DictReader(open(ajouts, encoding="utf-8")): noms[cle(r["lieu"])].append((r["pays"], float(r["lat"]), float(r["lon"]), "A", 0, "", r["lieu"]))
     return noms, communes
 
 
@@ -89,6 +105,20 @@ def dans_emprise(r, source):
     return r[0] in pays.split() and s <= r[1] <= n and o <= r[2] <= e
 
 
+def localiser_etude(noms):
+    """Points de l'étude cherchés par nom et pays : {colonne: lieu GeoNames}, absents, homonymes possibles."""
+    lignes = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
+    etude, absents, suspects = {}, [], []
+    for col, (pays, nom) in enumerate(zip(lignes[2][9:], lignes[3][9:])):
+        if pays not in PAYS: continue
+        cand = [r for r in noms[cle(nom)] if r[0] == PAYS[pays] and r[5].startswith(ETUDE_DEP.get(nom, ""))]
+        if not cand: absents.append(nom); continue
+        m, homonyme = choisir(cand)
+        if homonyme: suspects.append(f"{nom} ({m[6]}, {m[5]})")
+        etude[col] = m
+    return etude, absents, suspects
+
+
 def france_romane(c):
     """Exclut Alsace, Corse, Basse-Bretagne et Pays basque, à grands traits."""
     lat, lon, dep = c[1], c[2], c[5]
@@ -101,12 +131,23 @@ def resume(d):
     return f"moyenne {statistics.mean(d):5.1f}  médiane {statistics.median(d):5.1f}  9e décile {d[int(.9 * len(d))]:5.1f}"
 
 
+def au_plus_pres(a, b, soi=False):
+    """Distance en km de chaque point de a au plus proche point de b ; soi : a et b sont la même liste, on s'ignore soi-même"""
+    b, sortie = np.array(b), []
+    for i in range(0, len(a), 1000):
+        cos = np.array(a[i:i + 1000]) @ b.T
+        if soi: cos[np.arange(len(cos)), np.arange(i, i + len(cos))] = -1
+        k = cos.argmax(1)        # le cosinus sert à choisir, km() à mesurer
+        sortie += [km(a[i + n], tuple(b[m])) for n, m in enumerate(k)]
+    return sortie
+
+
 def voisins(pts):
-    return [km(a, min((b for j, b in enumerate(pts) if j != i), key=lambda b: math.dist(a, b))) for i, a in enumerate(pts)]
+    return au_plus_pres(pts, pts, True)
 
 
 def couverture(pts, communes):
-    return [km(c, min(pts, key=lambda p: math.dist(c, p))) for c in communes]
+    return au_plus_pres(communes, pts)
 
 
 def main():
@@ -130,15 +171,8 @@ def main():
             confondus.append(lieu)
         pts[lieu] = xyz(*m[1:3])
 
-    lignes = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    etude, absents, suspects = [], [], []
-    for pays, nom in zip(lignes[2][9:], lignes[3][9:]):
-        if pays not in PAYS: continue
-        cand = [r for r in noms[cle(nom)] if r[0] == PAYS[pays] and r[5].startswith(ETUDE_DEP.get(nom, ""))]
-        if not cand: absents.append(nom); continue
-        m, homonyme = choisir(cand)
-        if homonyme: suspects.append(f"{nom} ({m[6]}, {m[5]})")
-        etude.append(xyz(*m[1:3]))
+    lieux_etude, absents, suspects = localiser_etude(noms)
+    etude = [xyz(*m[1:3]) for m in lieux_etude.values()]
 
     print(f"{len(pts)} lieux localisés sur {len(sources)}, {len(etude)} points de l'étude\n")
     print("ÉCART AU PLUS PROCHE VOISIN, en km")

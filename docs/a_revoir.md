@@ -1,6 +1,6 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 4325 lignes : 2302 confirmées, **2023 à revoir**. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 28071 lignes au 30/12/2026 : 2606 confirmées, **25465 à revoir**, dont 1756 des TPPSR, 2928 de Papanti , 13158 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 1691 de l'ALPI et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
 **Contrôle terminé** : 60 lignes au hasard relues à l'aveugle par Sami sur l'image de la source (`data/brut/controle/`), 58 valeurs conservées. Erreur estimée à 3 %, intervalle de confiance à 95 % de 0,4 à 11,5 %. Le contrôle ne mesure ni les oublis ni les extractions automatiques.
 
@@ -9,10 +9,11 @@ Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.
 Règle : Claude propose, Sami confirme avant toute modification de valeur.
 
 **À faire par Claude, dans l'ordre**
-1. Finir l'application rétrospective de `1/0` : Morin 2016 (M16, doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
-2. Dresser la liste des valeurs qui reposent sur une formule collective (Nicolet, « Tal »), à valider avant tout retrait.
-3. Relire ce qui reste de sources entamées : autres traits de Fleischer ; Saxon f044 (Gil81 p. 18) ; Chabrand (Queyras, Villard-Saint-Pancrace).
-4. Relire les 2023 valeurs à revoir, surtout Adam (357), Schädel 1903 (296), TPPSR (248), Dauzat 1938 (229), Guerlin (187). Traits à signe fin à lire sur image, pas dans le texte numérisé.
+1. Application rétrospective de `1/0` : **fait le 30/12/2026** (lots 61-82 et 61-82_bis).
+2. Valeurs fondées sur une formule collective : liste dressée le 30/12/2026, **fait le 30/12/2026** pour Chabrand (lots 83-87 et 83-87_bis).
+3. Relire ce qui reste de sources entamées : Chabrand, Villard-Saint-Pancrace et les 17 valeurs du Queyras propres à une commune (p. 9). Fleischer et Saxon f044 : faits.
+4. Lots 144-163 (Papanti) et 164-183 (atlas VerbaAlpina), 20 valeurs au hasard chacun, à l'aveugle : exports attendus de Sami. À décider : f003 en Surselva, `1/0` ou 1 (contexte accentuel). Contrôle par échantillon des TPPSR à préparer. Relire les 1824 valeurs plus anciennes à revoir, surtout Adam (357), Schädel 1903 (296), TPPSR (248), Dauzat 1938 (229), Guerlin (187). Traits à signe fin à lire sur image, pas dans le texte numérisé.
+   Lot 184-185 : définition de f091 et trait subordonné « ne maintenu », à trancher. Lot 186-197 : lectures des douze cartes sardes, à valider. Lot 198-212 : quinze mots ou titres du sud et de la Sicile, à valider. Lot 213-216 : Palerme, San Fratello, Alghero, article salat de l'Empordà, à trancher.
 5. Recouper Châteauneuf-sur-Isère (f058) avec Bouvier 1976, à récupérer (section 7).
 6. Plus tard : homonymes (section 4), zones vides (section 6), puis fusion dans la matrice. La pondération des traits est l'étape 2, à ne pas anticiper. Les points de transition restent dans l'échantillon, décision de Sami.
 
@@ -91,7 +92,6 @@ Saint-Pardoux, Rochefort, Latour, Chambon, Champs, Beauregard, Neuville, Saint-H
 Déjà distingués : Auzat (Puy-de-Dôme) et Auzat (Ariège), point ALF 791, Dompierre, Dompierre (Fribourg), Dompierre (Vosges), Roche (Vaud), Saint-Martin (Gers), Saint-Martin (Valais).
 
 ## 5. Restes des séances précédentes
-- f003 et c10 pour [kj] à 199, 273, 274 et 291. L'est lorrain offre un parallèle : [kj] y est attesté dans *cœur* (Adam 1881, p. 24).
 - Imparfait d'Éguzon vide ; l15 à Chamberet vide ; l08b à écouter chez Delpastre ; carte ALF 0823 de côté.
 
 - Châteauneuf-sur-Isère, f058 : 1 et 0, Morin se contredit entre texte et tableau. Provisoire, jugé problématique par Sami. À recouper avec Bouvier 1976.
@@ -120,4 +120,123 @@ Appliqué après accord de Sami : Latour-de-France, Maury, Vingrau, Cassagnes, P
 - **Calvados, f038, relu sur scan (Gue99 p. 45-67), passé à `1/0` après accord de Sami.** Mots distincts en [Cj] / [Cʎ], formes dites francisées ou influencées exclues : Anctoville 8/15, Brémoy 9/4, Caumont 14/2, Colombières 10/10, Cormolain 13/9, Feuguerolles-sur-Seulles 8/3, Grimbosq 17/3, Livry 9/14, Longraye 6/11, Maisons 4/14, Monfréville 19/2, Orbois 7/3, Rully 2/4, Saint-Denis-Maisoncelles 5/18, Saint-Georges-d'Aunay 9/10, Saint-Martin-des-Besaces 18/12, Torteval 14/7, Tracy-sur-Mer 7/14, Villers-Bocage 2/11. Marges coupées sur le scan (p. 50, 54, 56, 60, 63, 64) : comptes minimaux.
 - **Fleischer, f057 et g05**, relu sur scan et confirmé : aucun `1/0`, 29 valeurs ajoutées, mots cités en note. Ses autres traits ne sont pas relus.
 - **Gilliéron 1881**, relu sur scan et appliqué après accord de Sami : p01 `1/0` à Vex, Verbier, Lourtier, 0 ajouté à Mase, Saint-Martin, Vernamiège, Évolène, Orsières (moins sûrs) ; f044 `1/0` à Lourtier et Verbier ; p02 et p03 confirmés. Lecture supposée : les pointillés du tableau p. 22 valent *v* conservé. Planches en couleur non consultées.
-- **Sources à relire** : M16 (doubles lignes 1 et 0), C76, R20, GrRo k11, Aramits g01, Chamberet c02b.
+- **M16, C76, R20, GrRo k11, Aramits g01, Chamberet c02b** : relus le 30/12/2026, propositions ci-dessous.
+
+### Dernières sources relues le 30/12/2026 : propositions du lot 61-82, tranchées par Sami
+
+Relu : M16 p. 220-227, 238-239, 248-250, 257-258 sur image, annexe 4 (p. 514-527) dans le texte du PDF ; GrRo p. 39-40 sur scan ; C76, R20, L, Le80, Gil81 dans le texte seulement.
+
+**Réponses de Sami, appliquées le 30/12/2026.** Tout est suivi, sauf Châteauneuf-sur-Isère f060, mis à `1/0`. Nontron : f008 `1/0`, f058 reste 1, l06 reste 0. Lot 61-82_bis : Chilhac a03 `1/0`, Saint-Nazaire-en-Royans c01a et v03 `1/0`.
+- **Anneyron, [ə] maintenu ou non :** Morin n'explique pas le maintien, elle parle de « polymorphisme » (p. 224-225). Aucun contexte consonantique régulier : *feuille* [fØjə] / *abeille* [aˈbɛj], *lièvre* [ljɛrə] / *chèvre* [ʃjɛr], *chouette* [niʃulə] / *poule* [pul]. Dans *chemise*, « le e est à peine audible » (p. 515).
+- **Saint-Nazaire-en-Royans, témoins :** F. G. (n° 8) y est né ; son épouse (n° 9) est née à Beauregard-Barret, compétences « très partielles » (p. 218). Les formes en [ɔ] sont toutes dans la colonne de F. G.
+
+**A. À passer en `1/0`** (les deux lignes 1 et 0 deviennent une seule, sauf k11 et c01b à Saint-Martin, où il n'y a qu'une ligne)
+
+| Point | Trait | Preuve | Page |
+|---|---|---|---|
+| Anneyron | f058 | *lapin, chemin* en [i] et en [ɛ̃] ; *vin* seulement [vɛ̃] | M16 p. 239 |
+| Moras (Isère) | f058 | *lapin, chemin* en [i] et en [ɛ̃] ; *vin* seulement [vɛ̃] ; locuteur très partiel | M16 p. 239 |
+| Anneyron | c01b | chute : *langue, jambe, cuisse, vache, poule* ; [ə] : *chemise, neige* [plɛvə], *feuille, cheminée* | M16 p. 514-519 |
+| Saint-Nazaire-en-Royans | c01b | chute : *épine, avoine, cuite, droite* ; [ə] : *chouette, pluie, neige, feuille* | M16 p. 522-525 |
+| Bougé-Chambalud | c01b | chute : *femme, vache* ; [ə] : *chèvre, droite* (*droite* attribué par la position dans le tableau) | M16 p. 226-227, 250 |
+| Saint-Martin-en-Vercors | c01b | un mot de chaque côté : *femme* [fɛn], *chèvre* [ˈʃjurə] ; aujourd'hui codé 1 | M16 p. 226 |
+| Châteauneuf-de-Galaure | f139 | *manger* [miˈʒe] et [miˈʒa] | M16 p. 220-222 |
+| Châteauneuf-sur-Isère | c10 | *ici* [aˈki] et [aˈtʃi] | M16 p. 249 |
+| Chilhac | a03 | palatalisé : *degun, begut* ; non palatalisé : *agulhada, gusar, gulha* | R20 p. 471 |
+| Chamberet | c02b | [s] : *chantar* ; [ts] : *vacha* ; [(t)s] : *chavau* | L p. 7, 8, 10 |
+| Serrallonga | k11 | [u] : *puça, pols, plom, cotó, nou, solc* ; [o] : *llop, joves, roure, flor, ploma, capó*, etc. ; « vacil·lació entre ú i ó » ; aujourd'hui codé 0 | GrRo p. 39-40 |
+
+**B. Un seul mot alterne, les autres mots vont tous du même côté.** Proposé `1/0`, moins sûr
+- Anneyron, f139 : *manger* [miˈʒø] et [miˈʒa], mais *coucher, changer, accrocher* en [a] (p. 221-222, 518-519).
+- Anneyron, f012 : *pied* [pje], [pi], [pɛ], [pe], mais *lièvre* [ljɛrə], *miel* [mjɑ] (p. 257, 514-517).
+
+**C. À ne pas convertir**
+- Aramits, g01 : garder 0 (Luchaire, cité par Lespy), **retirer la ligne 1**. Lespy écrit que *etch* s'entend « dans cette partie du Béarn » : c'est une aire, pas la commune (Le80 p. 76).
+- Châteauneuf-sur-Isère, f060 : garder 1, **retirer la ligne 0**. *Droite* et *cuite* en [ts], *faite* [ˈfɛtə] isolé (M16 p. 249).
+- Saxon, f044 : garder les deux lignes, ce sont deux générations, donc deux états de langue (Gil81 p. 18). Point 3 de la reprise réglé si Sami est d'accord.
+- Châteauneuf-sur-Isère, f058 : toujours en attente de Bouvier 1976.
+- Limoges l08 : garder 1, l'auteur dit le changement « plus ordinaire que le maintien » et ne cite aucun mot en [s] (C76 p. 79).
+- Nontron l08 : garder 0. [ʒ] dans *meijou, preijou, sireijo* répond à un contexte régulier, le yod transposé (C76 p. 81). Nontron l15, *aigo* / *eigâ* : garder 0, alternance liée à l'accent. Nontron f023, *beû* / *bê* : garder 1, [ɛ] est la réduction de [ɛw].
+
+**D. Nontron, à trancher par Sami.** Chabaneau donne une règle et des exceptions, au moins deux mots de chaque côté. Au sens strict, et comme à Monfréville (19 contre 2), ce serait `1/0` :
+- f008 : S tombé (*têto*) ; conservé, parfois changé en [r], dans *espri, juste, jusquo* (p. 78). Ces mots peuvent être savants ou empruntés, Chabaneau ne le dit pas.
+- f058 : -N tombé (*fe, be, vezi, mati*) ; voyelle restée nasale dans *ren, seren* (p. 104). La note actuelle « vin, fin possibles selon les mots » est à corriger : Chabaneau donne *fi* pour Nontron et ne garde la nasale après I que dans les emprunts au français.
+- l06 : *pial, mial* seulement, contre la règle générale (p. 57).
+
+**E. Valeurs absentes du tableau, trouvées en relisant Morin**
+- Saint-Nazaire-en-Royans : un locuteur a [ɔ] final (*fenière* [feˈnɛrɔ], [baˈnardɔ] « lièvre », *corbeau* [ˈgrajɔ]), les autres [ə] ou zéro (p. 521-522). Proposé : c01a `1/0` au lieu de 1, v03 `1/0` à ajouter.
+- Saint-Sorlin-en-Valloire : *chèvre* [ʃjɛr], *vache* [vɔʃ]. Proposé : c01a = 1, c01b = 1.
+- Montmiral : *vache* [vaʃ], *chèvre* [ˈʃurə]. Proposé : c01a = 1, c01b `1/0`, un mot de chaque côté.
+- Un mot isolé, à mettre en note sans changer la valeur : *chèvre* en [ɔ] à Oriol et Clérieux, en [ə] à Saint-Agnan et Châteauneuf-de-Galaure (p. 226). Les formes de ce tableau sont attribuées aux communes par leur ordre.
+
+## Valeurs fondées sur une formule collective (30/12/2026) : propositions, rien n'est appliqué
+
+Lu dans les textes numérisés pour Nicolet, Chabrand et Griera. Pour les autres sources, tri d'après les notes déjà présentes dans le CSV.
+
+**1. Le lieu est nommé dans la formule : garder**
+- **Nicolet, 12 lignes** (Antronapiana et Bognanco, § 66-73). L'auteure écrit « in Antr. Tal Bogn. » : les deux points sont nommés à part. « Tal » désigne « la plupart » des villages de la vallée sans Antrona (p. 9), donc aucun village précis : ne jamais s'en servir seul. f042 à Bognanco : le § 73 ne nomme pas le lieu, mais « -ARE [...] in Antr. Tal Bogn. : *andá, maná* » (p. 12) le fait.
+- **Nicolet, Tappia, f038** : la note « preuve sur BL seulement » est à compléter, *pyümp* PLUMBU y est donné (p. 76-77).
+- **Griera, parler apitxat, 16 lignes** : Gandia, Algar, Sagunt, Olocau nommés comme inclus, Sueca et Cullera comme exclus (GrVa p. 24). Betxí, nommé aussi, n'est pas codé.
+- **Griera, k06, 22 lignes** : villages énumérés un par un (GrOc p. 45-46).
+
+**Réponses de Sami sur Chabrand, appliquées le 30/12/2026.** Queyras : 81 lignes gardées, sept points indépendants. f078 = 1 ajouté aux cinq autres communes. Briançon : 9 lignes gardées, formule en note. Restent à revoir au Queyras les 17 valeurs relevées commune par commune (p. 9), non posés dans le lot.
+- **Barcelonnette et Embrun, rien n'est retiré :** la réponse cochée (« retirer ») et la remarque (« on peut déduire ») se contredisaient. **Réglé** (lot 83-87_bis) : les dix valeurs de Barcelonnette passent à La Condamine-Châtelard, avec f078 = 0 (Sami : langue pro-drop, les pronoms de la p. 7 existent sans être obligatoires) ; Embrun gardé d'après le texte p. 157 ; Briançon f042 reste 1.
+- **Textes manqués à la première lecture :** Chabrand p. 150-159. Proverbes de Briançon, paraboles d'Oulx, du Pragelas (Fenestrelle), du Monêtier, d'Embrun, de la vallée de Barcelonnette (traduite par le curé de la Condamine). Ils nomment presque tous un lieu : Oulx, Fenestrelle et Le Monêtier peuvent devenir des points, à proposer à Sami.
+- **Recoupement possible :** l'ALF a un point à Aiguilles (981), Guillestre (980), Barcelonnette (889) et Chorges (879).
+
+**2. Chabrand, Queyras : 81 lignes, tranché.** L'énoncé vaut pour le Queyras, soit le canton d'Aiguilles, dont les sept communes sont nommées p. 4. C'est contraire à la règle sur les cantons. En faveur du maintien : l'auteur signale les écarts commune par commune (Arvieux, Ristolas, Aiguilles, Château-Ville-Vieille). Proposé : garder, formule en note.
+- f078 à Molines et Saint-Véran : 0 confirmé, les deux communes sont nommées dans la grammaire (p. 17). « Dans les autres communes, au contraire », le pronom est exprimé : f078 = 1 pourrait être ajouté aux cinq autres. Mais la p. 7 dit que le Queyras conjugue « généralement sans le pronom » : les deux passages se contredisent.
+
+**3. Chabrand, vallées et environs : 20 lignes à retirer**, sauf si Sami applique la règle de la localisation approximative
+- Barcelonnette, 10 lignes : « la vallée de Barcelonnette ».
+- Embrun, 6 lignes : « l'Embrunais ».
+- Briançon, 4 lignes sur 9 : f008 (« environs de Briançon »), f078 (« le Briançonnais »), v03 et c01a (aucune forme de singulier donnée pour Briançon). Garder f025, f042, f063, v02 et c05 : « à Briançon », avec formes (p. 6-7).
+
+**4. Déjà confirmé par Sami, signalé sans proposition de retrait**
+- Adam, f038 : 105 communes, « dans toutes les communes », sans forme propre au lieu.
+- Schädel, i05 : 11 points nommés dans l'aire, exemples en PL seulement. Six autres points ont été retirés pour une raison voisine.
+- Dauzat 1938, c02b : 8 communes limites, côté déduit du texte.
+- Gilliéron, p01 : 5 villages, « recueillis partout ».
+- Fleischer, f057 : 3 points nommés par leur région (Benauge, Pays de Buch, Bordelais).
+
+## Fleischer, traits restants, relus sur scan le 30/12/2026, tranchés par Sami et appliqués (lot 88-92)
+
+- **f058, erreur de Claude** : 24 points codés 1, alors qu'une voyelle finale nasale ou demi-nasale vaut 0 (`croissant.md`, E). Proposé : 0 à neuf points, `1/0` à trois, 1 confirmé à douze (p. 62). À ajouter : 0 à Bagnères-de-Luchon, [ŋ] (p. 63). **Appliqué**, avec `1/0` aussi à Aas, Castillon, Le Mas-d'Azil et Moissac, choix de Sami : plusieurs formes orales, une nasale. Formes de chaque point en note. c09a et c09b sont laissés vides aux sept points `1/0`.
+- **g04** : à ajouter à Aas, Aureilhan, Artix, Saint-Gaudens et Tramezaïgues (p. 121-122). **Ajouté.**
+- **g03** (8 points), **g06** (10 points), **f022 et g01** (7 points) : valeurs retrouvées sur scan. Encore « à revoir », non posées dans le lot. Note corrigée pour f022 et g01 à Aas, Luchon et Castillon : [tʃ] et [tʃj], pas [tj].
+
+## Lot HTML en attente (30/12/2026) : textes de Chabrand, p. 150-160
+
+`data/produit/controle/relecture_107-124.html` : 137 valeurs nettes en six cas (nouveaux points Oulx, Fenestrelle, Le Monêtier-les-Bains ; compléments à Briançon, Embrun, La Condamine-Châtelard), puis douze points douteux. Rien n'est codé avant la réponse. Avant d'appliquer : élargir l'emprise de `ChR77` à l'Italie dans `src/maillage.py` (Oulx, Fenestrelle).
+
+## Vu sur les cartes des grandes isoglosses (romania.html)
+
+- **Modène, f145 = 0** (Bert05, proposé par Claude) : crée seul une boucle de géminées au nord de La Spezia-Rimini. La note dit déjà que les géminées sont peut-être graphiques. À vider ou à confirmer sur la page.
+- **Valeurs isolées de l'étude**, à ne pas modifier : Badia f051 = 0, Montsauche f078 = 0.
+
+## CA latin, lot 125-140, réponses de Sami appliquées le 30/12/2026
+
+- **Cas 141 à 143, répondus et appliqués :** formes palatalisées de *chat* = 1, [f] de Lanslebourg compris ; points sans forme nette laissés vides ; Normandie, îles et pays de Bray (29 points, *chat* [k], *chanter* [ʃ]) = `1/0`, un mot de chaque côté.
+- **ALF 250 *chat* :** `data/produit/alf/0250_f003_relecture.csv`. Toutes les formes sont validées. Sans forme : 40, 57, 75, 76, 872, 918.
+- **Saint-Pol (284), Vélines (634) :** `1/0`, un mot de chaque côté.
+- **Guerlin :** 22 valeurs 1 retirées, *klyoch* étant « la forme francisée ou relevant du territoire où c + a > ch » (p. 35) ; 20 communes en [k] ajoutées à 0 (p. 35 et 41).
+- **Atlas :** 70 formes validées, `data/brut/atlas_lus.csv`. Milan, Lugano, Bologne : deux valeurs gardées, étude 1, atlas 0.
+- **[kj] :** Vélu, Roeux f003 = 0, c10 = 1 ; Wavre, Godarville f003 = 1, c10 vide, c02a et c02b vides. Remarque de Sami : [k] + petit e est peut-être la prémisse de [kj].
+
+## Vérification de f003, demandée par Sami (30/12/2026)
+
+Règle de Sami : [k] = 0 ; [tʃ], [ʃ], [ts], [s] = 1 ; [kj] incertain.
+
+- **Trous :** f003 n'existe qu'à 288 lieux sur 838 dans `etudes_zone.csv`, car les autres sources codées n'y donnent pas de mot en CA. Le tri de l'ALF 233 (*chanter*) n'était pas sur la carte. Il y est maintenant, ainsi que 70 formes de l'atlas, `data/brut/controle/propositions_f003.csv`, **non validées**.
+- **Contrôle :** 297 valeurs ont un point ALF à moins de 25 km, 18 divergent : 17 de Guerlin (*cloche* [k], *chanter* [ʃ]) et Réville (étude 0, ALF [ʃ]). Vignettes normandes relues, le tri est juste. *Chanter* y est sans doute la forme française : il faut un autre mot, *chat* (ALF 250) ou *vache* (ALF 1349).
+- **Étude contredite par l'atlas :** Milan (*cavà, cald*), Lugano (*caminava, cald*), Bologne (*caparèla*) ont [k], l'étude met 1. En gris sur la carte, matrice inchangée.
+- **[kj] :** Wavre, Godarville, Vélu, Roeux en gris. Templeuve, Thieulain et Linselles restent à 0, avec c10 = 1, comme validé.
+
+## Adam 1881, relu le 30/12/2026, lot 93-106 tranché par Sami et appliqué
+
+Pages lues sur scan : 20 à 26, 29 à 38, 313 ; dans le texte numérisé : 27, 28, 309 à 312. Scan : n = p. + 59.
+
+- **Appliqué :** o01 `1/0` aux 30 points du groupe 2 ; o02 corrigé à quatre points, ajouté à 21 points (0), 45 points (1) et 4 points (`1/0`) ; c10 à Thézey, Martincourt, Saales, Saint-Blaise-la-Roche (0), Allain, Affracourt (`1/0`), gardé à 1 à Mandray, Provenchères et Lusse ; f035 et o01 à Circourt-sur-Mouzon, Saint-Amé, Raville, Lay-Saint-Remy ; f003, c02a, c02b à Rupt et Saulxures-sur-Moselotte, sur un seul mot. Notes de Laneuvelotte et Art-sur-Meurthe corrigées.
+- **Vide :** o02 à Mazelay (h « guttural », son entre [j] et [ʃ]) ; c02a et c02b à Mandray (graphie « cht »).
+- **Cause des erreurs d'o02 :** codé sur les mots isolés des p. 25-27, sans les listes par commune des p. 29 à 38.
+- **Conformes à la source :** 318 des 357 valeurs de départ. Elles restent « à revoir » tant que Sami ne les a pas validées. f003, c02a et c02b reposent sur la graphie de correspondants, souvent un seul mot par commune ; o02 à Crévic et Saint-Amé sur un ou deux mots.

@@ -1,0 +1,65 @@
+[
+ {
+  "rang": 169,
+  "lieu": "Chilhac",
+  "code": "a03",
+  "question": "/k, g/ palatalisés devant [y] : ces formes valent-elles pour Chilhac ?",
+  "ou": "Roux 2020, p. 463, 464 et 471",
+  "aide": "Tu as raison : aucune des formes de la p. 471 n'est attribuée nommément à Chilhac. Mais elles sont dans la section 6.2, « Le parler de Chilhac », qui annonce (p. 464) que Gilbert « se référera » toujours à ce parler, et que les différences avec les voisins seront indiquées. Aucune ne l'est ici. Palatalisés : degun, begut. Non palatalisés : agulhada, gusar, gulha. Aujourd'hui, deux lignes, 1 et 0. Je propose 1/0, avec « section sur Chilhac, commune non nommée pour ces formes » en note.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0, réserve en note"
+   ],
+   [
+    "vide",
+    "Retirer les deux lignes"
+   ],
+   [
+    "deux lignes",
+    "Garder les deux lignes actuelles"
+   ]
+  ],
+  "cle": [
+   [
+    "Ɉ",
+    "occlusive palatale sonore, [ɟ]",
+    "Déduit : Roux l'oppose à [g]"
+   ]
+  ]
+ },
+ {
+  "rang": 179,
+  "lieu": "Saint-Nazaire-en-Royans",
+  "code": "c01a et v03",
+  "question": "-A final : ajouter les formes en [ɔ] de F. G. ?",
+  "ou": "Morin 2016, p. 218, 521 et 522",
+  "aide": "L'épouse est le témoin 9 : née à Beauregard-Barret, compétences « très partielles » (p. 218). F. G. est le témoin 8, né à Saint-Nazaire, « très bonnes ». La fiche sépare les deux colonnes, et les formes en [ɔ] sont toutes dans celle de F. G. : [la gibɔlɔ] « jambe », [feˈnɛrɔ] « fenière », [grajɔ] « corbeau », [baˈnardɔ] « lièvre ». Dans la même colonne, [ə] : [la ˈbojə], [ʃjurə], [niʃulə]. Limites : l'enquête se fait à quatre, et F. G. a un début d'Alzheimer. Aujourd'hui c01a = 1, v03 absent. Je propose c01a 1/0 et v03 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "c01a 1/0 et v03 1/0"
+   ],
+   [
+    "1",
+    "Garder c01a = 1, [ɔ] en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ɔ final",
+    "[ɔ]",
+    "API, notation de Morin"
+   ],
+   [
+    "ə final",
+    "[ə]",
+    "API, notation de Morin"
+   ]
+  ]
+ }
+]

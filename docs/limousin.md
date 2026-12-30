@@ -25,7 +25,7 @@ C76 et l'ALF concordent sur Limoges, Saint-Junien, le Nontronnais et la région 
 
 | Trait | 1 | 0 | Source |
 |---|---|---|---|
-| f008 chute de -s devant consonne | Limoges ; Nontron, avec exceptions | Tulle (*testo, estre, espino*) | C76 p. 78, 110 |
+| f008 chute de -s devant consonne | Limoges ; Nontron `1/0` (reste dans *espri, juste, jusquo*) | Tulle (*testo, estre, espino*) | C76 p. 78, 110 |
 | f035 Cl > Cʎ (*clhau*) | Nontron | Tulle | C76 p. 65 |
 | f023 -ELLU > [ɛw] | Nontron (*beû* ~ *bê*, avec réduction finale facultative) | | C76 p. 49 |
 | f042 chute de -r à l'infinitif du 1er groupe | Nontron, Tulle, canton de Saint-Pierre-de-Chignac | | C76 p. 92-93, G27 p. 15 |
@@ -92,7 +92,7 @@ Le cours (E31OC9, p. 7-19) décrit un seul parler, celui de Marcelle Delpastre, 
 - Non traités par le cours : l07, l12 et l13. Pour l07, [du piˈti] est transcrit sans palatalisation, indice insuffisant pour coder 0.
 - f023 : le cours ne donne pas d'exemple de -ELLU transcrit. Laissé vide.
 - l10 en Périgord : le texte de Joan Ganhaire (p. 18-19) a *surtit, dubrit, surtiren*, sans -gu-, ce qui va dans le sens de C76 pour Périgueux et Ribérac. Pas de commune donnée, rien à coder.
-- **Point Chamberet** : ajouté d'après ce parler, à la demande de Sami. c02b y a deux lignes, 1 et 0, parce que [s] et [ts] alternent.
+- **Point Chamberet** : ajouté d'après ce parler, à la demande de Sami. c02b y vaut `1/0`, parce que [s] et [ts] alternent.
 - **Faisceau** : pour f008, l04, l09 et l14, Delpastre est du côté de Limoges et Nontron, contre Tulle ou le bas-limousin de C76. La limite passerait donc entre Chamberet et Tulle, sous réserve du siècle environ qui sépare les deux états de langue. La Corrèze n'équivaut pas au bas-limousin.
 - Incohérence du cours sur l08b : [s] et [z] sont dits postalvéolaires en général, mais *saumes* est transcrit avec [s], et *sortir* aussi. À écouter dans l'enregistrement de Delpastre.
 - Traits du cours sans limite interne connue au limousin, gardés pour la comparaison avec le languedocien : réduction de l'opposition /e/ ~ /ɛ/ au profit de la longueur (p. 10), [u] et [i] prétoniques > [y] (p. 11), [v] épenthétique dans *auvir* (p. 13, aussi à Nontron, C76 p. 45), chute de -G- intervocalique (p. 13), recul d'accent dans *clardat* [ˈkjardɔ] (p. 9).

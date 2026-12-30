@@ -1,0 +1,1240 @@
+[
+ {
+  "rang": 107,
+  "lieu": "Oulx",
+  "code": "26 valeurs",
+  "question": "Nouveau point. Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Chabrand et Rochas 1877, p. 152-153",
+  "aide": "Traduit par M. Bermond, d'Oulx.\nLes points douteux sont posés à part, plus bas.\n\nf002 = 1 : le plu jouve, sa plu belle ganache (MAGIS 'more' replaced by PLUS)\nf003 = 1 : chans, chansouns, pecha, chabrot ; exception : cassine (Velar palatalisation: k > *ky / _a)\nf008 = 1 : eilougna, deibauchâ, deigailla, ei « est » ; exceptions : bisca, domestiquei (Deletion of S in codas)\nf012 = 0 : mort, col, fore, bot (Diphthongisation of stressed -Ĕ/Ŏ-)\nf021 = 1 : sauta, autre (Velariseation of L in coda)\nf042 = 1 : garda, pourta, tua, intra, pria (1st group infinitives lose their -R when spoken)\nf046 = 1 : douna, pourta, coumensa (Prestressed O > [u])\nf052 = 0 : arriba, retrouba ; exception : trouva (P > *b > v)\nf055 = 1 : pa gaire de joû (DIE(M) 'day' replaced by *diurnu(m))\nf057 = 0 : famine, dounave, cassine (n > 0 / V_V)\nf060 = 0 : a fai tua (*çt, *jt > [ʧ])\nf063 = 1 : sanda, valé (Deletion of final (Romance) *t in stressed syllable)\nf070 = 1 : qué pai, quellou (*ecce > *accu (in demonstratives))\nf072 = 1 : din, dinz (IN > *de intus 'in')\nf074 = 0 : dounave, minjavan (C deletion in -ABA- 1st group imperfects)\nf075 = 1 : avie (C deletion in -EBA- 2nd group imperfects)\nf078 = 1 : ou s'en ei ana, a siou, oul a agu (Non-null subject)\nf085 = 1 : oul a agu, oul a coumensa, ou s'en ei ana ; coumença isolé (Narration in the present perfect)\nf091 = 0 : a siou pa mai digne (Double negation)\nf097 = 1 : soun paire, soun ben (Possessive SUUM > *soN)\nf101 = 0 : soun paire, votre fraire (Determiner before a possessive form)\nf102 = 0 : se rempli, se bitte (Pronoun SE > si)\nf141 = 0 : soun paire l'a vi, votre fraire ei arriba (Subject doubling by a proclitic pronoun)\nc05 = 1 : la crosa, de sebata, de garça, contre le singulier en -e, cassine (pluriels en -a distincts du singulier)\nv03 = 0 : grande famine, cassine, oure, en -e (-A final > [o])\nv06 = 0 : paire, fraire ; frère une fois (-TR- > [r])",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien ajouter pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 108,
+  "lieu": "Fenestrelle",
+  "code": "23 valeurs",
+  "question": "Nouveau point. Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Chabrand et Rochas 1877, p. 153-155",
+  "aide": "« vallée de Pragelas », traduit par M. Bourlot, curé de Fenestrelles, origine inconnue ; proverbes sans auteur. Réserve : le titre dit « vallée de Pragelas », Fenestrelle est la cure du traducteur, comme à La Condamine.\nLes points douteux sont posés à part, plus bas.\n\nf002 = 1 : le plus giouve, la plus belle robe (MAGIS 'more' replaced by PLUS)\nf012 = 0 : mort, col, vol (Diphthongisation of stressed -Ĕ/Ŏ-)\nf023 = 0 : annel, vel (Vocalisation of -ELLU(M) > *-ɛaw)\nf025 = 0 : annel, vel (-ELLU > -e)\nf042 = 1 : gardà, manquà, intrà, mingia (1st group infinitives lose their -R when spoken)\nf057 = 0 : fontana, lane, putane, donave (n > 0 / V_V)\nf060 = 0 : fait, leit (*çt, *jt > [ʧ])\nf063 = 1 : ana, peccià, vengu, perdu ; valets, fait, dit et vit gardent -t dans la graphie (Deletion of final (Romance) *t in stressed syllable)\nf070 = 1 : quel, que païs (*ecce > *accu (in demonstratives))\nf072 = 1 : dins, din (IN > *de intus 'in')\nf074 = 0 : amingiavou, donave (C deletion in -ABA- 1st group imperfects)\nf075 = 1 : avia, revenian, voulia (C deletion in -EBA- 2nd group imperfects)\nf078 = 1 : al a agu, a voulia pas, tu sià (Non-null subject)\nf085 = 1 : al a dissipà, a s'é levà, al a demandà ; prétérits minoritaires : alla, manda, sourtit (Narration in the present perfect)\nf091 = 0 : a voulia pas intrà, soun pas mei digne ; exception : ne te fiè pas (Double negation)\nf097 = 1 : soun paire, son ventre (Possessive SUUM > *soN)\nf101 = 0 : soun paire, voutre fraire (Determiner before a possessive form)\nf102 = 0 : se fermà, s'é levà (Pronoun SE > si)\nf106 = 0 : d'esse appelà (Epenthesis of /t/ in *-sre (> *stre))\nf141 = 1 : le paire al a fait, le figl a gli a dit, voutre fraire al é tournà (Subject doubling by a proclitic pronoun)\nc05 = 1 : la fenna, touta la fontana, la feta, contre le singulier fenne (pluriels en -a distincts du singulier)\nv03 = 0 : grande famine, campagne, fenne, en -e (-A final > [o])\nv06 = 0 : paire, fraire (-TR- > [r])",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien ajouter pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 109,
+  "lieu": "Le Monêtier-les-Bains",
+  "code": "27 valeurs",
+  "question": "Nouveau point. Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Chabrand et Rochas 1877, p. 155-156",
+  "aide": "« patois du Monêtier », sans traducteur nommé. Réserve : le livre écrit seulement « le Monêtier ». Je lis Le Monêtier-les-Bains, près de Briançon, pas Monêtier-Allemont.\nLes points douteux sont posés à part, plus bas.\n\nf002 = 1 : lou plu jouve, la plus bella roba (MAGIS 'more' replaced by PLUS)\nf003 = 1 : pecha, chabrot, charié ; exception : camarade (Velar palatalisation: k > *ky / _a)\nf021 = 1 : aoutre, un seul mot ; -l final gardé : vel, couol (Velariseation of L in coda)\nf023 = 0 : vel, un seul mot (Vocalisation of -ELLU(M) > *-ɛaw)\nf025 = 0 : vel, un seul mot (-ELLU > -e)\nf042 = 1 : garda, trouba, tua, pria, entra (1st group infinitives lose their -R when spoken)\nf046 = 1 : douna, pourta, sourtigué (Prestressed O > [u])\nf052 = 0 : trouba, retrouba, arribé (P > *b > v)\nf055 = 1 : paouc de jours (DIE(M) 'day' replaced by *diurnu(m))\nf057 = 0 : famina, fena, persona (n > 0 / V_V)\nf063 = 1 : sanda, pecha ; bot, valès (Deletion of final (Romance) *t in stressed syllable)\nf064 = 1 : de fena perdua (Deletion of intervocalic T in poststressed position)\nf070 = 1 : iquaou, iqueta, eiquelou (*ecce > *accu (in demonstratives))\nf072 = 1 : diens (IN > *de intus 'in')\nf074 = 0 : baillava, minjavan, dansavan (C deletion in -ABA- 1st group imperfects)\nf075 = 1 : avia, avié (C deletion in -EBA- 2nd group imperfects)\nf078 = 1 : aoul éra, aoû se levé, a ne siou (Non-null subject)\nf081 = 1 : ané, mandé, levé, demandé (3SG preterite in -è(c))\nf085 = 0 : ané, mandé, levé, au prétérit (Narration in the present perfect)\nf091 = 1 : a ne siou pas, aou ne vourgué pas (Double negation)\nf097 = 1 : soun père, soun ben (Possessive SUUM > *soN)\nf101 = 0 : soun père, vaotre frère (Determiner before a possessive form)\nf102 = 0 : se levé, se tapé (Pronoun SE > si)\nf106 = 0 : d'eissei appela (Epenthesis of /t/ in *-sre (> *stre))\nf141 = 0 : soun père l'entrevegué, lou père lour fazé (Subject doubling by a proclitic pronoun)\nc01a = 0 : granda famina, roba, terra, en -a (-A final > [ə])\nv03 = 0 : granda famina, roba, terra, en -a (-A final > [o])",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien ajouter pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 110,
+  "lieu": "Briançon",
+  "code": "13 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Chabrand et Rochas 1877, p. 150-151",
+  "aide": "Proverbes de Briançon.\nLes points douteux sont posés à part, plus bas.\n\nf003 = 1 : chabro, chantan, chava, vacha, moucho (Velar palatalisation: k > *ky / _a)\nf012 = 1 : duer, mouer, bouero ; exception : corna (Diphthongisation of stressed -Ĕ/Ŏ-)\nf021 = 1 : aoubre, aout (Velariseation of L in coda)\nf046 = 1 : toumba, tourno (Prestressed O > [u])\nf055 = 1 : le jou de l'Ascensioun (DIE(M) 'day' replaced by *diurnu(m))\nf057 = 0 : feno, plano, grano, farino (n > 0 / V_V)\nf072 = 1 : din (IN > *de intus 'in')\nf091 = 0 : tu saurè pa, cha pa, ei pas (Double negation)\nf097 = 1 : soun chin, soun luo (Possessive SUUM > *soN)\nf101 = 0 : soun chin, sa feno (Determiner before a possessive form)\nf102 = 0 : se battan, se prenon (Pronoun SE > si)\nf141 = 0 : le reirard ei, le meineage vai (Subject doubling by a proclitic pronoun)\nv06 = 0 : peyra, preyre, mayre, darreyre (-TR- > [r])",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien ajouter pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 111,
+  "lieu": "Embrun",
+  "code": "25 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Chabrand et Rochas 1877, p. 157-158",
+  "aide": "Texte en « patois d'Embrun ».\nLes points douteux sont posés à part, plus bas.\n\nf003 = 1 : pecha, champ, chant, chabrot, chau ; exceptions : cadet, escarta (Velar palatalisation: k > *ky / _a)\nf008 = 0 : mestre, estre, esta, vouestre, eslounia (Deletion of S in codas)\nf012 = 1 : puercs, boueno, mouort, couentro, vouestre (Diphthongisation of stressed -Ĕ/Ŏ-)\nf021 = 1 : saouto, saouf ; coual, ciel gardent -l (Velariseation of L in coda)\nf023 = 1 : véou, aqueou (Vocalisation of -ELLU(M) > *-ɛaw)\nf025 = 0 : véou, aqueou (-ELLU > -e)\nf046 = 1 : douna, appourta, sourtec (Prestressed O > [u])\nf052 = 0 : troubar, arriba, retrouba (P > *b > v)\nf055 = 1 : pauc de jourchs (DIE(M) 'day' replaced by *diurnu(m))\nf057 = 0 : famino, uno, boueno (n > 0 / V_V)\nf063 = 1 : toucha, arriba, pardu (Deletion of final (Romance) *t in stressed syllable)\nf070 = 1 : aqueou, aco (*ecce > *accu (in demonstratives))\nf072 = 1 : din (IN > *de intus 'in')\nf074 = 0 : dounavo, manjavoun (C deletion in -ABA- 1st group imperfects)\nf075 = 1 : avio, voulio (C deletion in -EBA- 2nd group imperfects)\nf081 = 1 : partec, anec, mandec, levec (3SG preterite in -è(c))\nf085 = 0 : partec, anec, levec, au prétérit (Narration in the present perfect)\nf091 = 0 : voulio pa intrar, siou plus dini (Double negation)\nf094 = 1 : embe mous amis, embe iou (CUM > *APUD > (d)amb 'with')\nf095 = 0 : embe mous amis, embe iou (CUM > *APUD HOQUE > avec 'with')\nf097 = 1 : soun père, soun ben (Possessive SUUM > *soN)\nf101 = 0 : soun père, vouestre frère (Determiner before a possessive form)\nf102 = 0 : se levec, se mette (Pronoun SE > si)\nf106 = 1 : d'estre appela (Epenthesis of /t/ in *-sre (> *stre))\nf141 = 0 : lou père partagec, vouestre frère es arriba (Subject doubling by a proclitic pronoun)",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien ajouter pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 112,
+  "lieu": "La Condamine-Châtelard",
+  "code": "23 valeurs",
+  "question": "Ces valeurs lues dans le texte te conviennent-elles ?",
+  "ou": "Chabrand et Rochas 1877, p. 158-160",
+  "aide": "Texte « de la vallée de Barcelonnette » traduit par le curé de la Condamine, origine inconnue ; proverbes sans auteur.\nLes points douteux sont posés à part, plus bas.\n\nf002 = 1 : lou pu juiné, la pu bella roba (MAGIS 'more' replaced by PLUS)\nf003 = 1 : petcha, toutcha, tschabret, vachas ; exceptions : campagnia, cat, escauda (Velar palatalisation: k > *ky / _a)\nf008 = 0 : estré, vouestré, esluania, esta (Deletion of S in codas)\nf012 = 1 : pouarcs, mouart, bouana, couantra, fouarça (Diphthongisation of stressed -Ĕ/Ŏ-)\nf025 = 0 : vèou, annèou (-ELLU > -e)\nf046 = 1 : douna, appourta, sourti (Prestressed O > [u])\nf055 = 1 : paou dé jours, zours (DIE(M) 'day' replaced by *diurnu(m))\nf057 = 0 : famina, bouana, una (n > 0 / V_V)\nf060 = 1 : ditch, fatchia ; aussi di, fa (*çt, *jt > [ʧ])\nf063 = 1 : santa, dissipa, vengu (Deletion of final (Romance) *t in stressed syllable)\nf070 = 1 : aquéou, aquéous, aco (*ecce > *accu (in demonstratives))\nf072 = 1 : dins (IN > *de intus 'in')\nf074 = 0 : dounava, mangeavoun (C deletion in -ABA- 1st group imperfects)\nf075 = 1 : avia, voulia (C deletion in -EBA- 2nd group imperfects)\nf091 = 0 : voulia pa intrar, siou pus digné (Double negation)\nf094 = 1 : émé mous amis, émé iou (CUM > *APUD > (d)amb 'with')\nf095 = 0 : émé mous amis, émé iou (CUM > *APUD HOQUE > avec 'with')\nf097 = 1 : soun pèré, soun bèn (Possessive SUUM > *soN)\nf101 = 0 : soun pèré, vouestré frèré (Determiner before a possessive form)\nf102 = 0 : s'és jita, réjouissèn-sé (Pronoun SE > si)\nf106 = 1 : d'estré appela (Epenthesis of /t/ in *-sre (> *stre))\nf141 = 0 : vouestré frèré és révéngu, soun pèré l'a apperçu (Subject doubling by a proclitic pronoun)\nv06 = 0 : païré, fraïre ; aussi pèré, frèré (-TR- > [r])",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien ajouter pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 113,
+  "lieu": "Oulx, Fenestrelle",
+  "code": "c01a, k05",
+  "question": "-A final écrit -e : quel timbre ?",
+  "ou": "Chabrand et Rochas 1877, p. 152-155",
+  "aide": "Le singulier finit en -e : « une grande famine », « cassine », « campagne », « la fenne », « lane ». Le pluriel est en -a. Chabrand ne dit pas si ce -e est réduit, [ə] (c01a = 1), ou plein, [e] (k05 = 1). Je propose de laisser vide, faute de définition.",
+  "choix": [
+   [
+    "vide",
+    "Laisser vide"
+   ],
+   [
+    "c01a",
+    "[ə] : c01a = 1"
+   ],
+   [
+    "k05",
+    "[e] ou [ɛ] : k05 = 1, c01a = 0"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 114,
+  "lieu": "Oulx, Fenestrelle, Le Monêtier-les-Bains",
+  "code": "v02",
+  "question": "-S du pluriel : conservé ou tombé ?",
+  "ou": "Chabrand et Rochas 1877, p. 152-156",
+  "aide": "Les féminins n'ont jamais de -s : « de sebata », « de garça » (Oulx), « tré chiosa », « touta la fontana » (Fenestrelle), « de sabata », « de fena perdua » (Le Monêtier). Les masculins en ont souvent : « mous amis », « courrins », « valets », mais aussi « lou courrin », « lou couchou », « mou camarade ». Je propose 0, comme à Briançon, les masculins en note : leur -s peut n'être que graphique.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0 aux trois lieux, masculins en note"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 115,
+  "lieu": "Embrun, La Condamine-Châtelard",
+  "code": "f042",
+  "question": "-R des infinitifs en -ar : maintenu ?",
+  "ou": "Chabrand et Rochas 1877, p. 157-160",
+  "aide": "Le -r est écrit partout : « gardar, troubar, tuar, intrar, priar, far » (Embrun), « gardar, trouvar, intrar, priar, lavourar » (La Condamine). Les textes d'Oulx, Fenestrelle et du Monêtier ne l'écrivent pas, donc la différence semble voulue. Mais l'étude met 1 à Sanary et le trait parle de la forme dite. Je propose 0, « d'après la graphie » en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0 aux deux lieux, d'après la graphie"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 116,
+  "lieu": "Le Monêtier-les-Bains",
+  "code": "f008",
+  "question": "-S implosif : 1 ou 1/0 ?",
+  "ou": "Chabrand et Rochas 1877, p. 155-156",
+  "aide": "Amuï : « deipensa », « reiponsa », « deibaoucha », « einé ». Écrit : « estranjié », « vouostre » (mais « vaotre » ailleurs), « respoundé ». Au moins deux mots de chaque côté, donc 1/0 selon ta règle, sauf si tu tiens les formes en -s pour françaises ou graphiques. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Mettre 1, formes en -s en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 117,
+  "lieu": "Le Monêtier-les-Bains",
+  "code": "f012",
+  "question": "Diphtongaison de Ŏ tonique ?",
+  "ou": "Chabrand et Rochas 1877, p. 155-156",
+  "aide": "Diphtongué : « couol » (COLLU), « vouostre », « muérou ». Non diphtongué : « mort » (deux fois), « votre ». « Vostre » a donc les deux formes. Je propose 1, « mort » en note, car il est le seul mot sûr de l'autre côté.",
+  "choix": [
+   [
+    "1",
+    "Mettre 1, « mort » en note"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 118,
+  "lieu": "Fenestrelle",
+  "code": "f003",
+  "question": "CA latin : 1 malgré « caval » ?",
+  "ou": "Chabrand et Rochas 1877, p. 153-155",
+  "aide": "Palatalisé : « peccià », « ciabrin », « débauchia », « chouciés ». Non palatalisé : « caval » (deux fois, proverbes) et « campagne » (deux fois), peut-être piémontais ou italien. Je propose 1, « caval » et « campagne » en note.",
+  "choix": [
+   [
+    "1",
+    "Mettre 1, exceptions en note"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 119,
+  "lieu": "Fenestrelle",
+  "code": "f021",
+  "question": "L implosif vélarisé ?",
+  "ou": "Chabrand et Rochas 1877, p. 153-155",
+  "aide": "Vocalisé : « sauta », « autré ». Gardé : « voulp », « salv », et tous les -l finaux, « vel », « annel », « caval ». Deux mots de chaque côté devant consonne. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Mettre 1"
+   ],
+   [
+    "0",
+    "Mettre 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 120,
+  "lieu": "Oulx",
+  "code": "f025",
+  "question": "-ELLU > -e : un seul mot, « vée » ?",
+  "ou": "Chabrand et Rochas 1877, p. 152-153",
+  "aide": "« Un vée gra » (VITELLU), trois fois. Mais CAELU donne aussi « cée » : c'est peut-être la chute de tout -l après e, sans rapport propre avec -ELLU. Pas d'autre mot en -ELLU. Je propose 1, « un seul mot » en note.",
+  "choix": [
+   [
+    "1",
+    "Mettre 1, un seul mot en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 121,
+  "lieu": "La Condamine-Châtelard",
+  "code": "f052",
+  "question": "P > [b] ou > [v] ?",
+  "ou": "Chabrand et Rochas 1877, p. 158-159",
+  "aide": "Le traducteur donne lui-même les variantes entre parenthèses : « arriva (arriba) », « trouvar (troubar) », « rétrouva (rétrouba) ». Alternance déclarée, donc 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "0",
+    "Mettre 0, formes en v tenues pour françaises"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 122,
+  "lieu": "La Condamine-Châtelard",
+  "code": "c02a, c02b",
+  "question": "CHA : [tʃ], ou [ts] dans les proverbes ?",
+  "ou": "Chabrand et Rochas 1877, p. 159-160",
+  "aide": "La parabole note [tʃ] : « petcha », « toutcha », « tschabret », « tschaou ». Les proverbes, sans auteur ni commune, écrivent « couzza-te », « zours », « rezzunié », mais « vachas ». Ils peuvent venir d'un autre lieu de la vallée. Je propose c02a = 0 et c02b = 0 d'après la parabole, les proverbes en note.",
+  "choix": [
+   [
+    "0",
+    "c02a = 0 et c02b = 0, proverbes en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 123,
+  "lieu": "Briançon",
+  "code": "f002",
+  "question": "« Plus » : PLUS ou MAGIS ?",
+  "ou": "Chabrand et Rochas 1877, p. 150-151",
+  "aide": "PLUS : « pu aout », « pu aou », « pu bas ». MAGIS : « encaro may », « chantan may que le ja », « may de bren ». Répartition possible : PLUS devant adjectif, MAGIS seul ou devant de. Si c'est un contexte régulier, 1/0 ne s'applique pas. Je propose 1/0, la répartition en note, les deux types étant vivants.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0, répartition en note"
+   ],
+   [
+    "1",
+    "Mettre 1"
+   ],
+   [
+    "0",
+    "Mettre 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 124,
+  "lieu": "Briançon",
+  "code": "v05",
+  "question": "-N- > [r] : « uro » seul ?",
+  "ou": "Chabrand et Rochas 1877, p. 150-151",
+  "aide": "« Uro » (UNA) quatre fois, mais « feno », « plano », « grano », « farino » gardent n. Un mot-outil isolé face à une majorité : je propose 0, « uro » en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, « uro » en note"
+   ],
+   [
+    "1",
+    "Mettre 1"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ }
+]

@@ -20,6 +20,7 @@ BRUT, PROD = RACINE / "data/brut/alf", RACINE / "data/produit/alf"
 URL = "https://lig-tdcge.imag.fr/steamer/eclats/cartesALF/DZC/cartealf"
 LARGEUR = 6192              # échelle de travail : celle de la carte 0233, 300 dpi
 VW, VH = 190, 84            # taille d'une vignette
+COURTS = {"0250": 24}       # largeur minimale d'un mot, 40 par défaut : « chat » n'a que deux lettres
 
 def charger_carte(carte):
     f = BRUT / "images" / f"{carte}.png"
@@ -88,7 +89,7 @@ def numeros(c):
     est = (h >= 20) & (h <= 29) & (w >= 9) & (w <= 48) & (plein > .38)
     return [g for g in chaines(c[est], 6, 4) if cadre(g)[2] - cadre(g)[0] <= 62 and len(g) <= 3]
 
-def mots(c, boites):
+def mots(c, boites, large=40):
     """Formes en italique : ce qui a la taille d'une lettre, hors numéros, cadres de départements et frontières."""
     w, h = c[:, 2] - c[:, 0], c[:, 3] - c[:, 1]
     cadres = c[(w > 70) & (h >= 28) & (h <= 60) & (c[:, 4] < .4 * w * h)]
@@ -98,7 +99,7 @@ def mots(c, boites):
         return not ((B[:, 0] - 2 < x) & (x < B[:, 2] + 2) & (B[:, 1] - 2 < y) & (y < B[:, 3] + 2)).any()
     def aligne(g):      # des lettres partagent une ligne de base, pas les tirets d'une frontière
         bas = np.array([q[3] for q in g]); x0, _, x1, _ = cadre(g)
-        return x1 - x0 >= 40 and len(g) >= 2 and max(np.sum(np.abs(bas - v) <= 4) for v in bas) >= max(2, .6 * len(g))
+        return x1 - x0 >= large and len(g) >= 2 and max(np.sum(np.abs(bas - v) <= 4) for v in bas) >= max(2, .6 * len(g))
     G = chaines([tuple(q) for q in c if 13 <= q[3] - q[1] <= 48 and 5 <= q[2] - q[0] <= 90 and libre(q)], 16, 15)
     return [cadre(g) for g in G if aligne(g)]
 
@@ -212,7 +213,7 @@ def analyser(carte):
     pos, sur, P, autres = reperer(b, nums, att)
     # numéro illisible (collé à une frontière) : on garde sa position attendue
     boites = {p: cadre(nums[pos[p]]) if p in pos else (x - 27, y - 13, x + 27, y + 13) for p, (x, y) in zip(att, P)}
-    return im, set(att) - sur, apparier(mots(c, list(boites.values()) + [cadre(g) for g in autres]), boites)
+    return im, set(att) - sur, apparier(mots(c, list(boites.values()) + [cadre(g) for g in autres], COURTS.get(carte, 40)), boites)
 
 def vignette(im, w):
     x, y = centre(w); L = max(VW, w[2] - w[0] + 40)

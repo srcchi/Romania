@@ -1,0 +1,756 @@
+[
+ {
+  "rang": 125,
+  "lieu": "ALF, carte CHAT",
+  "code": "f003 = 0",
+  "question": "Ces 216 formes ont-elles bien [k] ou [g] ?",
+  "ou": "ALF, carte 250 CHAT, enquêtes 1897-1901",
+  "aide": "D'abord 131 formes en [k], puis 85 en [g], au sud. Le latin tardif a CATTU et GATTU. [g] n'est pas palatalisé, donc f003 = 0 aussi. Il suffit de repérer un intrus : les vignettes sont classées par son.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 126,
+  "lieu": "ALF, carte CHAT",
+  "code": "f003 = 1",
+  "question": "Ces 403 formes sont-elles bien palatalisées ?",
+  "ou": "ALF, carte 250 CHAT, enquêtes 1897-1901",
+  "aide": "D'abord 244 formes en [ʃ], puis, dans l'ordre, [tʃ], [tʃj], [t] palatal, [ts], [s], [θ], et les cas isolés [st] (954, 955) et [f] (973), déjà vus dans « chanter ». Toutes valent 1 selon ta règle.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 127,
+  "lieu": "ALF, carte CHAT",
+  "code": "vide",
+  "question": "Ces 14 points restent-ils vides ?",
+  "ou": "ALF, carte 250 CHAT, enquêtes 1897-1901",
+  "aide": "Le point a un autre mot (minon, miron), ou une initiale que je ne tranche pas : 146 Courtisols, [t], comme dans « chanter » ; 197 Sclayn, lettres superposées entre [k] et [t], alors que « chanter » y a [tʃ]. S'ajoutent six points sans forme retrouvée : 40, 57, 75, 76, 872, 918.",
+  "choix": [
+   [
+    "vide",
+    "Laisser vides"
+   ],
+   [
+    "sauf",
+    "Vides, sauf ce que je note en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 128,
+  "lieu": "Normandie, îles, pays de Bray",
+  "code": "f003",
+  "question": "« Chat » a [k], « chanter » a [ʃ] : quelle valeur ?",
+  "ou": "ALF, cartes 250 CHAT et 233 CHANTER",
+  "aide": "29 points d'un seul tenant : « chat » en [k] (première image), « chanter » en [ʃ] (seconde). Partout ailleurs, les deux mots concordent (572 formes), sauf à Saint-Pol et Vélines. La limite de « chat » suit la ligne Joret. « Chanter » me paraît être la forme du français, plus exposée. Selon la règle « un mot contre un », ce serait 1/0 ; mais une forme empruntée ne compte pas. Je propose 0, « chanter » en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, « chanter » [ʃ] en note comme forme française"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0, un mot de chaque côté"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 129,
+  "lieu": "Saint-Pol-sur-Ternoise (284)",
+  "code": "f003",
+  "question": "Deux formes pour chaque mot : 1/0 ?",
+  "ou": "ALF, cartes 250 et 233",
+  "aide": "« Chat » : [ko], et un composé en [ʃa-ko]. « Chanter » : [k] à Teneur, [ʃ] à Saint-Pol. La ville a la forme française, les villages voisins ont [k]. Je propose 0, le [ʃ] en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, [ʃ] en note"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 130,
+  "lieu": "Vélines (634)",
+  "code": "f003",
+  "question": "« Chat » en [s], « chanter » en [k] ?",
+  "ou": "ALF, cartes 250 et 233",
+  "aide": "À gauche « chat », à droite « chanter ». Vélines est au bord de la limite, et son numéro était déjà signalé comme douteux dans « docs/limousin.md ». Je propose 1/0, un mot de chaque côté, si tu lis bien les deux formes au point 634.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Mettre 1"
+   ],
+   [
+    "0",
+    "Mettre 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 131,
+  "lieu": "Calvados, 22 communes",
+  "code": "f003",
+  "question": "« Klyoch » vaut-il 1 ?",
+  "ou": "Guerlin de Guer 1899, p. 35 et 41",
+  "aide": "J'avais codé 1. Mais Guerlin dit lui-même que « klyoch » est « la forme francisée ou relevant du territoire où c + a > ch », sans dire laquelle des deux pour chaque commune. À La Ferrière-Harang, « cloche » a [ʃ], mais « chat » a [k] dans l'ALF. Je propose de vider ces 22 lignes. Communes : Anctoville, Asnières-en-Bessin, Blay, Cormolain, Dampierre, Isigny, Jurques, La Ferrière-Harang, La Vacquerie, Lingèvres, Livry, Longraye, Maisons, Maisy, Roucamps, Rully, Saint-Denis-Maisoncelles, Saint-Georges-d'Aunay, Saint-Martin-des-Besaces, Saint-Ouen-des-Besaces, Torteval, Vouilly.",
+  "choix": [
+   [
+    "vider",
+    "Retirer les 22 lignes"
+   ],
+   [
+    "garder",
+    "Garder 1, « peut-être francisé » en note"
+   ],
+   [
+    "sauf",
+    "Retirer, sauf celles que je note en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "klyok, kyok",
+    "[kʎɔk], [kjɔk]",
+    "Étapes 1 et 2 de KL, p. 32 et 41"
+   ],
+   [
+    "klyoch, kyoch",
+    "[…ɔʃ]",
+    "ch = [ʃ], graphie française"
+   ]
+  ]
+ },
+ {
+  "rang": 132,
+  "lieu": "Calvados, 20 communes",
+  "code": "f003",
+  "question": "Ajouter 0 là où Guerlin donne « klyok » ou « kyok » ?",
+  "ou": "Guerlin de Guer 1899, p. 35 et 41",
+  "aide": "Il appelle [k] « la forme normande ». 17 communes sont déjà codées 0. J'en avais oublié 20 : Etreham, Trévières, Cully, Fontenay-le-Pesnel, Lion, Missy, Ouistreham, La Villette, Bonnebosq, Saint-Jean-des-Essartiers, Saint-Pierre-du-Fresne (p. 35) ; Cartigny-l'Epinay, Castillon, Ellon, Hottot-les-Bagues, Mandeville, Saint-Marcouf, Le Molay, Noyers, Beaumont (p. 41). Un seul mot par commune. La marge droite de la p. 41 est coupée sur le scan. La Villette, Bonnebosq et Beaumont sont dits isolés dans leur série. Je propose de les ajouter à 0.",
+  "choix": [
+   [
+    "ajouter",
+    "Ajouter les 20 à 0, « un seul mot » en note"
+   ],
+   [
+    "sauf",
+    "Ajouter, sauf ceux que je note en remarque"
+   ],
+   [
+    "non",
+    "Ne rien ajouter"
+   ]
+  ],
+  "cle": [
+   [
+    "klyok, kyok",
+    "[kʎɔk], [kjɔk]",
+    "Étapes 1 et 2 de KL, p. 32 et 41"
+   ],
+   [
+    "klyoch, kyoch",
+    "[…ɔʃ]",
+    "ch = [ʃ], graphie française"
+   ]
+  ]
+ },
+ {
+  "rang": 133,
+  "lieu": "Milan, Lugano, Bologne",
+  "code": "f003",
+  "question": "L'étude met 1, l'atlas a [k] : que retenir ?",
+  "ou": "Atlas sonore du LISN, textes de la fable ; matrice de Boula de Mareüil et al. 2025",
+  "aide": "Les mots hérités ont [k] : CAVARE, CALDU, CAPPA. L'exemple de l'étude est « chacun », sans doute lu dans « ciascun ». La matrice de l'étude ne serait pas modifiée : la valeur 0 irait dans notre propre colonne, avec la divergence en note.",
+  "choix": [
+   [
+    "0",
+    "Retenir 0, divergence avec l'étude en note"
+   ],
+   [
+    "1",
+    "Garder la valeur 1 de l'étude"
+   ],
+   [
+    "deux",
+    "Garder les deux valeurs, une ligne par source"
+   ]
+  ],
+  "cle": [
+   [
+    "c, ch (Italie, Catalogne)",
+    "[k]",
+    "Orthographe italienne et catalane"
+   ],
+   [
+    "cj (Frioul)",
+    "[c] ou [tʃ]",
+    "Orthographe frioulane usuelle"
+   ],
+   [
+    "ch, tg (Grisons)",
+    "[tɕ]",
+    "Orthographe romanche usuelle"
+   ],
+   [
+    "ch (vallées vaudoises, Cogne)",
+    "[tʃ]",
+    "Déduit"
+   ],
+   [
+    "sh (Exilles)",
+    "[ʃ]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 134,
+  "lieu": "Catalogne, Aragon, Pays valencien",
+  "code": "13 points",
+  "question": "f003 = 0 pour ces 13 points : d'accord ?",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "aide": "Le catalan « cada » vient de CATA, les autres de CAPPA, CAPUT, CALOR. Rien de douteux. Lu dans la graphie du texte, sans écoute.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c, ch (Italie, Catalogne)",
+    "[k]",
+    "Orthographe italienne et catalane"
+   ],
+   [
+    "cj (Frioul)",
+    "[c] ou [tʃ]",
+    "Orthographe frioulane usuelle"
+   ],
+   [
+    "ch, tg (Grisons)",
+    "[tɕ]",
+    "Orthographe romanche usuelle"
+   ],
+   [
+    "ch (vallées vaudoises, Cogne)",
+    "[tʃ]",
+    "Déduit"
+   ],
+   [
+    "sh (Exilles)",
+    "[ʃ]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 135,
+  "lieu": "Ligurie, Alpes du Sud, Alghero",
+  "code": "17 points",
+  "question": "f003 = 0 pour ces 17 points : d'accord ?",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "aide": "« Cadun » (Menton, Monaco, Roquebrune) est de CATA UNU. « Calor », « calu » et « calur » peuvent être savants, mais aucune forme contraire n'apparaît. Lu dans la graphie du texte, sans écoute.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c, ch (Italie, Catalogne)",
+    "[k]",
+    "Orthographe italienne et catalane"
+   ],
+   [
+    "cj (Frioul)",
+    "[c] ou [tʃ]",
+    "Orthographe frioulane usuelle"
+   ],
+   [
+    "ch, tg (Grisons)",
+    "[tɕ]",
+    "Orthographe romanche usuelle"
+   ],
+   [
+    "ch (vallées vaudoises, Cogne)",
+    "[tʃ]",
+    "Déduit"
+   ],
+   [
+    "sh (Exilles)",
+    "[ʃ]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 136,
+  "lieu": "Piémont, Lombardie, Vénétie, Trentin, Romagne",
+  "code": "12 points",
+  "question": "f003 = 0 pour ces 12 points : d'accord ?",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "aide": "Rien de douteux, sauf Casnigo et Vittorio Veneto, sur le seul mot « calur », « calor ». Lu dans la graphie du texte, sans écoute.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c, ch (Italie, Catalogne)",
+    "[k]",
+    "Orthographe italienne et catalane"
+   ],
+   [
+    "cj (Frioul)",
+    "[c] ou [tʃ]",
+    "Orthographe frioulane usuelle"
+   ],
+   [
+    "ch, tg (Grisons)",
+    "[tɕ]",
+    "Orthographe romanche usuelle"
+   ],
+   [
+    "ch (vallées vaudoises, Cogne)",
+    "[tʃ]",
+    "Déduit"
+   ],
+   [
+    "sh (Exilles)",
+    "[ʃ]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 137,
+  "lieu": "Suisse, [k] : Tessin, Mesocco, Poschiavo, Surselva",
+  "code": "11 points",
+  "question": "f003 = 0 pour ces 11 points : d'accord ?",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "aide": "Surselva (Sagogn, Lumbrein, Rabius, Surcasti) : « cauld », « scaldau » ont c devant a, sauf erreur [k]. D'autres mots peuvent y être palatalisés, « tgaun » par exemple : la fable ne le montre pas. Lu dans la graphie du texte, sans écoute.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c, ch (Italie, Catalogne)",
+    "[k]",
+    "Orthographe italienne et catalane"
+   ],
+   [
+    "cj (Frioul)",
+    "[c] ou [tʃ]",
+    "Orthographe frioulane usuelle"
+   ],
+   [
+    "ch, tg (Grisons)",
+    "[tɕ]",
+    "Orthographe romanche usuelle"
+   ],
+   [
+    "ch (vallées vaudoises, Cogne)",
+    "[tʃ]",
+    "Déduit"
+   ],
+   [
+    "sh (Exilles)",
+    "[ʃ]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 138,
+  "lieu": "Palatalisés : Frioul, Dolomites, Grisons, vallées d'oc, Cogne",
+  "code": "14 points",
+  "question": "f003 = 1 pour ces 14 points : d'accord ?",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "aide": "Cogne n'a que « chaleu », peut-être refait sur le français. Tinizong a « tgod » mais « scaldava ». Lu dans la graphie du texte, sans écoute.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les points que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien retenir"
+   ]
+  ],
+  "cle": [
+   [
+    "c, ch (Italie, Catalogne)",
+    "[k]",
+    "Orthographe italienne et catalane"
+   ],
+   [
+    "cj (Frioul)",
+    "[c] ou [tʃ]",
+    "Orthographe frioulane usuelle"
+   ],
+   [
+    "ch, tg (Grisons)",
+    "[tɕ]",
+    "Orthographe romanche usuelle"
+   ],
+   [
+    "ch (vallées vaudoises, Cogne)",
+    "[tʃ]",
+    "Déduit"
+   ],
+   [
+    "sh (Exilles)",
+    "[ʃ]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 139,
+  "lieu": "Vélu (273), Roeux (274)",
+  "code": "f003, c10",
+  "question": "[k] + petit e dans « chanter » : 0 ?",
+  "ou": "ALF, cartes 250 et 233",
+  "aide": "« Chat » (à gauche) y a un [k] simple. Le son palatal de « chanter » (à droite) est donc conditionné par la nasale, comme à Templeuve, Thieulain et Linselles, que tu as validés à f003 = 0 et c10 = 1, et où « chat » a aussi [k]. Je propose la même chose ici.",
+  "choix": [
+   [
+    "0 et c10",
+    "f003 = 0, c10 = 1"
+   ],
+   [
+    "0",
+    "f003 = 0, c10 vide"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 140,
+  "lieu": "Wavre (199), Godarville (291)",
+  "code": "f003, c10",
+  "question": "[kj] dans « chanter » : 1 ?",
+  "ou": "ALF, cartes 250 et 233",
+  "aide": "« Chat » (à gauche) y commence par [t] suivi d'un son entre [j] et [ʃ], comme à Waremme (196), Dolhain (193) et Clerval (54). Ce n'est pas le [k] picard. Le [kj] de « chanter » (à droite) serait donc une variante de la palatale wallonne. Je propose f003 = 1, c10 vide.",
+  "choix": [
+   [
+    "1",
+    "f003 = 1, c10 vide"
+   ],
+   [
+    "0",
+    "f003 = 0, c10 = 1"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ }
+]

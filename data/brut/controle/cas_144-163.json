@@ -1,0 +1,342 @@
+[
+ {
+  "rang": 144,
+  "lieu": "Morcone",
+  "code": "f040",
+  "question": "PL latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 128 et suivante. Cherche le titre MORCONE.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (ciù, cianze)",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 145,
+  "lieu": "Lucera",
+  "code": "f060",
+  "question": "CT latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 177 et suivante. Cherche le titre LUCERA.",
+  "aide": "Mots à chercher dans le conte : fatto, fatta. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui",
+  "zero": "non (fatto, fat, fait)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 146,
+  "lieu": "Alba",
+  "code": "f039",
+  "question": "PL latin donne-t-il [kj] ?",
+  "ou": "Papanti 1875, p. 195 et suivante. Cherche le titre ALBA.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (cchiù, chiangere)",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 147,
+  "lieu": "Cortemilia",
+  "code": "f038",
+  "question": "PL latin est-il passé par [pj] ?",
+  "ou": "Papanti 1875, p. 199 et suivante. Cherche le titre CORTEMILIA.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui : [pj], ou [kj], [tʃ] qui en viennent",
+  "zero": "non : [pl]",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 148,
+  "lieu": "Cesena",
+  "code": "f035",
+  "question": "L est-il palatalisé après consonne ?",
+  "ou": "Papanti 1875, p. 224 et suivante. Cherche le titre CESENA.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (più, chiù, ciù)",
+  "zero": "non (plui)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 149,
+  "lieu": "Santa Fiora",
+  "code": "f088",
+  "question": "Les voyelles finales autres que -a sont-elles tombées ?",
+  "ou": "Papanti 1875, p. 243 et suivante. Cherche le titre SANTA FIORA.",
+  "aide": "Mots à chercher dans le conte : quando, tempo, primo, poco, tanto, fatto. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "tombées (quand, temp)",
+  "zero": "conservées (tempu, fato)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 150,
+  "lieu": "Sestola",
+  "code": "f060",
+  "question": "CT latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 302 et suivante. Cherche le titre SESTOLA.",
+  "aide": "Mots à chercher dans le conte : fatto, fatta. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui",
+  "zero": "non (fatto, fat, fait)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 151,
+  "lieu": "Napoli",
+  "code": "f040",
+  "question": "PL latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 311 et suivante. Cherche le titre NAPOLI.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (ciù, cianze)",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 152,
+  "lieu": "Castel Bolognese",
+  "code": "f039",
+  "question": "PL latin donne-t-il [kj] ?",
+  "ou": "Papanti 1875, p. 377 et suivante. Cherche le titre CASTEL BOLOGNESE.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (cchiù, chiangere)",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 153,
+  "lieu": "Castel Bolognese",
+  "code": "f040",
+  "question": "PL latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 377 et suivante. Cherche le titre CASTEL BOLOGNESE.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (ciù, cianze)",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 154,
+  "lieu": "Trani",
+  "code": "f116",
+  "question": "ND est-il assimilé en [nn] ?",
+  "ou": "Papanti 1875, p. 466 et suivante. Cherche le titre TRANI.",
+  "aide": "Mots à chercher dans le conte : quando, vendetta, piangendo. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (quanno)",
+  "zero": "non (quand, pianzendo)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 155,
+  "lieu": "Nola",
+  "code": "f035",
+  "question": "L est-il palatalisé après consonne ?",
+  "ou": "Papanti 1875, p. 472 et suivante. Cherche le titre NOLA.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (più, chiù, ciù)",
+  "zero": "non (plui)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 156,
+  "lieu": "Arnesano",
+  "code": "f088",
+  "question": "Les voyelles finales autres que -a sont-elles tombées ?",
+  "ou": "Papanti 1875, p. 477 et suivante. Cherche le titre ARNESANO.",
+  "aide": "Mots à chercher dans le conte : quando, tempo, primo, poco, tanto, fatto. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "tombées (quand, temp)",
+  "zero": "conservées (tempu, fato)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 157,
+  "lieu": "Brindisi",
+  "code": "f088",
+  "question": "Les voyelles finales autres que -a sont-elles tombées ?",
+  "ou": "Papanti 1875, p. 478 et suivante. Cherche le titre BRINDISI.",
+  "aide": "Mots à chercher dans le conte : quando, tempo, primo, poco, tanto, fatto. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "tombées (quand, temp)",
+  "zero": "conservées (tempu, fato)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 158,
+  "lieu": "Lecce",
+  "code": "f040",
+  "question": "PL latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 480 et suivante. Cherche le titre LECCE.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (ciù, cianze)",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 159,
+  "lieu": "Valchiusa",
+  "code": "f038",
+  "question": "PL latin est-il passé par [pj] ?",
+  "ou": "Papanti 1875, p. 504 et suivante. Cherche le titre VALCHIUSA.",
+  "aide": "Mots à chercher dans le conte : più, piangere. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui : [pj], ou [kj], [tʃ] qui en viennent",
+  "zero": "non : [pl]",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 160,
+  "lieu": "Perugia",
+  "code": "f060",
+  "question": "CT latin donne-t-il [tʃ] ?",
+  "ou": "Papanti 1875, p. 536 et suivante. Cherche le titre PERUGIA.",
+  "aide": "Mots à chercher dans le conte : fatto, fatta. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui",
+  "zero": "non (fatto, fat, fait)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 161,
+  "lieu": "Schio",
+  "code": "f042",
+  "question": "L'infinitif du 1er groupe a-t-il perdu son -R ?",
+  "ou": "Papanti 1875, p. 563 et suivante. Cherche le titre SCHIO.",
+  "aide": "Mots à chercher dans le conte : andare, fare, vendicare, sopportare, consolare, après di, per. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "perdu (andà)",
+  "zero": "conservé (andar)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 162,
+  "lieu": "San Marino",
+  "code": "f145",
+  "question": "Les géminées sont-elles simplifiées ?",
+  "ou": "Papanti 1875, p. 625 et suivante. Cherche le titre SAN MARINO.",
+  "aide": "Mots à chercher dans le conte : donna, spalle, vendetta, quella, fatta. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 163,
+  "lieu": "Strigno",
+  "code": "f059",
+  "question": "CT latin est-il palatalisé ?",
+  "ou": "Papanti 1875, p. 644 et suivante. Cherche le titre STRIGNO.",
+  "aide": "Mots à chercher dans le conte : fatto. S'il y a plusieurs versions pour la commune, lis la première. Le numéro de page peut être décalé d'une unité.",
+  "un": "oui (fait, fac)",
+  "zero": "non (fatto)",
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "pas de clé générale, notes de chaque traducteur"
+   ]
+  ]
+ }
+]

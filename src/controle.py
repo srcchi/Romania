@@ -1,6 +1,6 @@
 """Page de relecture à l'aveugle : python src/controle.py 01-10
 Lit data/brut/controle/cas_<lot>.json, extraits/<rang><a,b,c>.jpg et extraits/pages/ (pages entières).
-Les valeurs codées ne sont jamais écrites dans la page, sauf pour un cas à trancher (clé `choix`), où la relecture est déjà faite."""
+Les valeurs codées ne sont jamais écrites dans la page, sauf pour un cas à trancher (clé `choix`)."""
 import base64, html, json, sys
 from pathlib import Path
 
@@ -12,7 +12,7 @@ e = html.escape
 blocs = []
 for c in cas:
     imgs = sorted((D / 'extraits').glob(f"{c['rang']:02d}[a-z].jpg"))
-    assert imgs, f"pas d'extrait pour le cas {c['rang']}"
+    assert imgs or c.get('cle'), f"ni extrait ni formes pour le cas {c['rang']}"      # atlas numérisés : les formes tiennent lieu d'extrait
     assert not {'valeur', 'statut'} & set(c), 'la valeur codée ne doit pas figurer dans la page'
     img = lambda i: f'<img alt="{e(c["ou"])}" src="data:image/jpeg;base64,{base64.b64encode(i.read_bytes()).decode()}">'
     figs = ''.join(map(img, imgs))
@@ -25,19 +25,19 @@ for c in cas:
     choix = c.get('choix') or [('1', f"1 : {c['un']}"), ('0', f"0 : {c['zero']}"), ('1/0', '1 et 0 : les deux'),
              ('non dit', 'La source ne le dit pas pour ce lieu'), ('illisible', 'Je ne peux pas trancher')]
     radios = ''.join(f'<label><input type="radio" name="r{c["rang"]}" value="{v}"> {e(t)}</label>' for v, t in choix)
-    if 'choix' not in c:
+    if 'choix' not in c and imgs:
         cite = [('oui', 'Oui, avec un mot ou une forme'), ('groupe', "Oui, dans une liste, un groupe ou une limite, sans forme propre"),
                 ('non', "Non, il faut le déduire d'une aire ou d'une carte")]
         radios += '</fieldset><fieldset><legend>La source nomme-t-elle ce lieu ?</legend>' + ''.join(
             f'<label><input type="radio" name="c{c["rang"]}" value="{v}"> {e(t)}</label>' for v, t in cite)
     blocs.append(f'''<section data-rang="{c['rang']}" data-lieu="{e(c['lieu'])}" data-trait="{c['code']}">
 <h2>{c['rang']}. {e(c['lieu'])}</h2><p class="q">{e(c['question'])}</p>
-<p class="aide">{e(c['aide'])}</p><p class="src">{e(c['ou'])}</p>{cle}{figs}
+<p class="aide" style="white-space:pre-line">{e(c['aide'])}</p><p class="src">{e(c['ou'])}</p>{cle}{figs}
 <fieldset><legend>Ta lecture</legend>{radios}</fieldset>
 <label class="com">Remarque (facultatif)<textarea rows="2"></textarea></label></section>''')
 bis = all('choix' in c for c in cas)
 titre = f"{'Cas à trancher' if bis else "Relecture à l'aveugle"}, {lot}"
-intro = ('Tu as déjà relu ces cas. Mon codage et mon avis sont donnés, choisis ce que je dois faire.' if bis else
+intro = ('Mon codage et mon avis sont donnés, choisis ce que je dois faire.' if bis else
          "Lis l'extrait et réponds d'après la source seule. Mes valeurs ne sont pas dans cette page.")
 page = f'''<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>{titre}</title><style>

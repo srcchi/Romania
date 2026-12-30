@@ -72,7 +72,17 @@ Sources lues en texte numérisé, par passages. Toutes viennent d'archive.org ou
 - Ay79, Aymeric (1879), dialecte rouergat ; Sal12, Salow (1912), limite catalano-languedocienne
 - Le80, Lespy (1880), *Grammaire béarnaise* ; Fl13, Fleischer (1913), gascon d'après l'ALF ; scans archive.org : `studienzursprachgeographie` (complet, page n = p. + 17), `studienzursprachgeographiederga` (première partie seulement, s'arrête p. 68)
 - GrOr, GrOc, GrVa, GrRo, Griera, *Butlletí de Dialectologia Catalana* VII-X
-- TPPSR, Gauchat, Jeanjaquet, Tappolet (1925), *Tableaux phonétiques des patois suisses romands*
+- TPPSR, Gauchat, Jeanjaquet, Tappolet (1925), *Tableaux phonétiques des patois suisses romands* : 62 points, 35 traits, d'après les formes en API de Lexibank
+- Pescarini 2022, négation dans l'ALF et l'AIS (Zenodo 5820466), fourni par Sami, copié dans `data/brut/negation/` : exploité pour f091 (`src/negation.py`).
+- ALPI, extraits de Dubert-García (Zenodo 13898138 et 22707751), copiés dans `data/brut/alpi/` : exploités (`src/alpi.py`). Le site alpi.csic.es ne répondait pas le 30/12/2026.
+- BDLC (Corse et Gallura) : consultable, mais les mentions légales réservent la reproduction de la base. Pas de relevé systématique sans l'accord du laboratoire LISA.
+- Atlas linguistique de la Wallonie : en libre accès sur alw.uliege.be selon un compte rendu de 2024, site injoignable depuis cette machine le 30/12/2026. La copie d'archive.org vient d'un particulier, sans licence : ne pas l'utiliser.
+- Atlas picard (ALPic) : site APPI, anr-appi.univ-lille.fr, injoignable le 30/12/2026.
+- Sardaigne : aucun jeu téléchargeable trouvé en API par commune ; seuls f091 et Papanti sont codés, les cartes de l'AIS sont à lire sur NavigAIS (voir plus bas).
+- AIS, ALF, ALD, ASLEF, ALJA, ALP d'après VerbaAlpina 23/2 (dump SQL de 464 Mo, https://data.ub.uni-muenchen.de/507/) : 141 531 formes en API, 1019 enquêtes, extrait dans `data/brut/verbaalpina/`
+- Pas encore exploité : « Negation and negative concord in AIS and ALF examples », https://zenodo.org/records/5820466, 22 500 phrases, 1046 points ; Zenodo refuse mes requêtes (429)
+- Injoignables depuis le poste : AIS reloaded (www.ais-reloaded.uzh.ch), SyMiLa (symila.univ-tlse2.fr)
+- Pap75, Papanti (1875), *I parlari italiani in Certaldo* : 17 traits, 381 communes d'Italie. Appendice non exploité : Savoie, Istrie, wallon, provençal, catalan
 - Gil81, Gilliéron (1881), *Petit atlas phonétique du Valais roman*
 - Gue99, Guerlin de Guer (1899), *Essai de dialectologie normande*
 - Ad81, Adam (1881), *Les patois lorrains*
@@ -81,3 +91,11 @@ Sources lues en texte numérisé, par passages. Toutes viennent d'archive.org ou
 - Gar10, Gartner (1910), *Handbuch der rätoromanischen Sprache und Literatur*
 
 Téléchargées, sondées, pas exploitées : Bruneau, *Étude phonétique des patois d'Ardenne* (93 villages, la plus prometteuse) ; Bloch, Vosges méridionales ; Ascoli, *Saggi ladini* ; Salvioni, Milan ; Mushacke, Montpellier ; Zaun, Aniane ; Barnils, Alicante ; Koschwitz, félibres ; Luchaire, Gascogne.
+
+### État des sites au 30/12/2026
+
+- Adresses exactes, serveurs muets chez Claude, et chez Sami vraisemblablement aussi : alw.uliege.be, alpi.csic.es, anr-appi.univ-lille.fr, www.ais-reloaded.uzh.ch. À retenter plus tard.
+- **NavigAIS répond** (G. Tisato, CNR, https://navigais-web.pd.istc.cnr.it) : les 1705 cartes de l'AIS, lisibles, avec l'index des localités. Remplace AIS reloaded. Douze cartes lues pour la Sardaigne (`src/ais.py`). Images : `AIS_karte/Karte0342.dzi`, numéro sur quatre chiffres. Pas de licence indiquée : lire et citer carte et point, ne pas redistribuer les images.
+
+- Corpus Oral Dialectal (université de Barcelone, https://diposit.ub.edu) : exploité (`src/cod.py`), 35 localités, CC BY-NC-ND.
+- Busquet 2010, *El parlar salat* : exploité pour f017. Barnils, « De fonètica balear » : exploité à Sineu et Es Migjorn Gran ; numérisation trop bruitée pour les timbres vocaliques.

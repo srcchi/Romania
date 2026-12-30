@@ -1,0 +1,848 @@
+[
+ {
+  "rang": 93,
+  "lieu": "Ventron, Vagney, Le Tholy, Rehaupal, Deycimont, Charmois-devant-Bruyères, La Baffe, Grandvillers, Châtel, Badménil, Bult, Vomécourt, Roville, Lachapelle, Hablainville, Einville, Serres, Manoncourt, Le Longuet, Sanchey, Saint-Baslemont, Hergugney, Marainville, Aboncourt, Houécourt, Vouxey, Autigny, Vandeléville, Pierre-la-Treiche, Liverdun",
+  "code": "o01",
+  "question": "CL, GL tantôt [kj], tantôt [tj] : passer de 1 à 1/0 aux 30 points ?",
+  "ou": "Adam 1881, p. 21, groupe 2",
+  "aide": "L'auteur dit que le mouillement y est « tantôt simple et tantôt métamorphique ». Codé 1 aujourd'hui. Des formes ne sont données que pour six communes, et celles de Rehaupal sont toutes en [kj], [gj]. Je propose 1/0 aux 30 points, sur la foi de l'énoncé.",
+  "choix": [
+   [
+    "1/0",
+    "1/0 aux 30 points"
+   ],
+   [
+    "1/0 sauf Rehaupal",
+    "1/0, sauf Rehaupal à 0"
+   ],
+   [
+    "1",
+    "Garder 1"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 94,
+  "lieu": "Marainville",
+  "code": "o02",
+  "question": "S, X, -RS- palatalisés : passer de 0 à 1 ?",
+  "ou": "Adam 1881, p. 37 et 26",
+  "aide": "Mon erreur : j'ai codé 0 sur le seul mot « chèdion » (chardon), p. 26. La p. 37 donne neuf mots en hh ou h : gahhon, keuhh, ouhé, mouhhat, ç'rèhhe, môhon, quehinne, chemihhe, fouhhe. Je propose 1.",
+  "choix": [
+   [
+    "1",
+    "Mettre 1"
+   ],
+   [
+    "0",
+    "Garder 0"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 95,
+  "lieu": "Lalœuf",
+  "code": "o02",
+  "question": "S, X, -RS- palatalisés : passer de 1 à 0 ?",
+  "ou": "Adam 1881, p. 30 et 26",
+  "aide": "Mon erreur, en sens inverse : j'ai codé 1 sur le seul mot « vièh » (ver), p. 26. La p. 30 range Lalœuf dans l'aire des chuintantes : gachon, tieuche, chorbèie, cerejèie, môjon, eche, chemîge. Je propose 0, « vièh » en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, vièh en note"
+   ],
+   [
+    "1",
+    "Garder 1"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 96,
+  "lieu": "Charmois-l'Orgueilleux, Liverdun, Martincourt, Malzéville, Charmois-devant-Bruyères, Cirey",
+  "code": "o02",
+  "question": "Les deux résultats au même point : mettre 1/0 ?",
+  "ou": "Adam 1881, p. 33, 35 à 38",
+  "aide": "L'auteur dit que ch, j « s'emploient concurremment avec hh, h » dans les quatre premières communes (p. 38). Les deux autres ont les deux types dans leurs listes (p. 33 et 35). Aujourd'hui : Charmois-l'Orgueilleux 0, Liverdun 1, les autres absentes. Je propose 1/0 aux six points.",
+  "choix": [
+   [
+    "1/0",
+    "1/0 aux six points"
+   ],
+   [
+    "1/0 sauf Cirey",
+    "1/0, sauf Cirey à 1 (trois mots en ch seulement)"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 97,
+  "lieu": "Domgermain, Pierre-la-Treiche, Allain, Battigny, Vandeléville, Autigny, Trampot, Brechainville, Vouxey, Maconcourt, Circourt, Landaville, Houécourt, Bulgnéville, Saint-Baslemont, Laneuveville, Dompaire, Gelvécourt, Dombasle, Attigny, Hennezel",
+  "code": "o02",
+  "question": "Aire des chuintantes : ajouter 0 à 21 points ?",
+  "ou": "Adam 1881, p. 29 à 31",
+  "aide": "L'auteur dit que dans ces communes « la mutation s'opère exclusivement en ch, j » et donne une liste de mots pour chacune. À Battigny, « tieuhine » fait exception. Maconcourt, Circourt, Landaville et Dompaire seraient de nouveaux points. Lay-Saint-Remy (sifflantes) et Grand-Bois (deux mots, lieu mal identifié) sont laissés de côté. Je propose 0.",
+  "choix": [
+   [
+    "0",
+    "Ajouter 0 aux 21 points"
+   ],
+   [
+    "0, sans nouveaux points",
+    "Ajouter 0, sans créer de nouveaux points"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 98,
+  "lieu": "Saulxures, La Bresse, Champdray, La Baffe, Docelles, Deycimont, Les Rouges-Eaux, Badménil, Lusse, Provenchères, Moyenmoutier, Vomécourt, Bult, Ortoncourt, Roville, Saint-Remy, Moyen, Saint-Pierremont, Sainte-Barbe, Lachapelle, Thiaville, Celles, Luvigny, Pexonne, Badonviller, Hablainville, Pettonville, Parux, Verdenal, Rehérey, Anthelupt, Sommerviller, Einville, Laneuvelotte, Moivrons, Mailly, Thézey, Port-sur-Seille, Mousson, Hamonville, Lemainville, Hergugney, Gircourt, Saint-Vallier, Mazelay, Le Longuet",
+  "code": "o02",
+  "question": "Aire de [x], [h] : ajouter 1 à 46 points ?",
+  "ou": "Adam 1881, p. 32 à 38",
+  "aide": "« À l'est de la ligne séparative, la mutation s'opère en hh ou en h », avec une liste de mots pour chaque commune. Mots isolés en ch ou g laissés en note (Badménil « c'rège »). Port-sur-Seille : h « paraît être muette » dans cinq mots. Mazelay : h décrit comme « un son entre le j et le ch, son guttural ». Vaubexy et Manoncourt sont laissés vides, l'auteur ne sait pas lire leur graphie. Saulxures, La Bresse, Thiaville et Pettonville seraient de nouveaux points. Je propose 1.",
+  "choix": [
+   [
+    "1",
+    "Ajouter 1 aux 46 points"
+   ],
+   [
+    "1 sauf Mazelay",
+    "Ajouter 1, sauf Mazelay laissé vide"
+   ],
+   [
+    "1, sans nouveaux points",
+    "Ajouter 1, sans créer de nouveaux points"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 99,
+  "lieu": "Thézey, Martincourt",
+  "code": "c10",
+  "question": "Palatalisation secondaire de /k/ : passer de 1 à 0 ?",
+  "ou": "Adam 1881, p. 23, 36 et 37",
+  "aide": "L'auteur la dit « sporadique » dans ces communes (p. 23). Un seul mot palatalisé à chaque point : Thézey « édiesse » (pie), Martincourt « tionne » (quenouille). En face, deux mots non palatalisés : Thézey keuhhe, kehène, Martincourt keuche, keuhine (cuisse, cuisine). Je propose 0, exception en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, exception en note"
+   ],
+   [
+    "1",
+    "Garder 1"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 100,
+  "lieu": "Allain",
+  "code": "c10",
+  "question": "Palatalisation secondaire de /k/ : passer de 1 à 1/0 ?",
+  "ou": "Adam 1881, p. 23 et 30",
+  "aide": "Même remarque de l'auteur (« sporadique »). Un mot de chaque côté : « tieupe » (couple), « cujine » (cuisine). Je propose 1/0, avec « un mot de chaque côté » en note.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "0",
+    "Mettre 0"
+   ],
+   [
+    "1",
+    "Garder 1"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 101,
+  "lieu": "Affracourt",
+  "code": "c10",
+  "question": "Deux listes qui se contredisent : passer de 1 à 1/0 ?",
+  "ou": "Adam 1881, p. 23 et 37",
+  "aide": "P. 23 : « tieuhine » (cuisine) et « tieuhe » (cuisse). P. 37, mêmes mots : « kehinne » et « kehe ». L'auteur n'explique pas l'écart, mais classe Affracourt parmi les cinq communes où le phénomène est le plus net. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Garder 1, écart en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 102,
+  "lieu": "Saales, Saint-Blaise-la-Roche",
+  "code": "c10",
+  "question": "[kj] dans le seul mot « cœur » : passer de 1 à 0 à Saales, ajouter 0 à Saint-Blaise ?",
+  "ou": "Adam 1881, p. 24 et 34",
+  "aide": "« Un seul cas » selon l'auteur : kieuhe à Saales, kieu à Saint-Blaise. En face, cuisse et cuisine ont [k] : keuhhe, couhine. Saint-Blaise n'est pas codé aujourd'hui. Je propose 0 aux deux points, « cœur » en note.",
+  "choix": [
+   [
+    "0",
+    "0 aux deux points, cœur en note"
+   ],
+   [
+    "1",
+    "Garder 1 à Saales, ajouter 1 à Saint-Blaise"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 103,
+  "lieu": "Mandray, Provenchères, Lusse",
+  "code": "c10",
+  "question": "[kj] dans « cœur », et peut-être « cuisse » : que mettre ?",
+  "ou": "Adam 1881, p. 24, 33 et 34",
+  "aide": "P. 24 : kieuhhe = « cœur », seul cas selon l'auteur. Mais aux p. 33 et 34, kieuhhe ouvre la liste, à la place où les autres communes ont « cuisse ». Si c'est « cuisse », il y a deux mots en [kj], contre un seul en [k], « couhine » (cuisine). Le sens n'est pas donné. Je propose de garder 1, avec cette réserve en note.",
+  "choix": [
+   [
+    "1",
+    "Garder 1, réserve en note"
+   ],
+   [
+    "0",
+    "Mettre 0, un seul mot sûr"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 104,
+  "lieu": "Circourt, Saint-Amé, Raville, Lay-Saint-Remy",
+  "code": "f035 et o01",
+  "question": "CL, GL : ajouter ces quatre points oubliés ?",
+  "ou": "Adam 1881, p. 20 à 22 et 313",
+  "aide": "Circourt est dans la liste du groupe 3, l'OCR l'avait lu « Gircourt ». Saint-Amé : tieuche, tieuché, tio. Raville : kiéye, kioche. Lay-Saint-Remy est dans la liste du groupe 1, mais « clou » y est « clò » (p. 313). Je propose f035 = 1 partout, o01 = 1 à Circourt et Saint-Amé, o01 = 0 à Raville et Lay-Saint-Remy, « clò » en note.",
+  "choix": [
+   [
+    "quatre",
+    "Ajouter les quatre points"
+   ],
+   [
+    "sauf Lay",
+    "Ajouter les trois autres, Lay-Saint-Remy laissé vide"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 105,
+  "lieu": "Rupt, Saulxures",
+  "code": "f003, c02a, c02b",
+  "question": "CA latin > [tʃ] : ajouter les deux points ?",
+  "ou": "Adam 1881, p. 25, 31 et 32",
+  "aide": "« Chemise » : tchémige à Rupt, tchmihe à Saulxures. Un seul mot, mais l'auteur annonce tch dans les cantons du Thillot et de Saulxures. « Chemise » vient de CA- (camisia). Je propose f003 = 1, c02a = 0, c02b = 0, avec « un seul mot » en note.",
+  "choix": [
+   [
+    "1, 0, 0",
+    "f003 = 1, c02a = 0, c02b = 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ },
+ {
+  "rang": 106,
+  "lieu": "Mandray",
+  "code": "c02a, c02b",
+  "question": "Que vaut la graphie « cht » ?",
+  "ou": "Adam 1881, p. 25",
+  "aide": "« Ch, j s'articulent avec le secours des mêmes dentales en cht, djg, jg » : chtalot (chaleur), cachte (truie), chtette (chat). [tʃ] noté à l'envers, ou bien [ʃt] ? L'auteur ne tranche pas. Aujourd'hui f003 = 1, c02a et c02b vides. Je propose de laisser vide.",
+  "choix": [
+   [
+    "vide",
+    "Laisser vide"
+   ],
+   [
+    "0, 0",
+    "c02a = 0 et c02b = 0, lu [tʃ]"
+   ]
+  ],
+  "cle": [
+   [
+    "hh",
+    "[x] ou [ç]",
+    "Adam, p. 28 : « tantôt au ch doux, tantôt au ch rude de la langue allemande »"
+   ],
+   [
+    "h",
+    "[h], parfois muet",
+    "Adam, p. 38 : « aspirée »"
+   ],
+   [
+    "ch",
+    "[ʃ]",
+    "Déduit : graphie française, Adam dit « chuintante » (p. 29)"
+   ],
+   [
+    "j, g doux",
+    "[ʒ]",
+    "Déduit, même remarque"
+   ],
+   [
+    "tch, dj",
+    "[tʃ], [dʒ]",
+    "Adam, p. 25 : ch, j « avec le secours des dentales »"
+   ],
+   [
+    "ki, gui",
+    "[kj], [gj]",
+    "Adam, p. 20 : « mouillement »"
+   ],
+   [
+    "ti, di",
+    "[tj], [dj]",
+    "Adam, p. 20 : gutturales permutées en dentales"
+   ]
+  ]
+ }
+]

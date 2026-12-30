@@ -1,0 +1,198 @@
+[
+ {
+  "rang": 185,
+  "lieu": "Barcelonnette",
+  "code": "9 lignes",
+  "question": "Retirer, garder, ou déplacer à La Condamine ?",
+  "ou": "Chabrand et Rochas 1877, p. 7, 158 et 159",
+  "aide": "Tu as coché « retirer », mais ta remarque dit qu'on peut déduire les villes. Je n'ai rien supprimé. J'avais manqué un texte, la parabole de l'enfant prodigue en « patois de la vallée de Barcelonnette », traduite par le curé de la Condamine, sans doute La Condamine-Châtelard, en Ubaye. Il atteste neuf des dix valeurs : v03 = 0 et c01a = 0 (granda famina), v02 = 1 et c05 = 1 (las govas), f064 = 1 (pérduas), f023 = 1 (vèou, annèou), f021 = 1 (aoutré), f019 = 0 (paraoula), f085 = 1 (a di, a fa). Je propose de les placer à La Condamine, commune citée, selon ta règle de la localisation approximative. Réserve : on sait où le traducteur était curé, pas d'où il venait.",
+  "choix": [
+   [
+    "La Condamine",
+    "Déplacer les 9 lignes à La Condamine-Châtelard, réserve en note"
+   ],
+   [
+    "garder en note",
+    "Garder à Barcelonnette, « vallée » en note"
+   ],
+   [
+    "retirer",
+    "Retirer les 9 lignes"
+   ]
+  ],
+  "cle": [
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé par Chabrand"
+   ],
+   [
+    "a final (Barcelonnette)",
+    "[a]",
+    "Déduit, opposé à -o"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "éou, èou",
+    "[ɛw] ou [ew]",
+    "Déduit"
+   ],
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ]
+  ]
+ },
+ {
+  "rang": 186,
+  "lieu": "Barcelonnette",
+  "code": "f078",
+  "question": "Pronom sujet : la p. 7 et le texte se contredisent, que mettre ?",
+  "ou": "Chabrand et Rochas 1877, p. 7, 158 et 159",
+  "aide": "P. 7 : « on dit iou, tu, éou, nous outrés, vous outrés, éous ». Mais le texte omet presque toujours le pronom : « siou pus digné », « aï pécha », « voulia pa intrar », « sias toujours ». La liste de la p. 7 peut être celle des formes toniques. Codé 1 aujourd'hui. Je propose 0, d'après le texte, la p. 7 en note.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, p. 7 en note"
+   ],
+   [
+    "1",
+    "Garder 1"
+   ],
+   [
+    "deux lignes",
+    "Deux lignes, 1 (p. 7) et 0 (texte)"
+   ],
+   [
+    "retirer",
+    "Retirer la ligne"
+   ]
+  ],
+  "cle": [
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé par Chabrand"
+   ],
+   [
+    "a final (Barcelonnette)",
+    "[a]",
+    "Déduit, opposé à -o"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "éou, èou",
+    "[ɛw] ou [ew]",
+    "Déduit"
+   ],
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ]
+  ]
+ },
+ {
+  "rang": 187,
+  "lieu": "Embrun",
+  "code": "6 lignes",
+  "question": "Retirer, ou garder grâce au texte « patois d'Embrun » ?",
+  "ou": "Chabrand et Rochas 1877, p. 7, 157 et 158",
+  "aide": "Tu as coché « retirer », mais ta remarque dit que l'Embrunais, c'est Embrun et les villages alentour. Je n'ai rien supprimé. J'avais manqué la parabole en « patois d'Embrun », p. 157, qui nomme la ville. Elle atteste les six valeurs : v03 = 1 et c01a = 0 (uno grosso famino), v02 = 1 et c05 = 1 (las pelalios), f019 = 0 (pelalios, voulio), f078 = 0 (siou plus dini, voulio pa intrar). Je propose de garder, avec cette nouvelle source.",
+  "choix": [
+   [
+    "garder",
+    "Garder les 6 lignes, source p. 157-158"
+   ],
+   [
+    "retirer",
+    "Retirer les 6 lignes"
+   ]
+  ],
+  "cle": [
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé par Chabrand"
+   ],
+   [
+    "a final (Barcelonnette)",
+    "[a]",
+    "Déduit, opposé à -o"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "éou, èou",
+    "[ɛw] ou [ew]",
+    "Déduit"
+   ],
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ]
+  ]
+ },
+ {
+  "rang": 188,
+  "lieu": "Briançon",
+  "code": "f042",
+  "question": "-R des infinitifs en -ar : garder 1 ou mettre 1/0 ?",
+  "ou": "Chabrand et Rochas 1877, p. 6, 150 et 151",
+  "aide": "P. 6 : à Briançon, on supprime les consonnes finales, « chantà ». Mais les proverbes ont « peta » (p. 150), et « petar », « crebar » (p. 151). Deux mots de chaque côté : chanter et péter sans -r, péter et crever avec. Le -r des proverbes peut être une graphie. Je propose de garder 1, les formes en -r en note, car l'énoncé de l'auteur est net.",
+  "choix": [
+   [
+    "1",
+    "Garder 1, formes en -r en note"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé par Chabrand"
+   ],
+   [
+    "a final (Barcelonnette)",
+    "[a]",
+    "Déduit, opposé à -o"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "éou, èou",
+    "[ɛw] ou [ew]",
+    "Déduit"
+   ],
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ]
+  ]
+ }
+]

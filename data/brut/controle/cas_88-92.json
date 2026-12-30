@@ -1,0 +1,243 @@
+[
+ {
+  "rang": 88,
+  "lieu": "Sauveterre-de-Béarn, Oloron, Artix, Lembeye, Nay, Aureilhan, Cauterets, Auzat (Ariège), Sariac-Magnoac",
+  "code": "f058",
+  "question": "Voyelle finale nasale ou demi-nasale : passer de 1 à 0 ?",
+  "ou": "Fleischer 1913, p. 62",
+  "aide": "Mon erreur : j'ai codé 1 partout, parce que Fleischer dit que n « fällt weg » (tombe). Or la convention que tu as validée met 0 quand la voyelle reste nasale. Toutes les formes citées sont nasales à 691, 692, 685, 686, 687 et 688. À 694, 695 et 791, une seule forme est orale. Je propose f058 = 0, c09a = 1 et c09b = 1 aux neuf points.",
+  "choix": [
+   [
+    "0",
+    "f058 = 0, c09a = 1, c09b = 1"
+   ],
+   [
+    "1",
+    "Garder 1"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "tilde ondulé (deux boucles)",
+    "voyelle demi-nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "tilde simple",
+    "voyelle nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "ng",
+    "[ŋ]",
+    "Fleischer, p. 63 : nasale vélaire"
+   ],
+   [
+    "ɛ entre crochets (kuɛi)",
+    "[ʃ]",
+    "Déduit : « kuɛi » = « coussin »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 89,
+  "lieu": "Saverdun, Grisolles, Aiguillon",
+  "code": "f058",
+  "question": "Une forme orale et une forme nasale : passer de 1 à 1/0 ?",
+  "ou": "Fleischer 1913, p. 62",
+  "aide": "Saverdun (772) : [kuzi] et [pẽnsũ]. Grisolles (750) : [ma] et [lizérũ]. Aiguillon (647) : [gru] et [pulĩ]. Un mot de chaque côté. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "tilde ondulé (deux boucles)",
+    "voyelle demi-nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "tilde simple",
+    "voyelle nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "ng",
+    "[ŋ]",
+    "Fleischer, p. 63 : nasale vélaire"
+   ],
+   [
+    "ɛ entre crochets (kuɛi)",
+    "[ʃ]",
+    "Déduit : « kuɛi » = « coussin »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 90,
+  "lieu": "Aas, Lannemezan, Gerde, Tramezaïgues, Gavarnie, Castillon, Le Mas-d'Azil, Montastruc, Moissac, Crampagna, Donneville, Mérens",
+  "code": "f058",
+  "question": "Formes orales, seules ou majoritaires : confirmer 1 ?",
+  "ou": "Fleischer 1913, p. 62",
+  "aide": "Numéros 693, 689, 696, 698, 697, 790, 782, 752, 649, 783, 762 et 792. Toutes les formes sont orales, sauf une nasale à 693, 790, 782 et 649. Je propose de confirmer 1. Limite : ce sont des exemples choisis par Fleischer, pas tous les mots de l'ALF.",
+  "choix": [
+   [
+    "1",
+    "Confirmer 1 aux douze points"
+   ],
+   [
+    "1/0 à quatre",
+    "1/0 à Aas, Castillon, Le Mas-d'Azil et Moissac, 1 ailleurs"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "tilde ondulé (deux boucles)",
+    "voyelle demi-nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "tilde simple",
+    "voyelle nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "ng",
+    "[ŋ]",
+    "Fleischer, p. 63 : nasale vélaire"
+   ],
+   [
+    "ɛ entre crochets (kuɛi)",
+    "[ʃ]",
+    "Déduit : « kuɛi » = « coussin »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 91,
+  "lieu": "Bagnères-de-Luchon",
+  "code": "f058",
+  "question": "-N final > [ŋ] : ajouter 0 ?",
+  "ou": "Fleischer 1913, p. 63",
+  "aide": "Au point 699 : [mayting], [òrféling], [bézing], voyelle orale suivie de [ŋ]. Ce point manque dans mes données. Je propose f058 = 0 et c09a = 0.",
+  "choix": [
+   [
+    "0",
+    "Ajouter f058 = 0 et c09a = 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "tilde ondulé (deux boucles)",
+    "voyelle demi-nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "tilde simple",
+    "voyelle nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "ng",
+    "[ŋ]",
+    "Fleischer, p. 63 : nasale vélaire"
+   ],
+   [
+    "ɛ entre crochets (kuɛi)",
+    "[ʃ]",
+    "Déduit : « kuɛi » = « coussin »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 92,
+  "lieu": "Aas, Aureilhan, Artix, Saint-Gaudens, Tramezaïgues",
+  "code": "g04",
+  "question": "« Que » énonciatif : ajouter 1 aux cinq points ?",
+  "ou": "Fleischer 1913, p. 121 et 122",
+  "aide": "La zone « absolue » est celle où « que » figure dans chaque exemple examiné (p. 121, fin). Fleischer y cite des formes pour ces cinq points : 693, 687, 685, 780 et 698. Seuls Gavarnie et Luchon sont codés aujourd'hui. Je propose 1.",
+  "choix": [
+   [
+    "1",
+    "Ajouter 1 aux cinq points"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "tilde ondulé (deux boucles)",
+    "voyelle demi-nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "tilde simple",
+    "voyelle nasale",
+    "Notice de l'ALF, p. 19"
+   ],
+   [
+    "ng",
+    "[ŋ]",
+    "Fleischer, p. 63 : nasale vélaire"
+   ],
+   [
+    "ɛ entre crochets (kuɛi)",
+    "[ʃ]",
+    "Déduit : « kuɛi » = « coussin »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Déduit"
+   ]
+  ]
+ }
+]

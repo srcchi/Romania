@@ -1,0 +1,1787 @@
+[
+ {
+  "rang": 198,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f010, f011",
+  "question": "« (quando) mio figlio » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0009, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f010, f011\n\n701 San Donato : fiʎəmə\n706 Serracapriola : fiɟɟəmə\n707 Lucera : fiɟɟəmə\n708 San Giovanni Rotondo : fiɟɟəmə\n710 Ausonia : fiʎemo\n712 Gallo : fiʎəmə\n713 Formicola : fiʎəmo\n715 Faeto : fjaw\n716 Ascoli Satriano : fiʎəmə\n717 Canosa di Puglia : fiɟɟəmə\n718 Ruvo di Puglia : fiɟɟəmə\n719 Bari : fiɟɟəmə\n720 Monte di Procida : u fiɟɟə\n721 Napoli : fiʎəmə\n722 Ottaviano : fiʎəmo\n723 Montefusco : fiʎomo\n724 Acerno : fiʎumu\n725 Trevico : fiʎəmə\n726 Ripacandida : lu fiʎə\n727 Spinazzola : fidʒdʒəmə\n728 Alberobello : fiɟɟəmə\n729 Carovigno : fiɟɟima\n731 Teggiano : fiʎumu\n732 Picerno : fiʎə\n733 Castelmezzano : fiʎəmə\n735 Pisticci : fidʒdʒəmə\n736 Matera : fyɟɟəmə\n737 Palagiano : fiɟɟəmə\n738 Avetrana : fijuma\n740 Omignano : fiʎimu\n742 Acquafredda (Maratea) : fiʎimu\n744 San Chirico Raparo : fiʎu\n749 Salve : lu fiju\n752 Saracena : fiɟɟəmə\n760 Guardia Piemontese : fiʎə\n761 Mangone : fiʎuma\n762 Acri : fiʎuma\n765 Melissa : fiɟɟuma\n771 Serrastretta : hiʎuma\n772 Centrache : hiɟɟumma\n780 Conidoni (Briatico) : fidʒdʒuma\n791 San Pantaleone : fidʒdʒu\n794 Benestare : fiɟɟuma\n803 Palermo : fiɟɟu\n817 San Fratello : fic\n818 Fantina (Novara di Sic.) : fiʎa\n821 Vita : fiɟɟu\n824 Baucina : fiɟɟu\n826 Mistretta : ffiɟɟu\n836 Sperlinga : fiɟu\n844 Villalba : feʎu\n845 Calascibetta : feʎu\n846 Catenanuova : fiɟɟu\n851 San Biagio Platani : fiʎu\n859 Mascalucia : fidʒdʒu\n865 Aidone : fiɟ\n875 San Michele di Ganzaria : fiɟɟu\n896 Giarratana : fiɟɟu",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 199,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f088, f116",
+  "question": "« quando (mio figlio) » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0009, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f088, f116\n\n701 San Donato : kwandə\n706 Serracapriola : kwandə\n707 Lucera : kwannə\n708 San Giovanni Rotondo : kwannə\n709 Vico del Gargano : kwannə\n710 Ausonia : kwanno\n712 Gallo : kwannə\n713 Formicola : kwanno\n716 Ascoli Satriano : kwannə\n717 Canosa di Puglia : kwannə\n718 Ruvo di Puglia : kwannə\n719 Bari : akkwannə\n720 Monte di Procida : kwannə\n721 Napoli : kwannə\n722 Ottaviano : kwanno\n723 Montefusco : kwanno\n724 Acerno : kwannu\n725 Trevico : kwannə\n726 Ripacandida : kwannə\n727 Spinazzola : kwannə\n728 Alberobello : kwannə\n729 Carovigno : kwannu\n731 Teggiano : kwannu\n732 Picerno : kwannə\n733 Castelmezzano : kwannə\n735 Pisticci : kwannə\n736 Matera : kwannə\n737 Palagiano : kwannə\n738 Avetrana : kwannu\n739 Vernole : kwannu\n740 Omignano : kwannu\n742 Acquafredda (Maratea) : kwannu\n744 San Chirico Raparo : kwannu\n749 Salve : kwannu\n752 Saracena : kwannə\n761 Mangone : kwɛnnu\n762 Acri : kwannu\n765 Melissa : kwannu\n771 Serrastretta : kwandu\n772 Centrache : kwandu\n780 Conidoni (Briatico) : kvandu\n791 San Pantaleone : kwandu\n794 Benestare : kwandu\n803 Palermo : kwannu\n817 San Fratello : kwæn\n818 Fantina (Novara di Sic.) : kwannu\n819 Mandanici : kwannu\n821 Vita : kwannu\n824 Baucina : kwannu\n826 Mistretta : kwannu\n836 Sperlinga : kwandu\n844 Villalba : kwannu\n845 Calascibetta : kwannu\n846 Catenanuova : kwannu\n851 San Biagio Platani : kwannu\n859 Mascalucia : kwannu\n865 Aidone : kwanə\n875 San Michele di Ganzaria : kwannu\n896 Giarratana : kwannu",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 200,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f013, f088, f115, f126",
+  "question": "« i denti » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0107, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f013, f088, f115, f126\n\n701 San Donato : ʎə djent\n706 Serracapriola : i ðent\n707 Lucera : i ðiəndə\n708 San Giovanni Rotondo : li dendə\n709 Vico del Gargano : i ðɛnt; u ðɛnt\n710 Ausonia : ʎi tenɟi\n712 Gallo : ri ðiendə\n713 Formicola : i ðjent\n714 Colle Sannita : ri dendi\n715 Faeto : lə ddeŋ\n716 Ascoli Satriano : li ðient\n717 Canosa di Puglia : lə diendə\n718 Ruvo di Puglia : lə dində\n719 Bari : lə diendə\n720 Monte di Procida : i rjendə\n721 Napoli : e rjendə\n722 Ottaviano : i rjent\n723 Montefusco : i rjendi\n724 Acerno : li rjendi\n725 Trevico : li rjent\n726 Ripacandida : ji rient\n727 Spinazzola : lə dində\n728 Alberobello : li dientə\n729 Carovigno : li djenti\n731 Teggiano : li rjendi\n732 Picerno : lə dində\n733 Castelmezzano : lə diəndə\n735 Pisticci : li dientə\n736 Matera : u dində; u dandə\n737 Palagiano : li dient\n738 Avetrana : li tiɛnti\n739 Vernole : li djɛnti, li tjɛnti\n740 Omignano : li rjendi\n742 Acquafredda (Maratea) : li ðendi\n744 San Chirico Raparo : lə rjɛndi\n745 Oriolo : i ðintə\n749 Salve : li dɛnti, li denti\n752 Saracena : i ðindi; u ðende\n760 Guardia Piemontese : li dʏnt\n761 Mangone : i ðenti\n762 Acri : i dienti\n765 Melissa : i ðenti\n771 Serrastretta : i ðienti\n772 Centrache : i ðjenti\n780 Conidoni (Briatico) : i ðɛnti\n791 San Pantaleone : i rɛnti\n794 Benestare : i ðenti\n803 Palermo : i rjɛnti\n817 San Fratello : i dantʃ\n818 Fantina (Novara di Sic.) : i denti; u dentu\n819 Mandanici : i tɛnti\n821 Vita : li denti, li renti\n824 Baucina : i rɛnti; u rɛnti\n826 Mistretta : i ɽienti\n836 Sperlinga : i denti\n844 Villalba : li ðianti\n845 Calascibetta : i ðinti\n846 Catenanuova : i ðjenti\n851 San Biagio Platani : li dɛnti, li ðɛnti\n859 Mascalucia : i dɛnti\n865 Aidone : i ɖɖint\n875 San Michele di Ganzaria : i denti\n896 Giarratana : i ɽjenti",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 201,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f012, f013, f059, f060, f061, f088, f145",
+  "question": "« sette; otto » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0287, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f012, f013, f059, f060, f061, f088, f145\n\n701 San Donato : sɛttə / ɔttə\n706 Serracapriola : sɛtt / ɣɔtt\n707 Lucera : sɛtt / ɣɔtt\n708 San Giovanni Rotondo : sɛttə / jɔttə\n709 Vico del Gargano : sɛtt / ɔtt\n710 Ausonia : sɛtte / ɔtto\n712 Gallo : sɛttə / ɣɔttə\n713 Formicola : sɛtt / ɔtt\n714 Colle Sannita : sɛtt / ɔtt\n715 Faeto : sɛtt / witt\n716 Ascoli Satriano : sɛtt / ɣɔtt\n717 Canosa di Puglia : sett / jɔtt\n718 Ruvo di Puglia : səɛttə / uttə\n719 Bari : sɛttə / wɛtt\n720 Monte di Procida : sɛttə / ɔtt\n721 Napoli : sɛttə / ɔttə\n722 Ottaviano : sɛttə / ɔtto\n723 Montefusco : sɛttə / ɔtto\n724 Acerno : sɛtti / ɣɔttu\n725 Trevico : sɛtt / ɔtt\n726 Ripacandida : sɛttə / ɔttə\n727 Spinazzola : sɛttə / ɔttə\n728 Alberobello : sɛtt / ɔtt\n729 Carovigno : sɛtti / wɛttu\n731 Teggiano : sɛtti / ɔttu\n732 Picerno : sɛt / ɣɔt, ɣɔtə\n733 Castelmezzano : sɛttə / ɣɔttə\n735 Pisticci : sɛttə / jɔttə\n736 Matera : sattə / jutt\n737 Palagiano : sɛtt / jɔtt\n738 Avetrana : sɛtte / ɔttu, wɛttu\n739 Vernole : sɛtte / wɛttu\n740 Omignano : sɛtti / ɔttu\n742 Acquafredda (Maratea) : sɛtti / ɔttu\n744 San Chirico Raparo : sɛtti / ɔttu\n745 Oriolo : sɛtt / ɔtt\n749 Salve : sɛtte / ɔttu\n752 Saracena : sɛttə / ɣɔttə\n760 Guardia Piemontese : sɛt / jœtʃ\n761 Mangone : sɛtte / ottu\n762 Acri : sɛtti / ɔttu\n765 Melissa : sɛttə / ɔttu\n771 Serrastretta : sɛtte / uottu\n772 Centrache : sɛtta / wottu\n780 Conidoni (Briatico) : sɛtti / ɔttu\n783 Polistena : sɛtti / ɔttu\n791 San Pantaleone : sɛtti / ɔttu\n794 Benestare : sɛtti / ɔttu\n803 Palermo : siɛtti / wɔttu\n817 San Fratello : sɛt / wot\n818 Fantina (Novara di Sic.) : sɛtte, sɛtti / wottu\n819 Mandanici : sɛtti / ottu\n821 Vita : setti / ottu\n824 Baucina : sɛtti / ɔttu\n826 Mistretta : sɛtti / wottu\n836 Sperlinga : sɛtu / wojtu\n838 Bronte : sɛtti / ɔttu\n844 Villalba : sɛtti / uattu\n845 Calascibetta : sɛtti / uəttu\n846 Catenanuova : sɛtti / wottu\n851 San Biagio Platani : sɛtti / ɔttu\n859 Mascalucia : sɛtti / ɔttu\n865 Aidone : sɛt / ujt\n873 Naro : sɛtti / wɔttu\n875 San Michele di Ganzaria : sɛtti / ottu\n896 Giarratana : sɛtti / wottu",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 202,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f013, f088, f115, f144",
+  "question": "« cento » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0304, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f013, f088, f115, f144\n\n701 San Donato : tʃjent\n706 Serracapriola : tʃɛnt\n707 Lucera : tʃiəndə\n708 San Giovanni Rotondo : tʃent, tʃendə\n709 Vico del Gargano : tʃɛnt\n710 Ausonia : ʃendo\n712 Gallo : tʃiendə\n713 Formicola : tʃjent\n714 Colle Sannita : tʃendə\n715 Faeto : sent\n716 Ascoli Satriano : tʃient\n717 Canosa di Puglia : tʃint\n718 Ruvo di Puglia : tʃində\n719 Bari : tʃiendə\n720 Monte di Procida : tʃjent\n721 Napoli : tʃjendə\n722 Ottaviano : tʃjendo\n723 Montefusco : tʃjendo\n724 Acerno : tʃjendu\n725 Trevico : tʃjent\n726 Ripacandida : tʃiendə\n727 Spinazzola : tʃində\n728 Alberobello : tʃientə\n729 Carovigno : tʃjɛntu\n731 Teggiano : tʃjendi\n732 Picerno : tʃiendə\n733 Castelmezzano : tʃində\n735 Pisticci : tʃiendə\n736 Matera : tʃində\n737 Palagiano : tʃient\n738 Avetrana : tʃiɛntu\n739 Vernole : tʃɛntu\n740 Omignano : tʃjendu\n742 Acquafredda (Maratea) : tʃɛndu\n744 San Chirico Raparo : tʃjɛndu\n745 Oriolo : tʃint\n749 Salve : tʃɛntu\n752 Saracena : tʃində\n760 Guardia Piemontese : sʏnt\n761 Mangone : tʃentu\n762 Acri : tʃienᵈtu\n765 Melissa : tʃentu\n771 Serrastretta : tʃientu\n772 Centrache : tʃjentu\n780 Conidoni (Briatico) : tʃɛntu\n783 Polistena : tʃɛntu\n791 San Pantaleone : tʃɛntu\n794 Benestare : tʃɛntu\n803 Palermo : ʃiɛntu\n817 San Fratello : tʃajnt\n818 Fantina (Novara di Sic.) : tʃentu\n819 Mandanici : ʃentu\n821 Vita : ʃentu\n824 Baucina : ʃɛntu\n826 Mistretta : tʃientu\n836 Sperlinga : tʃɛntu\n838 Bronte : tʃɛntu\n844 Villalba : tʃiantu\n845 Calascibetta : tʃiəntu\n846 Catenanuova : tʃjentu\n851 San Biagio Platani : tʃɛntu\n859 Mascalucia : tʃɛntu\n865 Aidone : tʃɛnt\n873 Naro : tʃjɛntu\n875 San Michele di Ganzaria : tʃentu\n896 Giarratana : tʃjentu",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 203,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f012, f046, f057, f059, f060, f061, f088, f145",
+  "question": "« (tutta) una notte » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0342, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f012, f046, f057, f059, f060, f061, f088, f145\n\n701 San Donato : na nɔttə\n706 Serracapriola : na nɔttə\n707 Lucera : na nɔttə\n708 San Giovanni Rotondo : na nɔttə\n710 Ausonia : na nɔtte\n712 Gallo : na nɔttə\n713 Formicola : na nuttata\n714 Colle Sannita : na nottata\n715 Faeto : na nneja\n716 Ascoli Satriano : na nuttata\n717 Canosa di Puglia : na nuttɛtə\n718 Ruvo di Puglia : na nəttɔtə\n719 Bari : na nɔttə\n720 Monte di Procida : na nuttatə\n721 Napoli : a nɔttə\n722 Ottaviano : na nɔttə\n723 Montefusco : na nɔttə\n724 Acerno : na nottata\n725 Trevico : na nɔttə\n726 Ripacandida : na nuttata\n731 Teggiano : na nottu\n733 Castelmezzano : na nɔtta\n735 Pisticci : na nuttatə\n736 Matera : na nɛettə\n737 Palagiano : na nɔttə\n738 Avetrana : na nɔtti\n740 Omignano : na nɔttə\n742 Acquafredda (Maratea) : na nɔtti\n744 San Chirico Raparo : na nɔtti\n745 Oriolo : na nuttatə\n749 Salve : na nɔtte\n752 Saracena : na nottə\n760 Guardia Piemontese : ina newt\n761 Mangone : na nɔtte\n762 Acri : na nottata\n765 Melissa : na nottə\n771 Serrastretta : na nɔtte\n772 Centrache : na nottata\n780 Conidoni (Briatico) : na nɔtti\n794 Benestare : na notti\n803 Palermo : a nwɔtti\n817 San Fratello : na nwot\n818 Fantina (Novara di Sic.) : na notti\n819 Mandanici : na notti\n821 Vita : na notti\n824 Baucina : na nɔtti\n826 Mistretta : na nɔtti\n836 Sperlinga : na nwojtu\n838 Bronte : na nɔtti\n844 Villalba : na nɔtti\n845 Calascibetta : na nɔtti\n846 Catenanuova : na nuttata\n851 San Biagio Platani : na notti\n859 Mascalucia : na nɔtti\n873 Naro : na nɔtti\n875 San Michele di Ganzaria : na notti\n896 Giarratana : na nuttata",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 204,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f010, f011, f013, f016, f017, f046, f051, f088, f111",
+  "question": "« al fuoco » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0354, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f010, f011, f013, f016, f017, f046, f051, f088, f111\n\n701 San Donato : a ʎə fwokə\n706 Serracapriola : u fok\n707 Lucera : u fuok\n708 San Giovanni Rotondo : lu fokə\n709 Vico del Gargano : u fwok\n710 Ausonia : a ʎo foko\n712 Gallo : a ru fuokə\n713 Formicola : ɔ fwok\n714 Colle Sannita : a ro fokə\n715 Faeto : lu fwa\n716 Ascoli Satriano : a lu ffuok\n717 Canosa di Puglia : ɔ fuok\n718 Ruvo di Puglia : u fukə\n719 Bari : u fwekə\n720 Monte di Procida : a ra ffwokə\n721 Napoli : o fwokə\n722 Ottaviano : o fwokə\n723 Montefusco : o fwoko\n724 Acerno : a lu fwoku\n725 Trevico : a ru ffwok\n726 Ripacandida : a llu fuokə\n727 Spinazzola : a u fuokə\n728 Alberobello : u fwokə\n729 Carovigno : a llu fwɛku\n731 Teggiano : a lu fwoku\n732 Picerno : a lu foɣwə\n733 Castelmezzano : u fokə\n735 Pisticci : ɔ fuokə\n736 Matera : o fuk\n737 Palagiano : lu fuok\n738 Avetrana : lu fuɛku\n739 Vernole : a llu fwɛku\n740 Omignano : lu fwoku\n742 Acquafredda (Maratea) : a lu fɔku\n744 San Chirico Raparo : u fwɛku\n745 Oriolo : u fukə\n749 Salve : lu fɔku\n752 Saracena : u fukə\n761 Mangone : u foku\n762 Acri : u fuoku\n765 Melissa : a ru foku\n771 Serrastretta : u huoku\n772 Centrache : u hokularu\n780 Conidoni (Briatico) : u fɔku\n783 Polistena : ɔ fɔkularu\n791 San Pantaleone : u fɔku\n794 Benestare : ɔ fɔku\n803 Palermo : u fwɔku\n817 San Fratello : ɣaw ɖuʃ\n818 Fantina (Novara di Sic.) : u ludʒi\n819 Mandanici : u foku\n821 Vita : lu foku\n824 Baucina : u fɔku\n826 Mistretta : u fwoku, u lutʃi\n836 Sperlinga : u ɖɖuma\n838 Bronte : o lutʃa\n844 Villalba : lu lutʃi\n845 Calascibetta : u fuəku, u lotʃi\n846 Catenanuova : o fwoku, o lutʃi\n851 San Biagio Platani : lu fɔku\n859 Mascalucia : ɔ fɔku\n865 Aidone : u ɖɖoʒ\n873 Naro : lu fɔku\n875 San Michele di Ganzaria : u lutʃi\n896 Giarratana : ɔ lutʃi",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 205,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f016, f017, f019, f111",
+  "question": "« (spunta) il sole » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0360, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f016, f017, f019, f111\n\n701 San Donato : ʎə sovələ\n706 Serracapriola : u solə\n707 Lucera : u sɔwlə\n708 San Giovanni Rotondo : lu sɔlə\n709 Vico del Gargano : u solə\n710 Ausonia : ʎo sole\n712 Gallo : ru solə\n713 Formicola : u solə\n714 Colle Sannita : lo solə\n715 Faeto : lu sərwaj\n716 Ascoli Satriano : lu solə\n717 Canosa di Puglia : u sawlə\n718 Ruvo di Puglia : u sawlə\n719 Bari : u sɔlə\n720 Monte di Procida : u solə\n721 Napoli : o solə\n722 Ottaviano : o solə\n723 Montefusco : o solə\n724 Acerno : lu soli\n725 Trevico : lu solə\n726 Ripacandida : lu solə\n727 Spinazzola : u solə, u sawlə\n728 Alberobello : lu sawlə\n729 Carovigno : lu sɔlə\n731 Teggiano : lu sɔlu\n732 Picerno : lu solə\n733 Castelmezzano : u solə\n735 Pisticci : u sɔlə\n736 Matera : u solə\n737 Palagiano : lu sɔlə\n738 Avetrana : lu sɔli\n739 Vernole : lu sule\n740 Omignano : lu solə\n742 Acquafredda (Maratea) : lu sɔli\n744 San Chirico Raparo : u sɔlu\n745 Oriolo : llu sɔwə\n749 Salve : lu sule\n752 Saracena : u sulə\n760 Guardia Piemontese : lo suleʎ\n761 Mangone : u sule\n762 Acri : u suði\n765 Melissa : u sulə\n771 Serrastretta : u sule\n772 Centrache : u sulə\n780 Conidoni (Briatico) : u suli\n783 Polistena : u suli\n791 San Pantaleone : u suli\n794 Benestare : u suli\n803 Palermo : u suli, u soli\n817 San Fratello : u saw\n818 Fantina (Novara di Sic.) : u suri\n819 Mandanici : u suli\n821 Vita : lu suli\n824 Baucina : u suli\n826 Mistretta : u suli\n836 Sperlinga : u sow\n838 Bronte : u suɽə\n844 Villalba : lu soli\n845 Calascibetta : u soli\n846 Catenanuova : u suli\n851 San Biagio Platani : lu suli\n859 Mascalucia : u suli\n865 Aidone : u sow\n896 Giarratana : o suli",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 206,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f115, f118",
+  "question": "« spunta (il sole) » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0360, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f115, f118\n\n721 Napoli : ʃpondə\n722 Ottaviano : ʃpondə\n723 Montefusco : ʃpondə\n727 Spinazzola : spondə\n731 Teggiano : spɔnda\n744 San Chirico Raparo : spunda\n794 Benestare : spunta\n803 Palermo : ʃpunta\n817 San Fratello : ʃpawnta\n819 Mandanici : spunta\n821 Vita : ʃpunta\n826 Mistretta : spuntaw\n838 Bronte : spunta\n846 Catenanuova : ʃpunta\n865 Aidone : ʃpunta\n896 Giarratana : ʃpunt",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 207,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f007, f008, f016, f017, f019, f111, f118",
+  "question": "« la scala » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0872, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f007, f008, f016, f017, f019, f111, f118\n\n701 San Donato : la skala\n706 Serracapriola : i skalə\n707 Lucera : a skale\n708 San Giovanni Rotondo : la skalə\n709 Vico del Gargano : a skalə\n710 Ausonia : la ʃkala\n713 Formicola : a ʃkalənata\n714 Colle Sannita : la ʃkala\n716 Ascoli Satriano : la skalə\n718 Ruvo di Puglia : la skɔlə\n719 Bari : la skalə\n720 Monte di Procida : u ʃkalandronə\n721 Napoli : a ʃkalə\n722 Ottaviano : o ʃkalandronə\n723 Montefusco : a ʃkala\n724 Acerno : la skala\n726 Ripacandida : la skaljata\n727 Spinazzola : la skalə\n728 Alberobello : la skalənetə\n729 Carovigno : la skala\n731 Teggiano : la skala\n732 Picerno : la ʃkala\n733 Castelmezzano : a skalə\n735 Pisticci : a skalə\n736 Matera : la skalə\n737 Palagiano : la skalə\n738 Avetrana : la skala\n739 Vernole : la skala\n742 Acquafredda (Maratea) : la skala\n744 San Chirico Raparo : a skala\n745 Oriolo : a skawə\n749 Salve : la skala\n750 Verbicaro : a skala\n752 Saracena : a skala\n761 Mangone : a skala\n762 Acri : a skaða\n765 Melissa : a ʃkala\n771 Serrastretta : a skala\n772 Centrache : a skala\n780 Conidoni (Briatico) : a skala\n783 Polistena : a skala\n791 San Pantaleone : a skala\n794 Benestare : a skala\n803 Palermo : a skala\n817 San Fratello : la ʃkçɛla\n818 Fantina (Novara di Sic.) : a ska\n819 Mandanici : a skala\n821 Vita : la ʃkala\n824 Baucina : a ʃkala\n826 Mistretta : a ʃkala\n836 Sperlinga : a skala\n838 Bronte : a skaɽa\n844 Villalba : la ʃkala\n845 Calascibetta : a ʃkalə\n846 Catenanuova : a ʃkala\n851 San Biagio Platani : la ʃkala\n859 Mascalucia : a skala\n865 Aidone : a ʃkalunara\n873 Naro : la skala\n875 San Michele di Ganzaria : a skala\n896 Giarratana : a ʃkala",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 208,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f016, f017, f034, f035, f038, f096, f111",
+  "question": "« la chiave; le chiavi » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 0889, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f016, f017, f034, f035, f038, f096, f111\n\n701 San Donato : la cavə; lə cavə\n706 Serracapriola : a cavə; i cavə\n707 Lucera : a cavə; i cavə\n708 San Giovanni Rotondo : la cava\n709 Vico del Gargano : a cavə; i cavə\n710 Ausonia : la cavi; le cavi\n712 Gallo : la cavə\n713 Formicola : a cava; lə cavə\n714 Colle Sannita : la cavi\n715 Faeto : la ca; lə ca\n716 Ascoli Satriano : la cavə\n717 Canosa di Puglia : la cɛvə; rə ccɛvə\n718 Ruvo di Puglia : la cɛjə; rə ccɛjə\n719 Bari : la ca; lə ca\n720 Monte di Procida : a caf; rə ccavə\n721 Napoli : a kçavə; e kkçavə\n722 Ottaviano : a cava; e ccavə\n723 Montefusco : a cavə; e ccavə\n724 Acerno : la cava; ri ccavi\n725 Trevico : la cava; ri ccavə\n726 Ripacandida : la cavə; rə ccavə\n727 Spinazzola : la cavə\n728 Alberobello : la ceə\n729 Carovigno : la cea; li cej\n731 Teggiano : la cavu; li ccavi\n732 Picerno : la cava\n733 Castelmezzano : a cavə; lə cavə\n735 Pisticci : a cajə\n736 Matera : la ce; u ce\n737 Palagiano : la cej; li cej\n738 Avetrana : la caj\n739 Vernole : la kçaj; le kçaj\n740 Omignano : la cavi; lə ccavi\n742 Acquafredda (Maratea) : la cavi; li cavi\n744 San Chirico Raparo : a cavi; li cavi\n745 Oriolo : a cavə; i cavə\n749 Salve : la kçaj; le kçaj\n750 Verbicaro : a cava\n752 Saracena : a cava; i cavə\n760 Guardia Piemontese : la caw; lə caw\n761 Mangone : a cave\n762 Acri : a kçavi; i kçavi\n765 Melissa : a cawa; i cawə\n771 Serrastretta : a cave; i cavi\n772 Centrache : a cava; i cavi\n780 Conidoni (Briatico) : a cavi\n783 Polistena : a cavi\n791 San Pantaleone : a cavi\n794 Benestare : a cavi; i cavi\n803 Palermo : a kçavi\n817 San Fratello : la tʃjev\n818 Fantina (Novara di Sic.) : a kçavi; i kçavi\n819 Mandanici : a ɟavi, a ɟawi\n821 Vita : la kçavi\n824 Baucina : a kçavi; i kçavi\n826 Mistretta : a kçavi; i kçavi\n836 Sperlinga : a tʃaw; i tʃavi\n838 Bronte : a cavi\n844 Villalba : la cavi\n845 Calascibetta : a cavi\n846 Catenanuova : a cavi; i cavi\n851 San Biagio Platani : la cavi\n859 Mascalucia : a cavi\n865 Aidone : a tʃav; i tʃav\n873 Naro : la cavi\n875 San Michele di Ganzaria : a cavi; i cavi\n896 Giarratana : a tʃavi; i tʃavi",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 209,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f003, f014, f048, f049, f145",
+  "question": "« quella vacca » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1045, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f003, f014, f048, f049, f145\n\n701 San Donato : kella vakka\n706 Serracapriola : kwella vakk\n707 Lucera : kwɛlla vakk\n708 San Giovanni Rotondo : kwɛdda vakkə\n709 Vico del Gargano : kra vakk\n710 Ausonia : kella vakka\n712 Gallo : kella vakka\n713 Formicola : kella vakk\n714 Colle Sannita : kella vakka\n715 Faeto : sella βatʃtʃ\n716 Ascoli Satriano : kwɛra vakk\n717 Canosa di Puglia : kwɛra vakk\n718 Ruvo di Puglia : kɛra vakk\n719 Bari : kɛdda vakk\n720 Monte di Procida : kera vakk\n721 Napoli : kella vakka\n722 Ottaviano : kella vakka\n723 Montefusco : kella vakka\n724 Acerno : kera vakka\n725 Trevico : kwera vakka\n726 Ripacandida : kwera vakk\n727 Spinazzola : kɛɖɖa vakkə\n728 Alberobello : kɛɖɖa vakkə\n729 Carovigno : kwɛra vakka\n731 Teggiano : kwɛra vakka\n732 Picerno : kweda vaka\n733 Castelmezzano : kɛdda vakkə\n735 Pisticci : kɛɖɖə vakkə\n736 Matera : kera vakk\n737 Palagiano : kɛdda vakk\n738 Avetrana : kwɛɖɖa vakka\n739 Vernole : ɖɖ akka\n740 Omignano : kera vakka\n742 Acquafredda (Maratea) : kiɖɖa vakka\n744 San Chirico Raparo : killa vakka\n745 Oriolo : kwilla vakkə\n749 Salve : kira vakka\n750 Verbicaro : kwidda vakka\n752 Saracena : kwiɖɖa vakkə\n760 Guardia Piemontese : ikɛla vatʃ\n761 Mangone : killa vakka\n762 Acri : killa vakka\n765 Melissa : kira wakka\n771 Serrastretta : killa vakka\n772 Centrache : kiɖa vakka\n780 Conidoni (Briatico) : kija vakka\n783 Polistena : kiɽa vakka\n791 San Pantaleone : ɖɖa vakka\n794 Benestare : killa vakka\n803 Palermo : ɖɖa vakka\n817 San Fratello : kwɔɖa vaka\n818 Fantina (Novara di Sic.) : killa vakka\n819 Mandanici : ɖɖa vakka\n821 Vita : ɖɖa vakka\n824 Baucina : ɖɖa vakka\n826 Mistretta : ɖɖa vakka\n836 Sperlinga : ɖɖa vaka\n838 Bronte : lla vakka\n844 Villalba : ɖɖa vakka\n845 Calascibetta : ɖɖa vakka\n846 Catenanuova : ɖɖa vakka\n851 San Biagio Platani : ɖɖa βakka\n859 Mascalucia : ɖɖa vakka\n865 Aidone : ɖɖa vaka\n873 Naro : ɖɖa vakka\n875 San Michele di Ganzaria : ɖɖa vakka\n896 Giarratana : ɖɖa vakka",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 210,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f003, f016, f017, f054, f057, f096, f111",
+  "question": "« il cane; i cani » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1097, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f003, f016, f017, f054, f057, f096, f111\n\n706 Serracapriola : u kanə; i kanə\n707 Lucera : u kanə; i kanə\n708 San Giovanni Rotondo : lu kanə\n709 Vico del Gargano : u kwanə; i kanə\n710 Ausonia : ʎo kane; ʎi kani\n712 Gallo : ru kwanə; ri canə\n713 Formicola : u kanə; i kanə\n714 Colle Sannita : ro kanə; ri kani\n715 Faeto : lu ttʃiŋ; lo tʃiŋ\n716 Ascoli Satriano : lu kanə; li kanə\n717 Canosa di Puglia : u kɛnə; li kɛnə\n718 Ruvo di Puglia : u kwɔnə; lə kɔnə\n719 Bari : u kanə; lə kanə\n720 Monte di Procida : u kanə; i kenə\n721 Napoli : o kanə; e kanə\n722 Ottaviano : o kanə\n723 Montefusco : o kanə; i kani\n724 Acerno : lu kani; li kani\n725 Trevico : lu kanə; li kanə\n726 Ripacandida : lu kanə; ji kanə\n727 Spinazzola : u kanə, u kwanə; lə kanə\n728 Alberobello : lu kenə\n729 Carovigno : lu kanə; li kani\n731 Teggiano : lu kanə; li kani\n732 Picerno : lu kanə; li kanə\n733 Castelmezzano : u kwanə; lə kanə\n735 Pisticci : u kanə; li kanə\n736 Matera : u kwanə; u kanə\n737 Palagiano : lu kanə; li kanə\n738 Avetrana : lu kani\n739 Vernole : lu kane; li kani\n740 Omignano : lu kanə; li kani\n742 Acquafredda (Maratea) : lu kani; li kani\n744 San Chirico Raparo : u kanu; lə kani\n745 Oriolo : u kanə; i kanə\n749 Salve : lu kanə; li kani\n750 Verbicaro : u kanə; i kanə\n752 Saracena : u kɔnu; i kani\n761 Mangone : u kɛne; i kɛni\n762 Acri : u kani; i kani\n765 Melissa : u kanə; i kanə\n771 Serrastretta : u kane; i kani\n772 Centrache : u kana; i kani\n780 Conidoni (Briatico) : u kani; i kani\n783 Polistena : u kani; li kani\n791 San Pantaleone : u kani\n794 Benestare : u kani; i kani\n803 Palermo : u kani; i kani\n817 San Fratello : u kçɛŋ, u kçeəŋ\n818 Fantina (Novara di Sic.) : u kɛ̃; i kɛ̃\n819 Mandanici : u kani; i kani\n821 Vita : lu kani; i kani\n824 Baucina : u kani; i kani\n826 Mistretta : u kani; i kani\n836 Sperlinga : u kã; i kaj\n838 Bronte : u kani\n844 Villalba : lu kwani; li kani\n845 Calascibetta : u kwani, u kani; i kwani\n846 Catenanuova : u kani; i kani\n851 San Biagio Platani : lu kani; li kani\n859 Mascalucia : u kani\n865 Aidone : u kãⁿ; i kaj\n873 Naro : u kani\n875 San Michele di Ganzaria : u kani; i kani\n896 Giarratana : u kani; i kani",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 211,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f014, f016, f017, f048, f049, f054, f057, f111, f145",
+  "question": "« la gallina » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1122, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f014, f016, f017, f048, f049, f054, f057, f111, f145\n\n701 San Donato : la kaʎina; lə kaʎinə\n706 Serracapriola : a ɣallinə\n707 Lucera : a ɣallinə\n708 San Giovanni Rotondo : la jaddinə\n709 Vico del Gargano : a ɣaddɔjnə\n710 Ausonia : la kaʎina\n712 Gallo : la ɣaʎiɲa\n713 Formicola : a allina, na aʎinə; lə allinə\n714 Colle Sannita : la jallina\n715 Faeto : la dʒəlinnə\n716 Ascoli Satriano : la ɣaddinə, la ɣallinə\n717 Canosa di Puglia : la ɣaddɔjnə\n718 Ruvo di Puglia : la ɣaddejnə\n719 Bari : la gaddinə\n720 Monte di Procida : a vaddinə\n721 Napoli : a llinə; e ggallinə\n722 Ottaviano : a allina; e ggallinə\n723 Montefusco : a jallina\n724 Acerno : la ɣaɖɖina\n725 Trevico : la ɣaɖɖina\n726 Ripacandida : la ɣaɟɟina\n727 Spinazzola : la gaɖɖɛjnə\n728 Alberobello : la gaɖɖejnə\n729 Carovigno : la jaddina\n731 Teggiano : la gaddina\n732 Picerno : la ɣadina\n733 Castelmezzano : a ɣaddina\n735 Pisticci : a jaɖɖinə\n736 Matera : la jaɖɖynə\n737 Palagiano : la jaddinə\n738 Avetrana : la jaɖɖina\n739 Vernole : la kaɖɖina\n740 Omignano : la ɣaddina\n742 Acquafredda (Maratea) : la ɣaɖɖina\n744 San Chirico Raparo : a ɣallina\n745 Oriolo : a ɣallinə\n749 Salve : la kaɖɖina\n750 Verbicaro : a ɣaɖɖina\n752 Saracena : a ɣaɖɖina\n760 Guardia Piemontese : la dʒalinə\n761 Mangone : a gallina\n762 Acri : a gallina\n765 Melissa : a ɣaɖɖina\n771 Serrastretta : a ɣallina\n772 Centrache : a ɣaɖina\n780 Conidoni (Briatico) : a gajina\n783 Polistena : a ɣaɽina\n791 San Pantaleone : a gaddina\n794 Benestare : a ɣallina\n803 Palermo : a aɖɖina\n817 San Fratello : la ɣaɖina\n818 Fantina (Novara di Sic.) : a ɣallĩa\n819 Mandanici : a jaɖɖina\n821 Vita : la aɖɖina\n824 Baucina : a aɖɖina\n826 Mistretta : a jaɖɖina\n836 Sperlinga : a ɣaɖɖina\n838 Bronte : a ɣallinə\n844 Villalba : la ɣaɖɖina\n845 Calascibetta : a ɣaɖɖina\n846 Catenanuova : a aɖɖina\n851 San Biagio Platani : la ɣaɖɖina\n859 Mascalucia : a aɖɖina\n865 Aidone : a jaɖɖina\n873 Naro : la ɣaɖɖina\n875 San Michele di Ganzaria : a ɣaɖɖina\n896 Giarratana : a jaɖɖina",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 212,
+  "lieu": "Sud de l’Italie et Sicile",
+  "code": "f034, f035, f038, f096",
+  "question": "« (un) fiore; i fiori » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1357, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Images dans l’ordre : Campanie et Lucanie, Pouilles, Calabre, Sicile.\nTraits lus sur cette carte : f034, f035, f038, f096\n\n701 San Donato : nə ʃworə; ʎə ʃworə\n706 Serracapriola : nu ʃorə; i ʃurə\n707 Lucera : nu fjɔwrə; i fjurə\n708 San Giovanni Rotondo : nu ʃorə; li ʃurə\n709 Vico del Gargano : nu ʃorə; i ʃawrə\n710 Ausonia : no fjore; ʎi fjuri\n712 Gallo : nə ʃçorə; ri ʃçurə\n713 Formicola : nu ʃorə; i ʃurə\n714 Colle Sannita : no çorə; ri çuri\n715 Faeto : um fjur; lo fjur\n716 Ascoli Satriano : nu fjorə; li fjurə\n717 Canosa di Puglia : nu fjawrə; lə fjœwrə\n718 Ruvo di Puglia : nu fjɔrə; lə fjewrə\n719 Bari : nu fjorə; fjurə\n720 Monte di Procida : nu ʃorə; i ʃurə\n721 Napoli : no ʃorə; e ʃurə\n722 Ottaviano : no ʃorə; i ʃuri\n723 Montefusco : no fjorə; fjuri\n724 Acerno : nu ʃorə; li ʃuri\n725 Trevico : nu fjorə; li fjur\n726 Ripacandida : nu fjorə; fjurə\n728 Alberobello : nu fjawrə; i fjowrə\n729 Carovigno : nu fjɔru; li fjɔri\n731 Teggiano : nu fjɔru; fjuri\n732 Picerno : nu fjorə; lə fjori\n733 Castelmezzano : nu fjorə; fjora\n735 Pisticci : nu fjurə; li fjurə\n736 Matera : nə fjɛrə\n737 Palagiano : nu fjorə; li fjurə\n738 Avetrana : li fjuri\n739 Vernole : nu fjuru; li fjuri\n740 Omignano : no fjorə; juri\n742 Acquafredda (Maratea) : nu çʃuru; li çʃuri\n744 San Chirico Raparo : nu fjɔru; li fjuri, li juri\n745 Oriolo : nu fjɔrə; i fjurə\n749 Salve : nu fjure; li fjuri\n750 Verbicaro : nu çurə; i çuri\n752 Saracena : i jurə\n760 Guardia Piemontese : im fjurə\n761 Mangone : nu jure; i juri\n762 Acri : i juri\n765 Melissa : nu jurə; i jurə\n771 Serrastretta : nu jure; i juri\n772 Centrache : nu çura; çuri\n780 Conidoni (Briatico) : nu çuri; i çuri\n783 Polistena : nu çuri; i çuri\n791 San Pantaleone : i çuri\n794 Benestare : nu çuri; çuri\n803 Palermo : i ʃçuri\n817 San Fratello : na ʃawr; lə ʃawr\n818 Fantina (Novara di Sic.) : uɲ çuri; i çuri\n819 Mandanici : un tʃuri; i ʃuri\n821 Vita : nna ʃuri; li ʃuri\n824 Baucina : un tʃuri; i ʃuri\n826 Mistretta : na ʃçura; i ʃçuri\n836 Sperlinga : un ʃoru; ʃori\n838 Bronte : uŋk çuri; i çuri\n844 Villalba : un cori; çori\n845 Calascibetta : uɲ jori; jori\n846 Catenanuova : un tʃuri; di ʃuri\n851 San Biagio Platani : un curi; li çuri\n859 Mascalucia : n ʃuri; i çʃuri\n865 Aidone : uŋ ʃur; ʃur\n873 Naro : un çuri; i çuri\n875 San Michele di Ganzaria : un tʃuri; i ʃuri\n896 Giarratana : un tʃuri; i ʃuri",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ }
+]

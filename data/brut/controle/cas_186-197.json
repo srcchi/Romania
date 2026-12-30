@@ -1,0 +1,1130 @@
+[
+ {
+  "rang": 186,
+  "lieu": "Sardaigne",
+  "code": "f003, f017, f054, f057, f096",
+  "question": "« il cane; i cani » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1097, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f003, f017, f054, f057, f096\n\n916 Tempio : lu kani; li kani\n922 Sassari : lu ɡɡani; li ɡɡani\n923 Ploaghe : su ɣane; so ɣɣanes\n937 Nuoro : su kane; sos kanes\n938 Bitti : su kane; sos kanes\n941 Milis : su ɣãi\n942 Santu Lussurgiu : su ɣane\n943 Macomer : su ɣane; sos kanes\n947 Fonni : su ʔane; sos ʔanes\n949 Dorgali : su χane; sos kanes\n954 Busachi : su ɣane\n955 Laconi : su ɣani; is kanis\n957 Desulo : su ɣane; is kanese\n959 Baunei : su ɣalleɖɖu\n963 Mogoro : su ɣãi; is kãis\n967 Escalaplano : su ɣani; is kanis\n968 Perdasdefogu : su ɣani, unu ɣalleɖɖu\n973 Villacidro : su ɣãi; is kãis\n985 Cagliari : su ɣani; is kanis\n990 Sant'Antioco : su ɣani; is kanis\n\nÀ noter : à Nuoro (937), je lis [k] conservé après l'article, donc f054 = 0. L'étude y met 1.",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 187,
+  "lieu": "Sardaigne",
+  "code": "f003, f145",
+  "question": "« quella vacca » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1045, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f003, f145\n\n916 Tempio : kissa akka\n922 Sassari : kiʈʈa vakka\n923 Ploaghe : kuss akka\n937 Nuoro : kussa vakka\n938 Bitti : kusta vakka\n941 Milis : kusta akka\n942 Santu Lussurgiu : kuss akka\n943 Macomer : kust akka\n947 Fonni : sa vaʔa\n949 Dorgali : kussar vakkasa\n954 Busachi : ɣusta akka\n955 Laconi : ɣuɖɖa akka\n957 Desulo : kuɖɖ akka\n959 Baunei : kust akka\n963 Mogoro : kust akka\n967 Escalaplano : kusta akka\n968 Perdasdefogu : ɣusta akka\n973 Villacidro : kust akka\n985 Cagliari : kusta bakka\n990 Sant'Antioco : kuss akka",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 188,
+  "lieu": "Sardaigne",
+  "code": "f017, f048, f054",
+  "question": "« la gallina » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1122, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f017, f048, f054\n\n916 Tempio : la ɡaɖɖina\n922 Sassari : la jaɖɖina\n923 Ploaghe : sa βuɖɖa\n937 Nuoro : sa puɖɖa\n938 Bitti : sa puɖɖa\n941 Milis : sa βuɖɖa\n942 Santu Lussurgiu : sa βuɖɖa\n943 Macomer : sa βuɖɖa\n947 Fonni : sa puɖɖa\n949 Dorgali : sa puɖɖa\n954 Busachi : sa βuɖɖa\n955 Laconi : sa βuɖɖa\n957 Desulo : sa βuɖɖa\n959 Baunei : sa βuɖɖa\n963 Mogoro : sa βuɖɖa\n967 Escalaplano : sa βuɖɖa\n968 Perdasdefogu : sa βuɖɖa, s aɖɖina\n973 Villacidro : sa βuɖɖa\n985 Cagliari : sa βuɖɖa\n990 Sant'Antioco : sa βuɖɖa",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 189,
+  "lieu": "Sardaigne",
+  "code": "f034, f035, f096",
+  "question": "« un fiore » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 1357, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f034, f035, f096\n\n916 Tempio : um fiori; li viori\n922 Sassari : um fiori; li fiori\n923 Ploaghe : unu viore; soj fiores\n937 Nuoro : unu frore; vrores\n938 Bitti : unu vrore; sol frores\n941 Milis : i ffroris\n942 Santu Lussurgiu : unu vrore\n943 Macomer : unu fiore; sos fiores\n947 Fonni : unu vrore; sos vrores\n949 Dorgali : unu vrore; sor frores\n954 Busachi : so ffrores\n955 Laconi : unu vrore; is frores\n957 Desulo : unu vrore; sos vrores\n959 Baunei : unu vlore; as flores\n963 Mogoro : i ffroris\n967 Escalaplano : unu vrori; i ffroris\n968 Perdasdefogu : iʃ ʃroris\n973 Villacidro : i ffroris\n985 Cagliari : unu vrori; is froris\n990 Sant'Antioco : unu vroi; e vroris",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 190,
+  "lieu": "Sardaigne",
+  "code": "f017, f034, f035, f096",
+  "question": "« la chiave; le chiavi » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 889, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f017, f034, f035, f096\n\n916 Tempio : la tʃai; li tʃai\n922 Sassari : le tʃavi\n923 Ploaghe : sa jae; sa dʒaeze\n937 Nuoro : sa krae; sas kraeze\n938 Bitti : sa krae; sas kraes\n941 Milis : is krais\n942 Santu Lussurgiu : sa ɣrae\n943 Macomer : sa ɣrae\n947 Fonni : sa krae; sas kraes\n949 Dorgali : sa krae\n954 Busachi : sa ɣrae; sas kraes\n955 Laconi : sa ɣrai; is krais\n959 Baunei : sa ɣlae; ar klaez\n963 Mogoro : sa ɣrai\n967 Escalaplano : sa ɣrai\n968 Perdasdefogu : sa ɣrai; is krais\n973 Villacidro : sa ɣrai; is krais\n985 Cagliari : sa ɣrai; is krais\n990 Sant'Antioco : sa ɣrai; is krais",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 191,
+  "lieu": "Sardaigne",
+  "code": "f057, f061, f145",
+  "question": "« una notte » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 342, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f057, f061, f145\n\n916 Tempio : una nɔtti\n922 Sassari : una notti\n923 Ploaghe : una nɔtte\n937 Nuoro : una nɔtte\n938 Bitti : una nɔtte\n941 Milis : ũa nɔtti\n942 Santu Lussurgiu : una nɔtte\n943 Macomer : una nɔtte\n947 Fonni : una nɔtte\n949 Dorgali : una nɔtte\n954 Busachi : una nɔtte\n955 Laconi : una nɔtte\n957 Desulo : una nɔtte\n959 Baunei : una nɔtte\n963 Mogoro : ũa nɔtti\n967 Escalaplano : una nɔtti\n968 Perdasdefogu : una nɔtti\n973 Villacidro : ũa nɔtti\n985 Cagliari : una nɔtti\n990 Sant'Antioco : una nɔtti",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 192,
+  "lieu": "Sardaigne",
+  "code": "f017, f019",
+  "question": "« si leva il sole » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 360, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f017, f019\n\n916 Tempio : lu soli\n922 Sassari : ru sɔre\n923 Ploaghe : su sɔle\n937 Nuoro : su sɔle\n938 Bitti : su sɔle\n941 Milis : su sɔri\n942 Santu Lussurgiu : su sɔle\n943 Macomer : su zɔle\n947 Fonni : su sɔle\n949 Dorgali : su sɔle\n955 Laconi : su sɔle\n957 Desulo : su sɔle\n959 Baunei : su sɔle\n963 Mogoro : su sɔwi\n967 Escalaplano : su sɔlli\n968 Perdasdefogu : su zɔli\n973 Villacidro : su sɔwi\n\nPas de forme pour Busachi, Cagliari et Sant'Antioco.",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 193,
+  "lieu": "Sardaigne",
+  "code": "f144",
+  "question": "« cento » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 304, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f144\n\n916 Tempio : tʃentu\n922 Sassari : tsentu\n923 Ploaghe : kentu\n937 Nuoro : kentu\n938 Bitti : kentu\n941 Milis : kentu\n942 Santu Lussurgiu : kentu\n943 Macomer : kentu\n947 Fonni : kentu\n949 Dorgali : kentu\n954 Busachi : kentu\n955 Laconi : tʃentu\n957 Desulo : tʃentu\n959 Baunei : tʃentu\n963 Mogoro : tʃentu\n967 Escalaplano : tʃentu\n968 Perdasdefogu : tʃentu\n973 Villacidro : tʃentu\n985 Cagliari : tʃentu\n990 Sant'Antioco : tʃentu",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 194,
+  "lieu": "Sardaigne",
+  "code": "f015, f033, f057",
+  "question": "« la luna » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 361, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f015, f033, f057\n\n916 Tempio : la luna\n922 Sassari : la runa\n923 Ploaghe : sa luna\n937 Nuoro : sa luna\n938 Bitti : sa luna\n941 Milis : sa lũa\n942 Santu Lussurgiu : sa luna\n943 Macomer : sa luna\n947 Fonni : sa luna\n949 Dorgali : sa luna\n954 Busachi : sa luna\n955 Laconi : sa luna\n957 Desulo : sa luna\n959 Baunei : sa luna\n963 Mogoro : sa lũa\n967 Escalaplano : sa luna\n968 Perdasdefogu : sa luna\n973 Villacidro : sa lũa\n985 Cagliari : sa luna\n990 Sant'Antioco : sa ʀuna",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 195,
+  "lieu": "Sardaigne",
+  "code": "f010, f011, f096",
+  "question": "« la foglia; le foglie » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 562, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f010, f011, f096\n\n916 Tempio : la vronda; li vrondi\n922 Sassari : la foʈa\n923 Ploaghe : sa vɔdza; saj vvɔdzas\n937 Nuoro : sa vɔdza; sas fɔdzas\n938 Bitti : s ɔddza\n941 Milis : sa vɔdza\n942 Santu Lussurgiu : sa vɔdza; sal fɔdzas\n943 Macomer : sa fɔdza; saz fɔdzas\n947 Fonni : sa ɔdʒdʒa; sas ɔdʒdʒas\n949 Dorgali : sa ɔdza\n954 Busachi : sa vɔdʒdʒa\n955 Laconi : sa vɔʒa\n957 Desulo : sa vɔʒa\n959 Baunei : sa vɔdʒdʒa; aʒ fɔdʒdʒas\n963 Mogoro : sa vɔlla\n967 Escalaplano : sa vɔlla; iʃ ʃɔllas\n968 Perdasdefogu : sa vɔta; iʃ ʃɔtaza\n973 Villacidro : sa vɔlla\n985 Cagliari : sa vɔlla; is fɔllas\n990 Sant'Antioco : sa vɔlla",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 196,
+  "lieu": "Sardaigne",
+  "code": "f007, f019",
+  "question": "« la scala » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 872, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f007, f019\n\n916 Tempio : la skala\n922 Sassari : la χχara\n923 Ploaghe : s iχχala\n937 Nuoro : s iskala\n938 Bitti : s iskala\n941 Milis : iskarɛra\n942 Santu Lussurgiu : iskala\n943 Macomer : s iskala\n947 Fonni : s issala\n949 Dorgali : s iskala\n954 Busachi : s iskalla\n955 Laconi : sa skala\n957 Desulo : s iskaleri\n959 Baunei : sa skala\n963 Mogoro : sa skawa\n967 Escalaplano : sa skalla\n968 Perdasdefogu : sa skala\n973 Villacidro : sa skawa\n985 Cagliari : sa skala\n990 Sant'Antioco : s iskaʀa\n\nÀ noter : à Sassari (922), pas de voyelle devant le groupe, donc f007 = 0. L'étude y met 1.",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 197,
+  "lieu": "Sardaigne",
+  "code": "f010, f011, f051",
+  "question": "« al fuoco » : mes lectures sont-elles justes ?",
+  "ou": "AIS, carte 354, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Traits lus sur cette carte : f010, f011, f051\n\n916 Tempio : a lu foku\n922 Sassari : a ru voɡɡu\n923 Ploaghe : a ssu voɣu\n937 Nuoro : a ssu voku\n938 Bitti : a ssu oku\n941 Milis : a ssu voɣu\n942 Santu Lussurgiu : a ssu voɣu\n943 Macomer : a ssu voɣu\n947 Fonni : e ssu oʔu\n949 Dorgali : e ssu oχu\n954 Busachi : e ssu voɣu\n955 Laconi : e ssu voɣu\n957 Desulo : a issu voɣu\n959 Baunei : a ssu voɣu\n963 Mogoro : a ssa vorreɖɖu\n967 Escalaplano : de ssu voɣu\n973 Villacidro : a ssu voɣu\n985 Cagliari : e ssu voɣu\n990 Sant'Antioco : e ssu voɣu\n\nÀ noter : à Nuoro (937), je lis [voku], F conservé. L'étude y code la chute de F- (f010 et f011 = 1), que la carte ne montre qu'à Bitti, Dorgali et Fonni.",
+  "choix": [
+   [
+    "juste",
+    "Tout est juste"
+   ],
+   [
+    "sauf",
+    "Juste, sauf les points que je note en remarque"
+   ],
+   [
+    "non",
+    "Je ne peux pas juger"
+   ]
+  ],
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ }
+]

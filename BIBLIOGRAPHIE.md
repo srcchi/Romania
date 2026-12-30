@@ -61,15 +61,56 @@ Cette page donne la clé des abréviations de la colonne `source` de [`data/brut
 |---|---|
 | Gil81 | Gilliéron, Jules (1881), *Petit atlas phonétique du Valais roman (sud du Rhône)*. [Archive.org](https://archive.org/details/PetitAtlasPhontiqueValais) |
 | Ku35 | Kuckuck, Edith (1935), *Die Mundarten von Saint-Martin-de-la-Porte und Lanslebourg im Departement Savoie*, thèse, Berlin. Formes citées d'après l'ALF. [Archive.org](https://archive.org/details/IA41544312_0086) |
-| TPPSR | Gauchat, Louis, Jules Jeanjaquet et Ernest Tappolet (1925), *Tableaux phonétiques des patois suisses romands*, Neuchâtel, Attinger. [Archive.org](https://archive.org/details/gauchat-et-al-1925-tppsr) |
+| TPPSR | Gauchat, Louis, Jules Jeanjaquet et Ernest Tappolet (1925), *Tableaux phonétiques des patois suisses romands*, Neuchâtel, Attinger. [Archive.org](https://archive.org/details/gauchat-et-al-1925-tppsr). Formes en API : base Lexibank, https://github.com/lexibank/tppsr, CC BY 4.0 |
 | Ad81 | Adam, Lucien (1881), *Les patois lorrains*, Nancy, Grosjean-Maupin. [Archive.org](https://archive.org/details/lespatoislorrai00adamgoog) |
 | Gue99 | Guerlin de Guer, Charles (1899), *Essai de dialectologie normande : la palatalisation des groupes initiaux gl, kl, fl, pl, bl*, Paris, Bouillon. [Archive.org](https://archive.org/details/essaidedialecto01guergoog) |
+
+### Atlas linguistiques, d'après VerbaAlpina
+
+Formes tirées de Krefeld, Thomas et Stephan Lücke (dir.), *VerbaAlpina*, version 23/2, LMU Munich, CC BY-SA 4.0. [Base complète](https://data.ub.uni-muenchen.de/507/). Notation de chaque atlas et conversion en API par VerbaAlpina. La source s'écrit « AIS pt 144 ». L'extrait `data/brut/verbaalpina/` et les valeurs qui en viennent sont sous la même licence.
+
+| Abréviation | Référence |
+|---|---|
+| AIS | Jaberg, Karl et Jakob Jud (1928-1940), *Sprach- und Sachatlas Italiens und der Südschweiz*, Zofingen, Ringier |
+| ALF | Gilliéron, Jules et Edmond Edmont (1902-1910), *Atlas linguistique de la France*, Paris, Champion. Points des Alpes et de leurs marges seulement |
+| ALD | Goebl, Hans (dir.) (1998-2012), *Atlant linguistich dl ladin dolomitich y di dialec vejins*, première et seconde parties |
+| ASLEF | Pellegrini, Giovan Battista (dir.) (1972-1986), *Atlante storico-linguistico-etnografico friulano* |
+| ALJA | Martin, Jean-Baptiste et Gaston Tuaillon (1971-1981), *Atlas linguistique et ethnographique du Jura et des Alpes du Nord* |
+| ALP | Bouvier, Jean-Claude et Claude Martel (1975-1986), *Atlas linguistique et ethnographique de la Provence* |
+
+### Négation, France et Italie
+
+| Abréviation | Référence |
+|---|---|
+| Neg22 | Pescarini, Diego (2022), *Negation and negative concord in AIS and ALF examples*, Zenodo, [10.5281/zenodo.5820466](https://doi.org/10.5281/zenodo.5820466). Notice : CC BY 4.0 ; description : CC BY-NC-SA, retenue ici. Suivi de l'atlas et du numéro d'enquête |
+
+### Péninsule ibérique, ouest et nord
+
+| Abréviation | Référence |
+|---|---|
+| ALPI | García Mouton, Pilar (coord.) et al. (2016), *ALPI-CSIC*, édition numérique de Tomás Navarro Tomás (dir.), *Atlas Lingüístico de la Península Ibérica*, d'après les extraits de Francisco Dubert-García, CC BY 4.0, Zenodo [13898138](https://doi.org/10.5281/zenodo.13898138) et [22707751](https://doi.org/10.5281/zenodo.22707751) |
+
+### Sardaigne, sud de l'Italie, Sicile
+
+| Abréviation | Référence |
+|---|---|
+| AISn | Jaberg, Karl et Jakob Jud (1928-1940), *Sprach- und Sachatlas Italiens und der Südschweiz*, Zofingen, Ringier. Cartes lues sur Tisato, Graziano, [NavigAIS](https://navigais-web.pd.istc.cnr.it), CNR-ISTC, Padoue. Suivi du numéro d'enquête |
 
 ### Nord de l'Italie et rhéto-roman
 
 | Abréviation | Référence |
 |---|---|
+| Pap75 | Papanti, Giovanni (1875), *I parlari italiani in Certaldo alla festa del V centenario di messer Giovanni Boccacci*, Livorno, Vigo. Un conte du *Décaméron* traduit commune par commune, en graphie des traducteurs. [Archive.org](https://archive.org/details/iparlariitalian00unkngoog) |
 | Bert05 | Bertoni, Giulio (1905), *Il dialetto di Modena*. [Archive.org](https://archive.org/details/BertoniDialettoModena) |
 | Gar10 | Gartner, Theodor (1910), *Handbuch der rätoromanischen Sprache und Literatur*, Halle, Niemeyer. [Archive.org](https://archive.org/details/handbuchderrto00gartuoft) |
 | Nic29 | Nicolet, Nellie (1929), *Der Dialekt des Antronatales: Lautlehre mit dem Abriss einer Formenlehre*, Halle, Karras, Kröber & Nietschmann. [Archive.org](https://archive.org/details/IA41544703_0019) |
 | Sch03 | Schädel, Bernhard (1903), *Die Mundart von Ormea: Beiträge zur Laut- und Konjugationslehre der nordwestitalienischen Sprachgruppe*, Halle, Niemeyer. [Archive.org](https://archive.org/details/diemundartvonorm00scha) |
+
+### Baléares et domaine catalan, compléments
+
+| Abréviation | Référence |
+|---|---|
+| COD | *Corpus Oral Dialectal*, Universitat de Barcelona, enquêtes de 1994 à 1996, textes en phonétique et en orthographe, [Dipòsit Digital](https://diposit.ub.edu), CC BY-NC-ND. Suivi de la localité |
+| Bus10 | Busquet Isart, Núria (2010), *El parlar salat*, thèse, Universitat de Barcelona. Cite les carnets d'Alcover, 1902-1918, Gelada 1906, Carbó 1918 |
+| Barn | Barnils, Pere, « De fonètica balear », *Butlletí de Dialectologia Catalana*, p. 45-48, [texte](https://publicacions.iec.cat). Tome et année à vérifier |
+| DCVB | Alcover, Antoni M. et Francesc de B. Moll, *Diccionari català-valencià-balear*, [en ligne](https://dcvb.iec.cat). Suivi de l'entrée, formes localisées seulement |

@@ -52,9 +52,9 @@ Sources : **ChR77** Chabrand et Rochas 1877, Queyras ; **Cl83** Clugnet 1883, Gi
 | f003 | Abriès, Aiguilles, Château-Ville-Vieille, Molines, Ristolas … (10) | – |
 | f007 | Gilhoc-sur-Ormèze | – |
 | f008 | Briançon, Gilhoc-sur-Ormèze, Saint-Martin-de-la-Porte, Lanslebourg | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (7) |
-| f019 | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (7) | Barcelonnette, Embrun, Gilhoc-sur-Ormèze, Die |
-| f021 | Barcelonnette | – |
-| f023 | Barcelonnette | Lanslebourg |
+| f019 | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (7) | La Condamine-Châtelard, Embrun, Gilhoc-sur-Ormèze, Die |
+| f021 | La Condamine-Châtelard | – |
+| f023 | La Condamine-Châtelard | Lanslebourg |
 | f025 | Briançon, Gilhoc-sur-Ormèze, Saint-Martin-de-la-Porte | Lanslebourg |
 | f042 | Briançon, Gilhoc-sur-Ormèze | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (7) |
 | f043 | Peille | – |
@@ -63,10 +63,10 @@ Sources : **ChR77** Chabrand et Rochas 1877, Queyras ; **Cl83** Clugnet 1883, Gi
 | f058 | Gilhoc-sur-Ormèze, Die, Ilonse | – |
 | f060 | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (7) | Gilhoc-sur-Ormèze, Die, Saint-Martin-de-la-Porte, Lanslebourg |
 | f063 | Briançon | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (7) |
-| f064 | Barcelonnette, Gilhoc-sur-Ormèze, Die, Saint-Martin-de-la-Porte, Lanslebourg | – |
+| f064 | La Condamine-Châtelard, Gilhoc-sur-Ormèze, Die, Saint-Martin-de-la-Porte, Lanslebourg | – |
 | f065 | – | Saint-Martin-de-la-Porte |
-| f078 | Briançon, Barcelonnette | Molines, Saint-Véran, Embrun |
-| f085 | Barcelonnette | – |
+| f078 | Briançon, Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Ristolas | Molines, Saint-Véran, Embrun, La Condamine-Châtelard |
+| f085 | La Condamine-Châtelard | – |
 | f136 | Saint-Martin-de-la-Porte | – |
 | c01a | – | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (12) |
 | c02a | Gilhoc-sur-Ormèze, Saint-Martin-de-la-Porte, Lanslebourg | Abriès, Aiguilles, Château-Ville-Vieille, Molines, Ristolas … (7) |
@@ -77,7 +77,7 @@ Sources : **ChR77** Chabrand et Rochas 1877, Queyras ; **Cl83** Clugnet 1883, Gi
 | l07 | Gilhoc-sur-Ormèze | – |
 | v01 | Die | – |
 | v02 | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (8) | Ristolas, Briançon, Gilhoc-sur-Ormèze |
-| v03 | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (11) | Barcelonnette |
+| v03 | Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Molines … (11) | La Condamine-Châtelard |
 | v04 | Château-Ville-Vieille | Abriès, Arvieux, Molines, Ristolas, Saint-Véran |
 | v05 | Villard-Saint-Pancrace | – |
 
@@ -134,11 +134,12 @@ Sources : **Fl13** Fleischer 1913, tiré des cartes de l'ALF ; **Le80** Lespy 18
 |---|---|---|
 | f022 | Orthez, Bielle, Accous, Aramits, Pau … (12) | – |
 | f057 | Parentis-en-Born, Hostens, Saint-Côme, Aiguillon, Layrac … (31) | Targon, La Teste-de-Buch, Pessac |
-| f058 | Sauveterre-de-Béarn, Oloron-Sainte-Marie, Aas, Artix, Lembeye … (24) | Houeillès, Lombez, Saint-Martin (Gers) |
-| g01 | Bielle, Accous, Aramits, Aas, Bagnères-de-Luchon … (6) | Orthez, Aramits, Pau, Sauveterre-de-Béarn, Artix … (7) |
+| f058 | Lannemezan, Gerde, Tramezaïgues, Gavarnie, Montastruc, Crampagna, Donneville, Mérens ; `1/0` : Aas, Castillon-en-Couserans, Le Mas-d'Azil, Moissac, Saverdun, Grisolles, Aiguillon | Sauveterre-de-Béarn, Oloron-Sainte-Marie, Artix, Lembeye, Nay, Aureilhan, Cauterets, Auzat (Ariège), Sariac-Magnoac, Bagnères-de-Luchon, Houeillès, Lombez, Saint-Martin (Gers) |
+| c09a | Sauveterre-de-Béarn, Oloron-Sainte-Marie, Artix, Lembeye, Nay, Aureilhan, Cauterets, Auzat (Ariège), Sariac-Magnoac (c09b = 1 aussi) | Bagnères-de-Luchon |
+| g01 | Bielle, Accous, Aas, Bagnères-de-Luchon … (5) | Orthez, Aramits, Pau, Sauveterre-de-Béarn, Artix … (7) |
 | g02 | Gelos | Lembeye, Lescar, Oloron-Sainte-Marie |
 | g03 | Hostens, Parentis-en-Born, Sabres, Mézos, Soustons … (8) | – |
-| g04 | Gavarnie, Bagnères-de-Luchon | – |
+| g04 | Gavarnie, Bagnères-de-Luchon, Aas, Aureilhan, Artix, Saint-Gaudens, Tramezaïgues | – |
 | g05 | Parentis-en-Born, Pouillon, Nay, Riscle, Lannemezan … (28) | – |
 | g06 | Oloron-Sainte-Marie, Cauterets, Lannemezan, Martres-Tolosane, Saint-Gaudens … (10) | – |
 
@@ -168,14 +169,14 @@ Sources : Griera, *Butlletí de Dialectologia Catalana* VII-X, 1919-1922. **GrOr
 | k08 | Castanesa, Les Paüls, Beranuy, Roda de Isábena, Lascuarre … (14) | Senet, Vilaller, Pont de Suert, Areny de Noguera, Almacelles … (11) |
 | k09 | Vilaller, Castanesa, Les Paüls, Pont de Suert, Sopeira … (15) | – |
 | k10 | Les Paüls, Beranuy, Roda de Isábena, Benavarre, Peralta de la Sal | – |
-| k11 | Catllar, Elne | Sallagosa, Serrallonga |
+| k11 | Catllar, Elne ; Serrallonga `1/0` | Sallagosa |
 | v02 | Les Paüls, Beranuy, Roda de Isábena, Lascuarre, Laguarres … (8) | – |
 | v03 | Peralta de la Sal, Tamarit de Llitera | Esterri d'Àneu, Sort, Tremp, Àger, Durro … (21) |
 
 Le ribagorçan garde -N final, -S et C(l) palatalisé. Aucun point aragonais hors de la Franja.
 
 ## Francoprovençal
-294 valeurs, 76 lieux.
+294 valeurs, 76 lieux au 29/12/2026. **Ajout du 30/12/2026 :** 1756 valeurs, 35 traits aux 62 points des TPPSR (`src/tppsr.py`), détail en fin de section.
 
 Sources : **TPPSR** Gauchat, Jeanjaquet et Tappolet 1925, 62 points de Suisse romande, une seule colonne lue (CANTATA) ; **Gil81** Gilliéron 1881, Valais.
 
@@ -193,22 +194,64 @@ Sources : **TPPSR** Gauchat, Jeanjaquet et Tappolet 1925, 62 points de Suisse ro
 
 CA : [ts] dans Vaud, Fribourg et Valais, [tʃ] ou [tɕ] dans Neuchâtel et le Jura bernois, [s] ou [θ] à Genève. Rien sur la Savoie hors Maurienne, le Dauphiné, la Bresse, le Forez et le Val d'Aoste.
 
+### TPPSR, 35 traits (30/12/2026, à revoir)
+
+Codage automatique sur les formes en API, règles dans `src/tppsr.py`, plusieurs mots par trait. [pç] = [pj] assourdi. À contrôler : Le Landeron f033 = 0 (*kru*), f135 mixte à Fribourg. Nombre de points par valeur, anciennes valeurs comprises :
+
+| Trait | 1 | 1/0 | 0 |
+|---|---|---|---|
+| c01a | 11 | 0 | 51 |
+| c01b | 11 | 0 | 0 |
+| c02a | 47 | 0 | 15 |
+| c02b | 6 | 0 | 56 |
+| c10 | 20 | 2 | 34 |
+| f003 | 62 | 0 | 0 |
+| f007 | 62 | 0 | 0 |
+| f008 | 49 | 0 | 0 |
+| f010 | 0 | 0 | 62 |
+| f025 | 44 | 0 | 0 |
+| f026 | 0 | 0 | 60 |
+| f031 | 61 | 1 | 0 |
+| f032 | 0 | 0 | 32 |
+| f033 | 56 | 0 | 6 |
+| f035 | 52 | 7 | 3 |
+| f038 | 22 | 4 | 36 |
+| f042 | 62 | 0 | 0 |
+| f051 | 60 | 0 | 0 |
+| f052 | 60 | 0 | 0 |
+| f053 | 0 | 0 | 61 |
+| f056 | 60 | 2 | 0 |
+| f057 | 0 | 0 | 62 |
+| f058 | 0 | 6 | 56 |
+| f060 | 0 | 0 | 62 |
+| f064 | 62 | 0 | 0 |
+| f066 | 0 | 4 | 58 |
+| f068 | 16 | 3 | 43 |
+| f088 | 62 | 0 | 0 |
+| f108 | 7 | 0 | 53 |
+| f109 | 5 | 0 | 54 |
+| f135 | 7 | 4 | 48 |
+| f136 | 6 | 0 | 56 |
+| f139 | 41 | 0 | 6 |
+| k05 | 1 | 0 | 52 |
+| v03 | 1 | 0 | 52 |
+
 ## Oïl : Calvados et Lorraine
-679 valeurs, 184 lieux.
+756 valeurs, 192 lieux.
 
 Sources : **Gue99** Guerlin de Guer 1899, Calvados, groupes consonne + L ; **Ad81** Adam 1881, *Les patois lorrains*, graphies de correspondants.
 
-| Trait | 1 | 0 |
-|---|---|---|
-| f003 | Ramonchamp, Ventron, Vienville, Ban-sur-Meurthe, Mandray … (50) | Audrieu, Aunay-sur-Odon, Authie, Bazenville, Bréville … (17) |
-| f032 | Anctoville, Audrieu, Blay, Brémoy, Bréville … (29) | – |
-| f035 | Verdenal, Cirey, Parux, Badonviller, Pexonne … (179) | – |
-| f038 | Verdenal, Cirey, Parux, Badonviller, Pexonne … (146) | Anctoville, Audrieu, Authie, Bazenville, Blay … (32) |
-| c02a | – | Ramonchamp, Ventron, Vienville, Ban-sur-Meurthe, Champdray … (27) |
-| c02b | Champdray, Le Longuet, Le Tholy, Vagney, Luvigny … (23) | Ramonchamp, Ventron, Vienville, Ban-sur-Meurthe |
-| c10 | Lalœuf, Battigny, Vandeléville, Affracourt, Lemainville … (21) | – |
-| o01 | Ventron, Vagney, Le Tholy, Rehaupal, Deycimont … (84) | Verdenal, Cirey, Parux, Badonviller, Pexonne … (22) |
-| o02 | Leintrey, Vienville, Saint-Amé, Ventron, Rugney … (33) | Marainville, Charmois-l'Orgueilleux, Vannes-le-Châtel, Bouillonville, Ménil … (11) |
+| Trait | 1 | 1/0 | 0 |
+|---|---|---|---|
+| f003 | Ramonchamp, Ventron, Vienville, Ban-sur-Meurthe, Mandray … (30) | – | Audrieu, Aunay-sur-Odon, Authie, Bazenville, Bréville … (37) |
+| f032 | Anctoville, Audrieu, Blay, Brémoy, Bréville … (29) | – | – |
+| f035 | Verdenal, Cirey, Parux, Badonviller, Pexonne … (182) | – | – |
+| f038 | Verdenal, Cirey, Parux, Badonviller, Pexonne … (139) | Anctoville, Brémoy, Caumont, Colombières, Cormolain … (19) | Lay-Saint-Remy, Authie, Bazenville, Blay, Danvou … (15) |
+| c02a | – | – | Ramonchamp, Ventron, Vienville, Ban-sur-Meurthe, Champdray … (29) |
+| c02b | Champdray, Le Longuet, Le Tholy, Vagney, Luvigny … (23) | – | Ramonchamp, Ventron, Vienville, Ban-sur-Meurthe, Rupt … (6) |
+| c10 | Lalœuf, Battigny, Vandeléville, Lemainville, Anthelupt … (16) | Affracourt, Allain | Thézey, Martincourt, Saales, Saint-Blaise-la-Roche |
+| o01 | Ramonchamp, Docelles, Dompierre (Vosges), Sainte-Barbe, Saint-Pierremont … (56) | Ventron, Vagney, Le Tholy, Rehaupal, Deycimont … (30) | Verdenal, Cirey, Parux, Badonviller, Pexonne … (23) |
+| o02 | Verdenal, Parux, Badonviller, Rehérey, Celles … (77) | Cirey, Charmois-devant-Bruyères, Malzéville, Martincourt, Liverdun … (6) | Saint-Baslemont, Houécourt, Autigny, Domgermain, Hennezel … (31) |
 
 Calvados : listes de communes extraites automatiquement du texte. f038 donne la valeur majoritaire entre les cinq groupes, le détail est en note. f003 repose sur *cloche* et f032 sur *glace*, un seul mot chacun.
 Lorraine : trois aires pour CL et GL, [kj] à l'est, mélange au centre, [tj] à l'ouest. La palatalisation secondaire de /k/ (c10) touche le Saintois et le Lunévillois, donc pas seulement le picard.
@@ -256,6 +299,30 @@ Schädel trace trois limites qui ne coïncident pas :
 
 Viozene est mixte : [tʃ] ligurien dans *plus*, finales tombées et [jt] comme au nord. Rien sur la Vénétie hors Portogruaro, ni sur la Romagne.
 
+### Papanti 1875, toute l'Italie (30/12/2026, à revoir)
+
+2928 valeurs, 17 traits, 381 communes. Codage automatique sur le texte numérisé, règles dans `src/papanti.py`. Données de 1875, un traducteur lettré par commune, graphie italienne : f046, f053, f115, f145 ne reçoivent que des 1. Accord avec l'étude sur les mêmes communes : 100 sur 110 avant le dernier resserrement des règles, donc ordre de grandeur. Écarts : L'Aquila, Bologne, Macerata, Naples, Palerme, Rome. À surveiller : f051 = 0 autour de Novare et à Imola.
+
+| Trait | 1 | 1/0 | 0 |
+|---|---|---|---|
+| f035 | 262 | 1 | 6 |
+| f038 | 262 | 1 | 6 |
+| f039 | 73 | 5 | 190 |
+| f040 | 9 | 1 | 260 |
+| f042 | 49 | 0 | 61 |
+| f046 | 115 | 0 | 0 |
+| f048 | 38 | 0 | 211 |
+| f051 | 128 | 6 | 111 |
+| f053 | 10 | 0 | 0 |
+| f059 | 18 | 0 | 82 |
+| f060 | 1 | 0 | 276 |
+| f061 | 82 | 0 | 18 |
+| f088 | 192 | 3 | 106 |
+| f089 | 102 | 0 | 8 |
+| f115 | 2 | 0 | 0 |
+| f116 | 101 | 0 | 76 |
+| f145 | 56 | 0 | 0 |
+
 ## Rhéto-roman et bordure
 155 valeurs, 8 lieux.
 
@@ -294,3 +361,121 @@ Source : **Gar10** Gartner 1910, *Handbuch der rätoromanischen Sprache und Lite
 | v03 | Forni Avoltri | Savognin, Cormons |
 
 -A final (c01a, c01b, v03, k05) de Savognin, Forni Avoltri et Cormons contrôlé sur le scan et validé par Sami le 29/12/2026. Traits lus directement dans les phrases. Les textes n'ont été lus qu'en partie (phrases 12-35 et 270-318) : d'autres traits y sont codables.
+
+## Arc alpin : AIS, ALF, ALD, ASLEF, ALJA, ALP (30/12/2026, à revoir)
+13158 valeurs, 618 lieux, 46 traits.
+
+Codage automatique (`src/verbaalpina.py`) sur les formes en API de VerbaAlpina. Points et valeurs par atlas : AIS 173 et 5242, ALF 88 et 2178, ALD 217 et 3923, ASLEF 26 et 302, ALJA 45 et 348, ALP 105 et 1165. Une ligne par point et par atlas.
+
+- **Contrôle :** 255 accords et 21 écarts avec l'étude à moins de 6 km, dont 10 à Pomaretto, où les points d'atlas voisins ne sont pas la même commune. Entre sources au même lieu, environ 705 accords et 48 écarts (94 %).
+- **Écarté :** f064 (« pré » relève de f063), « chivau » (emprunt probable), « agnet » pour f022 (diminutif possible), [sole] et [sule] pour f004, cartes *chaudière* et *étable* de l'ALP (graphie normalisée).
+- f032 et f118 restent vides là où S est [ʃ] partout. f018 et f145 : AIS seulement.
+- **À discuter :** f003 = `1/0` en Surselva et dans quelques points alpins, où CA > [tɕ] sous l'accent et reste [k] en prétonique. C'est peut-être un contexte régulier, donc 1.
+- f025 = 1 en Engadine (*vadè*) alors que l'étude met 0 à Zuoz.
+
+| Trait | 1 | 1/0 | 0 |
+|---|---|---|---|
+| c01a | 5 | 1 | 215 |
+| c01b | 1 | 0 | 5 |
+| c02a | 85 | 1 | 216 |
+| c02b | 67 | 1 | 223 |
+| f003 | 279 | 25 | 285 |
+| f004 | 48 | 0 | 63 |
+| f007 | 69 | 1 | 108 |
+| f008 | 44 | 1 | 147 |
+| f010 | 2 | 0 | 412 |
+| f015 | 0 | 0 | 196 |
+| f018 | 5 | 1 | 124 |
+| f019 | 34 | 0 | 330 |
+| f021 | 53 | 0 | 211 |
+| f022 | 0 | 0 | 412 |
+| f023 | 68 | 0 | 443 |
+| f025 | 75 | 3 | 436 |
+| f026 | 18 | 4 | 464 |
+| f032 | 30 | 4 | 74 |
+| f033 | 132 | 0 | 40 |
+| f035 | 94 | 12 | 92 |
+| f038 | 85 | 0 | 104 |
+| f039 | 1 | 0 | 191 |
+| f040 | 2 | 0 | 184 |
+| f042 | 162 | 0 | 154 |
+| f044 | 12 | 0 | 338 |
+| f046 | 142 | 15 | 217 |
+| f051 | 277 | 0 | 14 |
+| f052 | 148 | 4 | 132 |
+| f053 | 1 | 0 | 597 |
+| f056 | 71 | 3 | 314 |
+| f057 | 0 | 0 | 197 |
+| f058 | 53 | 19 | 329 |
+| f059 | 179 | 0 | 288 |
+| f060 | 139 | 0 | 325 |
+| f061 | 29 | 0 | 180 |
+| f063 | 151 | 17 | 46 |
+| f088 | 451 | 3 | 79 |
+| f089 | 303 | 1 | 12 |
+| f096 | 174 | 27 | 14 |
+| f118 | 56 | 6 | 37 |
+| f135 | 12 | 6 | 146 |
+| f136 | 37 | 0 | 254 |
+| f144 | 165 | 0 | 0 |
+| f145 | 120 | 8 | 28 |
+| k05 | 5 | 1 | 214 |
+| v03 | 51 | 2 | 167 |
+
+## Négation, France et Italie (30/12/2026, à revoir)
+
+`src/negation.py`, d'après Pescarini 2022 : f091 sur 638 enquêtes de l'ALF et 403 de l'AIS, 1041 valeurs (729 à 1, 252 à 0, 60 à `1/0`).
+
+- 1 = marque postverbale, avec ou sans « ne ». C'est le codage constaté dans l'étude (Najac, Sanary, Pomaretto, Lugano, Milan), pas son intitulé. Lot 184-185.
+- Phrases à indéfini négatif écartées. Il faut au moins deux phrases.
+- Divergences avec l'étude : Corio, Treyvaux, Perpignan (0 dans l'étude, 1 ici), Padoue (1 contre 0 à 17 km), Bologne, Badia et deux points d'Ardenne (`1/0` ici).
+- Contrôle indépendant : au sud, les deux seuls 1 sont Faeto et Guardia Piemontese, colonies francoprovençale et occitane.
+- Le jeu ne nomme pas les localités. ALF : nom de CartoDialect. AIS : index de NavigAIS (`data/brut/negation/ais_localites.csv`), sauf 6 points absents de l'index, nommés d'après la localité la plus proche.
+- Coordonnées corrigées : ALF 40, 918 ; AIS 126, 654 (VerbaAlpina les plaçait hors de leur province). AIS 357 Ronchis : sur la carte de l'AIS, c'est le Ronchis de Latisana, VerbaAlpina a raison contre Pescarini.
+
+## Péninsule ibérique, ALPI (30/12/2026, à revoir)
+
+`src/alpi.py` : 262 points, 1691 valeurs, 11 traits lus dans trois ou quatre phrases en API. Enquêtes de 1931 à 1954. Le Portugal au sud du Tage et l'Estrémadure n'ont qu'une phrase, donc surtout les possessifs.
+
+- Codés : f008, f015, f042, f046, f053, f088, f098, f099, f101, f118, f122. Souvent un seul mot par trait : valeurs fragiles.
+- f101 n'est jamais codé 0 : devant un nom de parenté, l'article manque souvent. Il est lu dans la transcription orthographique du jeu.
+- Non codés : f057 et f046 sur *abandonar* (mot savant), LL sur *callar* (étymon grec, L simple au Portugal), « se tío » d'Estrémadure (*seu* ou *su* affaibli), S aspiré pour f008 et f118.
+- 23 points sans place sûre (absents de GeoNames ou homonymes dans la même province) : codés, absents des cartes. Liste affichée par le script.
+- Écart avec l'étude : f099 vaut 0 ([su]) à deux points à 25 et 29 km d'Oviedo, codé 1.
+
+## Sardaigne, AIS (30/12/2026, à revoir)
+
+`src/ais.py` : 20 points, 12 cartes lues par Claude sur NavigAIS, 510 valeurs, 26 traits. Lectures dans `data/brut/ais/sardaigne.csv`, lot 186-197. Enquêtes des années 1920.
+
+- Cartes : 304 cento, 342 una notte, 354 al fuoco, 360 si leva il sole, 361 la luna, 562 la foglia, 872 la scala, 889 la chiave, 1045 quella vacca, 1097 il cane, 1122 la gallina, 1357 un fiore.
+- CE latin (f144) : [k] à Ploaghe, Nuoro, Bitti, Milis, Santu Lussurgiu, Macomer, Fonni, Dorgali, Busachi ; affriquée ailleurs.
+- N intervocalique (f057) : tombé, voyelle nasalisée, à Milis, Mogoro et Villacidro.
+- F- (f010, f011) : tombé à Bitti, Fonni et Dorgali.
+- Écarts avec l'étude : Nuoro f010, f011, f054 (1 dans l'étude, 0 ici), Sassari f007 (1 contre 0). 45 accords sur 49. Un écart avec Papanti : Bitti f051.
+- Non codés : f053, car V intervocalique ([akka], [vakka]) ne prouve ni n'exclut le bétacisme ; f070, *kustu* pouvant venir de *eccu* ou *accu* ; f031, [abba] et [akwa] n'étant ni l'un ni l'autre [ka].
+- f007 repose sur « échelle » seul, et « sa skala » peut cacher une élision : fragile. f051 repose sur « feu » seul.
+
+## Sud de l'Italie et Sicile, AIS (30/12/2026, à revoir)
+
+`src/ais.py` : 67 points, 13 cartes lues par Claude, 973 lectures (`data/brut/ais/sud.csv`), 2015 valeurs, lot 198-212. Enquêtes de Rohlfs, années 1920.
+
+- Cartes : 9, 107, 287, 304, 342, 354, 360, 872, 889, 1045, 1097, 1122, 1357. Corigliano d'Otranto, Acquaformosa et Ghorio, grecs ou albanais, sont écartés.
+- Accords avec l'étude à moins de 6 km : 108. Écarts : Palerme f012, f116, f118. Papanti : 35 accords sur 35.
+- f088 : [ə] final compté comme chute, comme à Naples et Isernia dans l'étude.
+- f013 : diphtongue devant -U ou -I seulement ; vide si f012 vaut 1 ou `1/0`, la métaphonie n'étant plus visible.
+- Faeto et Guardia Piemontese : f012, f059, f060, f061 vides, sauf f060 à Guardia.
+- San Fratello : [kç] dans « chien » et « échelle », non compté pour f003, à trancher (lot 213-216).
+
+## Domaine catalan et Baléares, Corpus oral dialectal (30/12/2026, à revoir)
+
+`src/cod.py` : 32 lieux, 502 valeurs, 22 traits. Transcription phonétique et transcription orthographique alignées automatiquement, un mot compté une fois par lieu. Le corpus a été enregistré de 1994 à 1996, auprès de locuteurs de 30 à 45 ans : état récent, plus proche du standard que Griera.
+
+- Lignes sans accent tonique ignorées : ce sont des questions de l'enquêteur, en orthographe.
+- f007 : le [s] initial seul n'est pas compté 0, la voyelle prothétique s'élide après voyelle. f046 : mots à I tonique écartés, le [u] y est une harmonie. f042 : verbes en -ar seulement.
+- f017 : 1 aux Baléares, sauf Pollença. f016 laissé vide là où es, sa et el, la coexistent.
+- c10 : [c] à Palma, Manacor, Felanitx, Pollença et Son Servera ; [k] à Sóller, Minorque, Ibiza et Formentera.
+- Formentera, lue à la main : le fichier orthographique en ligne est en fait la phonétique.
+- Contrôle : 14 accords avec l'étude, quatre écarts, tous à Alghero (f015, f019, f034, f042) ; 16 accords avec les autres sources, trois écarts (Pont de Suert f035, La Vila Joiosa c01a, Alghero f042). Les deux valeurs sont gardées.
+- Perpignan : la phonétique manque en ligne, non codé.
+
+Article salat hors des Baléares (Busquet 2010) : f017 = 1 à Tàrbena ; état de 1902-1918 et état de 2007 en deux lignes là où ils diffèrent (Bas-Empordà, Vall de Gallinera). Écartés : Torrent, homonyme, Fonolleres et Sant Iscle d'Empordà, sans coordonnées. Cambrils : erreur d'Alcover selon Busquet.

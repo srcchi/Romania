@@ -1,0 +1,222 @@
+[
+ {
+  "rang": 83,
+  "lieu": "Queyras, sept communes",
+  "code": "81 lignes",
+  "question": "Garder des valeurs énoncées pour tout le Queyras ?",
+  "ou": "Chabrand et Rochas 1877, p. 4, 6, 7 et 9",
+  "aide": "Chabrand décrit « le patois du Queyras », nomme les sept communes, puis signale des écarts à Arvieux, Ristolas, Aiguilles et Château-Ville-Vieille. Hors de ces écarts, aucune forme n'est attribuée à une commune. Les sept communes n'ont que cette source, avec des valeurs presque identiques. Je propose de garder, avec une note, et de compter le Queyras comme un seul témoin à l'analyse.",
+  "choix": [
+   [
+    "garder, un témoin",
+    "Garder, à compter comme un seul témoin"
+   ],
+   [
+    "garder",
+    "Garder, sept points indépendants"
+   ],
+   [
+    "un point",
+    "Réduire à un seul point « Queyras », écarts gardés à part"
+   ],
+   [
+    "retirer",
+    "Retirer les valeurs générales, garder les écarts nommés"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ], sauf à Arvieux [ʃ]",
+    "Défini par Chabrand, p. 9"
+   ],
+   [
+    "j",
+    "[dʒ]",
+    "Défini p. 9"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ]
+  ]
+ },
+ {
+  "rang": 84,
+  "lieu": "Abriès, Aiguilles, Arvieux, Château-Ville-Vieille, Ristolas",
+  "code": "f078",
+  "question": "Pronom sujet exprimé : ajouter 1 aux cinq communes ?",
+  "ou": "Chabrand et Rochas 1877, p. 7 et 17",
+  "aide": "La p. 17 oppose Molines et Saint-Véran, sans pronom, aux « autres communes », où l'on dit « mi lavou », « tu laves ». Mais la p. 7 dit que le Queyras conjugue « généralement sans le pronom ». Les deux passages se contredisent. Je propose 1, car la p. 17 est plus précise.",
+  "choix": [
+   [
+    "1",
+    "Ajouter 1 aux cinq communes"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ], sauf à Arvieux [ʃ]",
+    "Défini par Chabrand, p. 9"
+   ],
+   [
+    "j",
+    "[dʒ]",
+    "Défini p. 9"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ]
+  ]
+ },
+ {
+  "rang": 85,
+  "lieu": "Barcelonnette",
+  "code": "10 lignes",
+  "question": "Retirer les valeurs énoncées pour la vallée ?",
+  "ou": "Chabrand et Rochas 1877, p. 6 et 7",
+  "aide": "Tout est dit de « la vallée de Barcelonnette », jamais de la ville. C'est la seule source : si tu retires, le point disparaît. Notre règle exclut les aires, mais admet une localisation approximative (« du côté de Piégut »). Je propose de retirer.",
+  "choix": [
+   [
+    "retirer",
+    "Retirer les 10 lignes"
+   ],
+   [
+    "garder en note",
+    "Garder, avec « vallée de Barcelonnette » en note"
+   ],
+   [
+    "garder",
+    "Garder tel quel"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ], sauf à Arvieux [ʃ]",
+    "Défini par Chabrand, p. 9"
+   ],
+   [
+    "j",
+    "[dʒ]",
+    "Défini p. 9"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ]
+  ]
+ },
+ {
+  "rang": 86,
+  "lieu": "Embrun",
+  "code": "6 lignes",
+  "question": "Retirer les valeurs énoncées pour l'Embrunais ?",
+  "ou": "Chabrand et Rochas 1877, p. 6 et 7",
+  "aide": "Même situation : l'auteur parle de « l'Embrunais », jamais de la ville. Seule source, le point disparaît si tu retires. Je propose de retirer.",
+  "choix": [
+   [
+    "retirer",
+    "Retirer les 6 lignes"
+   ],
+   [
+    "garder en note",
+    "Garder, avec « Embrunais » en note"
+   ],
+   [
+    "garder",
+    "Garder tel quel"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ], sauf à Arvieux [ʃ]",
+    "Défini par Chabrand, p. 9"
+   ],
+   [
+    "j",
+    "[dʒ]",
+    "Défini p. 9"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ]
+  ]
+ },
+ {
+  "rang": 87,
+  "lieu": "Briançon",
+  "code": "f008, f078, v03, c01a",
+  "question": "Retirer ces 4 lignes et garder les 5 autres ?",
+  "ou": "Chabrand et Rochas 1877, p. 6 et 7",
+  "aide": "À garder, dit « à Briançon » avec des formes : f025, f042, f063, v02, c05. À retirer selon moi : f008 (« environs de Briançon »), f078 (« le Briançonnais »), v03 et c01a (aucun féminin singulier cité pour Briançon).",
+  "choix": [
+   [
+    "retirer 4",
+    "Retirer ces 4 lignes, garder les 5 autres"
+   ],
+   [
+    "garder en note",
+    "Garder les 9, formule en note"
+   ],
+   [
+    "retirer 9",
+    "Retirer les 9"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ], sauf à Arvieux [ʃ]",
+    "Défini par Chabrand, p. 9"
+   ],
+   [
+    "j",
+    "[dʒ]",
+    "Défini p. 9"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ]
+  ]
+ }
+]

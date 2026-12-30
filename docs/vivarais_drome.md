@@ -14,18 +14,18 @@ Sources, pages imprimées :
 | CA > [ʃ] : f003 = 1, c02a = 0, c02b = 1 | Anneyron, Saint-Sorlin-en-Valloire, Bougé-Chambalud, Châteauneuf-de-Galaure, Albon, Clérieux, Charmes-sur-l'Herbasse, Montmiral, Oriol-en-Royans, Saint-Nazaire-en-Royans, Saint-Martin-en-Vercors, Saint-Agnan-en-Vercors, Moras | | 226-227, 246 |
 | CA > [ts] : 1, 1, 0 | Châteauneuf-sur-Isère | | 222, 226-227, 246 |
 | CA > [tʃ] : 1, 0, 0 | Éclassan (« Saint-Vallier », voir D1) | | 226-227, 246 |
-| f139 A > [e], [ø] après palatale (*manger*) | Châteauneuf-de-Galaure (et 0), Anneyron (et 0), Bougé-Chambalud | Saint-Sorlin, Châteauneuf-sur-Isère, Moras | 220-222, 228 |
-| c01a A posttonique réduit | Anneyron, Bougé, Châteauneuf-de-Galaure, Albon, Oriol, Clérieux, Charmes, Saint-Nazaire, Saint-Martin | Saint-Agnan, Châteauneuf-sur-Isère, Éclassan ([ɔ], donc v03 = 1) | 225-226 |
-| c01b [ə] > zéro | mêmes points que c01a = 1 ; 1 et 0 à Anneyron, Bougé, Saint-Nazaire | | 225-226, 514-527 |
-| f012 Ĕ libre diphtongué (*pied*) | Anneyron (et 0), Saint-Sorlin, Bougé, Clérieux, Charmes, Albon, Oriol | Éclassan, Saint-Agnan, Châteauneuf-sur-Isère | 257 |
-| -N final (*vin, chemin, lapin*) : f058 | Saint-Nazaire, Saint-Martin, Saint-Agnan, Oriol, Éclassan, Châteauneuf-sur-Isère (voir D3) | Anneyron, Saint-Sorlin, Clérieux, Charmes, Montmiral, Châteauneuf-de-Galaure, Moras : [ɛ̃], c09a = 1, c09b = 1. Aussi [i] à Anneyron et Moras, et [i] à Bougé-Chambalud | 238-239 |
-| f060 CT > affriquée ou fricative (*faite, cuite, droite*) | Saint-Agnan ([ʃ]), Châteauneuf-sur-Isère ([ts], et 0) | Anneyron, Saint-Sorlin, Bougé, Charmes, Saint-Nazaire, Saint-Martin, Châteauneuf-de-Galaure, Montmiral, Oriol, Éclassan | 249-250 |
+| f139 A > [e], [ø] après palatale (*manger*) | Bougé-Chambalud ; `1/0` : Châteauneuf-de-Galaure, Anneyron | Saint-Sorlin, Châteauneuf-sur-Isère, Moras | 220-222, 228 |
+| c01a A posttonique réduit | Anneyron, Bougé, Châteauneuf-de-Galaure, Albon, Oriol, Clérieux, Charmes, Saint-Martin, Saint-Sorlin, Montmiral ; `1/0` : Saint-Nazaire (v03 `1/0` aussi) | Saint-Agnan, Châteauneuf-sur-Isère, Éclassan ([ɔ], donc v03 = 1) | 225-226 |
+| c01b [ə] > zéro | mêmes points que c01a = 1 ; `1/0` à Anneyron, Bougé, Saint-Nazaire, Saint-Martin, Montmiral | | 225-226, 514-527 |
+| f012 Ĕ libre diphtongué (*pied*) | Saint-Sorlin, Bougé, Clérieux, Charmes, Albon, Oriol ; `1/0` : Anneyron | Éclassan, Saint-Agnan, Châteauneuf-sur-Isère | 257 |
+| -N final (*vin, chemin, lapin*) : f058 | Saint-Nazaire, Saint-Martin, Saint-Agnan, Oriol, Éclassan, Châteauneuf-sur-Isère (voir D3) | Anneyron, Saint-Sorlin, Clérieux, Charmes, Montmiral, Châteauneuf-de-Galaure, Moras : [ɛ̃], c09a = 1, c09b = 1. `1/0` à Anneyron et Moras, qui ont aussi [i] ; 1 à Bougé-Chambalud, [i] | 238-239 |
+| f060 CT > affriquée ou fricative (*faite, cuite, droite*) | Saint-Agnan ([ʃ]), Châteauneuf-sur-Isère ([ts], `1/0`) | Anneyron, Saint-Sorlin, Bougé, Charmes, Saint-Nazaire, Saint-Martin, Châteauneuf-de-Galaure, Montmiral, Oriol, Éclassan | 249-250 |
 | a03 G palatalisé devant [y] (participes en -gu) | Charmes, Oriol | Châteauneuf-sur-Isère, Saint-Agnan, Éclassan (mais K > [tj] dans *cul*, p. 247), Saint-Nazaire, Châteauneuf-de-Galaure | 235-237 |
-| c10 K palatalisé devant [i] (*ici*) | Anneyron, Bougé, Saint-Sorlin, Moras, Charmes, Châteauneuf-de-Galaure, Saint-Agnan, Montmiral | Éclassan ; Châteauneuf-sur-Isère : 1 et 0 | 248-249 |
+| c10 K palatalisé devant [i] (*ici*) | Anneyron, Bougé, Saint-Sorlin, Moras, Charmes, Châteauneuf-de-Galaure, Saint-Agnan, Montmiral | Éclassan ; Châteauneuf-sur-Isère : `1/0` | 248-249 |
 | l05 -L final vocalisé (*sel*) | Éclassan | Anneyron, Saint-Nazaire | 242, 516, 523 |
 
 Laissé vide : tout ce qui n'apparaît que sous « toutes les communes sauf », car la liste des communes ayant répondu n'est pas donnée.
-Exclus : Lyon (locuteur élevé à Châteauneuf-de-Galaure), Beauregard-Barret (deux ou trois formes).
+Exclus : Lyon (locuteur élevé à Châteauneuf-de-Galaure), Beauregard-Barret (deux ou trois formes). Les témoins sont comptés à leur commune de naissance, comme chez Morin (p. 217) : à Saint-Nazaire, F. G. seul, pas son épouse née à Beauregard-Barret.
 
 ## B. Haut-vivarois (G22)
 
@@ -63,7 +63,7 @@ Seuls Préaux et Roiffieux ont été relevés en API. Ailleurs, la graphie norma
 | f064 -T- amuï | 0 (*ramada*) | 0 (*agulhada*) | 201 ; 471 |
 | f060 CT > affriquée | 0 (*adreita*) | 0 (*troita*) | 204 ; 469 |
 | a01 -L- vélarisé | voir D4 | 1, vers [ʕ] puis [r], a01d = 1 | 195, 200 ; 472-476 |
-| a03 K, G devant [y] | 1 | irrégulier : 1 et 0 | 198, 204 ; 471 |
+| a03 K, G devant [y] | 1 | `1/0`, irrégulier | 198, 204 ; 463-464, 471 |
 | a04 F, V devant [i] ; a10 P, B | vide | 1 ; 1 | – ; 471 |
 | a05 S > [ʃ] devant [y] | 1 (*suar*) | vide | 199 |
 | a06 -SCA > [ʃ] | sans objet | 1 (*moscha*) | 481 |

@@ -1,0 +1,145 @@
+[
+ {
+  "rang": 141,
+  "lieu": "ALF, carte CHAT",
+  "code": "f003 = 1",
+  "question": "Ces 403 formes valent-elles 1 ? Tu avais écrit : « 284 : ch/k, 973 f ».",
+  "ou": "ALF, carte 250 CHAT, enquêtes 1897-1901",
+  "aide": "Aucune case n'était cochée. 284 Saint-Pol est réglé : 1/0, d'après ta réponse au cas 129. Reste 973 Lanslebourg, [fat]. « Chanter » y a aussi [f], déjà compté 1, car [f] vient d'un ancien [θ] (Stich p. 219). Je propose de garder 1 partout.",
+  "choix": [
+   [
+    "1 partout",
+    "1 partout, 973 compris, [f] en note"
+   ],
+   [
+    "sauf 973",
+    "1 partout, sauf 973, laissé vide"
+   ],
+   [
+    "sauf",
+    "1, sauf les points que je note en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 142,
+  "lieu": "ALF, carte CHAT",
+  "code": "vide",
+  "question": "Ces 14 points restent-ils vides ?",
+  "ou": "ALF, carte 250 CHAT, enquêtes 1897-1901",
+  "aide": "Aucune case n'était cochée. Le point a un autre mot (minon, miron), ou une initiale que je ne tranche pas : 146 Courtisols, [t], comme dans « chanter » ; 197 Sclayn, lettres superposées entre [k] et [t], alors que « chanter » y a [tʃ]. S'ajoutent six points sans forme retrouvée : 40, 57, 75, 76, 872, 918.",
+  "choix": [
+   [
+    "vide",
+    "Laisser vides"
+   ],
+   [
+    "sauf",
+    "Vides, sauf ce que je note en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 143,
+  "lieu": "Normandie, îles, pays de Bray",
+  "code": "f003",
+  "question": "« Chat » a [k], « chanter » a [ʃ] : quelle valeur ?",
+  "ou": "ALF, cartes 250 CHAT et 233 CHANTER",
+  "aide": "Aucune case n'était cochée. 29 points d'un seul tenant : « chat » en [k] (première image), « chanter » en [ʃ] (seconde). Partout ailleurs, les deux mots concordent (572 formes), sauf à Saint-Pol et Vélines. La limite de « chat » suit la ligne Joret. « Chanter » me paraît être la forme du français, plus exposée. Selon la règle « un mot contre un », ce serait 1/0 ; mais une forme empruntée ne compte pas. Je propose 0, « chanter » en note. À Saint-Pol et Vélines tu as choisi 1/0, un mot de chaque côté : si tu veux la même règle ici, coche 1/0.",
+  "choix": [
+   [
+    "0",
+    "Mettre 0, « chanter » [ʃ] en note comme forme française"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0, un mot de chaque côté"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré (є)",
+    "[ʃ]",
+    "Notice de l'ALF, 1902, p. 19"
+   ],
+   [
+    "ṣ (s à point souscrit)",
+    "[θ]",
+    "Même page : « th dur anglais »"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ],
+   [
+    "lettres superposées",
+    "son intermédiaire",
+    "Même page"
+   ],
+   [
+    "tilde ondulé",
+    "demi-nasale, ici sans enjeu",
+    "Même page"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,608 @@
+[
+ {
+  "rang": 61,
+  "lieu": "Anneyron",
+  "code": "f058",
+  "question": "Chute de -N final : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 239",
+  "aide": "Codé aujourd'hui sur deux lignes, 1 et 0. « Lapin » et « chemin » figurent avec [i] et avec [ɛ̃], « vin » seulement avec [vɛ̃]. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 62,
+  "lieu": "Moras (Isère)",
+  "code": "f058",
+  "question": "Chute de -N final : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 239",
+  "aide": "Même tableau, même situation qu'à Anneyron. Fragile : le locuteur est « très partiel » (p. 218). Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 63,
+  "lieu": "Anneyron",
+  "code": "c01b",
+  "question": "Chute du [ə] final (ancien -A) : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 514 à 519, fiche d'enquête",
+  "aide": "Chute : « jambe » [ʃãb], « cuisse » [kwis], « vache » [voʃ], « poule » [pul]. Maintien : « chemise » [ʃamizə], « neige » [plɛvə], « feuille » [fØjə], « cheminée » [ʃaminɛjə]. Dans la fiche, les formes sont parfois décalées par rapport à la colonne des mots français. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "Ø",
+    "[ø]",
+    "Signe déduit, non défini par Morin dans les pages lues"
+   ],
+   [
+    "' devant une syllabe",
+    "accent tonique",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 64,
+  "lieu": "Saint-Nazaire-en-Royans",
+  "code": "c01b",
+  "question": "Chute du [ə] final : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 522 à 525, fiche d'enquête",
+  "aide": "Chute : « épine » [epin], « avoine » [avɛn], « cuite » [kwɛt], « droite » [drɛt]. Maintien : « chouette » [niʃulə], « pluie » [plojə], « neige » [nɛjə], « feuille » [fojə]. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 65,
+  "lieu": "Bougé-Chambalud",
+  "code": "c01b",
+  "question": "Chute du [ə] final : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 226, 227 et 250",
+  "aide": "Chute : « femme » [fØn], « vache » [vɔʃ]. Maintien : « chèvre » [ʃjurə], « droite » [drɛjtə]. Les formes de « chèvre » et de « droite » sont attribuées à la commune d'après leur place dans le tableau : dis-moi si tu lis la même chose. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "Ø",
+    "[ø]",
+    "Signe déduit, non défini par Morin dans les pages lues"
+   ],
+   [
+    "' devant une syllabe",
+    "accent tonique",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 66,
+  "lieu": "Saint-Martin-en-Vercors",
+  "code": "c01b",
+  "question": "Chute du [ə] final : passer de 1 à 1/0 ?",
+  "ou": "Morin 2016, p. 226",
+  "aide": "Un mot de chaque côté : « femme » [fɛn], « chèvre » [ʃjurə]. Codé 1 aujourd'hui. Je propose 1/0, avec « un mot de chaque côté » en note.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 67,
+  "lieu": "Châteauneuf-de-Galaure",
+  "code": "f139",
+  "question": "A > [e] après palatale : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 222",
+  "aide": "« Manger » est relevé avec [e] et avec [a]. Morin parle de coexistence (p. 220), mais note que l'informatrice a beaucoup voyagé dans le Sud. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 68,
+  "lieu": "Châteauneuf-sur-Isère",
+  "code": "c10",
+  "question": "/k/ palatalisé devant [i] : mettre 1/0 ?",
+  "ou": "Morin 2016, p. 248 et 249",
+  "aide": "« Ici » est relevé [aˈki] et [aˈtʃi]. Le tableau est coupé entre deux pages, la commune est sur la seconde. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 69,
+  "lieu": "Chilhac",
+  "code": "a03",
+  "question": "/k, g/ palatalisés devant [y] : mettre 1/0 ?",
+  "ou": "Roux 2020, p. 471",
+  "aide": "Palatalisés : « degun », « begut ». Non palatalisés : « agulhada », « gusar », « gulha ». L'auteur dit le phénomène « très irrégulier ». « Embuc » ne compte pas, c'est un [b]. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "Ɉ",
+    "occlusive palatale sonore, [ɟ]",
+    "Déduit : Roux l'oppose à [g]"
+   ]
+  ]
+ },
+ {
+  "rang": 70,
+  "lieu": "Chamberet (Delpastre)",
+  "code": "c02b",
+  "question": "CA > [ts], puis [s] : mettre 1/0 ?",
+  "ou": "Cours sur Delpastre (E31OC9), p. 7 et 10",
+  "aide": "[s] dans « chantar », [ts] dans « vacha ». Le cours parle d'une tendance à simplifier l'affriquée. Codé aujourd'hui sur deux lignes. Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 71,
+  "lieu": "Serrallonga",
+  "code": "k11",
+  "question": "O fermé tonique > [u] : passer de 0 à 1/0 ?",
+  "ou": "Griera 1921, p. 39 et 40",
+  "aide": "[u] : « pols », « puça », « plom », « cotó », « nou », « solc ». [o] : « llop », « joves », « roure », « flor », « ploma », « capó », etc. Griera écrit qu'il y a à Serrallonga « una vacil·lació entre ú i ó ». Je propose 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ú",
+    "[u] tonique",
+    "Déduit de l'alphabet catalan de Griera"
+   ],
+   [
+    "ọ́",
+    "[o] fermé tonique",
+    "Le point souscrit note la voyelle fermée, comme pour ẹ"
+   ]
+  ]
+ },
+ {
+  "rang": 72,
+  "lieu": "Anneyron",
+  "code": "f139",
+  "question": "A > [ø] après palatale : un seul mot alterne, que mettre ?",
+  "ou": "Morin 2016, p. 222, 518 et 519",
+  "aide": "« Manger » a [miˈʒØ] et [miˈʒa]. Mais « coucher », « changer » et « accrocher » n'ont que [a]. Je propose 1/0, avec moins de certitude. L'autre lecture est 0, avec « manger » en exception.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "Ø",
+    "[ø]",
+    "Signe déduit, non défini par Morin dans les pages lues"
+   ],
+   [
+    "' devant une syllabe",
+    "accent tonique",
+    "Déduit"
+   ]
+  ]
+ },
+ {
+  "rang": 73,
+  "lieu": "Anneyron",
+  "code": "f012",
+  "question": "Ĕ libre diphtongué : un seul mot alterne, que mettre ?",
+  "ou": "Morin 2016, p. 257, 515 et 517",
+  "aide": "« Pied » a [pje], [pi], [pɛ] et [pe]. « Lièvre » [ljɛrə] et « miel » [mjɑ] n'ont que la diphtongue. Je propose 1/0, avec moins de certitude. L'autre lecture est 1, avec « pied » en exception.",
+  "choix": [
+   [
+    "1/0",
+    "Oui, 1/0 (les deux)"
+   ],
+   [
+    "1",
+    "Mettre seulement 1"
+   ],
+   [
+    "0",
+    "Mettre seulement 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 74,
+  "lieu": "Aramits",
+  "code": "g01",
+  "question": "-LL final > [tʃ] : retirer la ligne 1 et garder 0 ?",
+  "ou": "Lespy 1880, p. 76",
+  "aide": "« On dit et à Aramitz » donne 0. Puis « l'on entend aussi etch dans cette partie du Béarn » : je l'avais codé 1, mais c'est la vallée et non la commune. Je propose de garder seulement 0.",
+  "choix": [
+   [
+    "0",
+    "Garder seulement 0"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "deux lignes",
+    "Garder les deux lignes actuelles"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ],
+  "cle": [
+   [
+    "ch, tch",
+    "[tʃ]",
+    "Déduit de la graphie de Lespy"
+   ]
+  ]
+ },
+ {
+  "rang": 75,
+  "lieu": "Châteauneuf-sur-Isère",
+  "code": "f060",
+  "question": "CT > affriquée : garder 1 et retirer la ligne 0 ?",
+  "ou": "Morin 2016, p. 249 et 250",
+  "aide": "« Droite » [ˈdretsɔ] et « cuite » [ˈketsɔ] ont l'affriquée, « faite » [ˈfɛtə] est seul sans elle. Notre règle ne compte pas un mot isolé face à une majorité. Mais Morin parle de « polymorphisme ». Je propose 1, avec « faite » en note.",
+  "choix": [
+   [
+    "1",
+    "Garder 1, « faite » en note"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "0",
+    "Mettre 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 76,
+  "lieu": "Nontron",
+  "code": "f008",
+  "question": "Chute de S devant consonne : 1 ou 1/0 ?",
+  "ou": "Chabaneau 1876, p. 78",
+  "aide": "S tombe « ordinairement » : « têto », « restâ ». Il reste, parfois changé en r, dans « espri », « juste », « jusquo ». Au sens strict de la règle des deux mots, ce serait 1/0. Ces mots peuvent être savants ou empruntés, mais Chabaneau ne le dit pas.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Garder 1, exceptions en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 77,
+  "lieu": "Nontron",
+  "code": "f058",
+  "question": "Chute de -N final : 1 ou 1/0 ?",
+  "ou": "Chabaneau 1876, p. 104",
+  "aide": "La règle : N effacé et voyelle pure, « fe », « be », « fi », « vezi », « mati ». L'e est resté nasal dans « ren » et « seren ». Au sens strict, ce serait 1/0. Ma note actuelle, « vin, fin possibles selon les mots », est fausse et sera corrigée dans tous les cas.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Garder 1, « ren » et « seren » en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 78,
+  "lieu": "Nontron",
+  "code": "l06",
+  "question": "-IL- > [jal] : 0 ou 1/0 ?",
+  "ou": "Chabaneau 1876, p. 57 et 58",
+  "aide": "Nontron « n'a reçu que deux de ces formes » : « pial » et « mial », prononcés piau et miau. Au sens strict de la règle des deux mots, ce serait 1/0. Mais l'auteur les présente comme des exceptions.",
+  "choix": [
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "0",
+    "Garder 0, « pial » et « mial » en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 79,
+  "lieu": "Saint-Nazaire-en-Royans",
+  "code": "c01a et v03",
+  "question": "-A final : ajouter les formes en [ɔ] ?",
+  "ou": "Morin 2016, p. 521 et 522",
+  "aide": "F. G. a [ɔ] dans « fenière » [feˈnɛrɔ], [baˈnardɔ] « lièvre » et [grajɔ] « corbeau ». Ailleurs, on a [ə] ou rien : « chèvre », « pluie ». Aujourd'hui : c01a = 1, v03 absent. Je propose c01a 1/0 et v03 1/0.",
+  "choix": [
+   [
+    "1/0",
+    "c01a 1/0 et v03 1/0"
+   ],
+   [
+    "1",
+    "Garder c01a = 1, [ɔ] en note"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 80,
+  "lieu": "Saint-Sorlin-en-Valloire",
+  "code": "c01a et c01b",
+  "question": "-A final : ajouter les deux valeurs ?",
+  "ou": "Morin 2016, p. 226 et 227",
+  "aide": "« Chèvre » [ʃjɛr] et « vache » [vɔʃ], sans voyelle finale. Rien n'est codé aujourd'hui. Je propose c01a = 1 et c01b = 1.",
+  "choix": [
+   [
+    "1",
+    "Ajouter c01a = 1 et c01b = 1"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 81,
+  "lieu": "Montmiral",
+  "code": "c01a et c01b",
+  "question": "-A final : ajouter les deux valeurs ?",
+  "ou": "Morin 2016, p. 226 et 227",
+  "aide": "« Vache » [vaʃ], « chèvre » [ʃurə]. La forme de « chèvre » est attribuée d'après sa place dans le tableau. Rien n'est codé aujourd'hui. Je propose c01a = 1 et c01b 1/0, un mot de chaque côté.",
+  "choix": [
+   [
+    "1 ; 1/0",
+    "c01a = 1 et c01b 1/0"
+   ],
+   [
+    "1",
+    "c01a = 1 seulement"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ]
+  ]
+ },
+ {
+  "rang": 82,
+  "lieu": "Saxon",
+  "code": "f044",
+  "question": "Chute de -L- : garder deux lignes, une par génération ?",
+  "ou": "Gilliéron 1881, p. 18",
+  "aide": "Les vieillards disent « étèya », « sèya », la génération actuelle « éteila », « seila ». Notre règle prévoit une ligne par état de langue. Je propose de ne rien changer.",
+  "choix": [
+   [
+    "deux lignes",
+    "Garder les deux lignes"
+   ],
+   [
+    "1/0",
+    "Mettre 1/0"
+   ],
+   [
+    "1",
+    "Garder les vieillards seulement"
+   ],
+   [
+    "0",
+    "Garder la génération actuelle seulement"
+   ]
+  ]
+ }
+]

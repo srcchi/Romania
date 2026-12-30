@@ -1,0 +1,537 @@
+[
+ {
+  "rang": 164,
+  "lieu": "Altívole",
+  "code": "f060",
+  "question": "CT latin donne-t-il une affriquée ?",
+  "ou": "ALD, point 167, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[lat]",
+    "carte « lait »"
+   ]
+  ]
+ },
+ {
+  "rang": 165,
+  "lieu": "Gromo",
+  "code": "f046",
+  "question": "O prétonique est-il [u] ?",
+  "ou": "AIS, point 237, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non : [o]",
+  "cle": [
+   [
+    "kulá",
+    "[kul'a]",
+    "carte « colare »"
+   ],
+   [
+    "láć",
+    "[l'atʃ]",
+    "carte « colare »"
+   ],
+   [
+    "fœ̣rmī́gα",
+    "[førm'igɑ]",
+    "carte « fourmi »"
+   ],
+   [
+    "mọntáñα",
+    "[mont'aɲɑ]",
+    "carte « montagne »"
+   ],
+   [
+    "mọntáñẹ",
+    "[mont'aɲe]",
+    "carte « montagne »"
+   ]
+  ]
+ },
+ {
+  "rang": 166,
+  "lieu": "Grosio",
+  "code": "f056",
+  "question": "La voyelle est-elle nasalisée devant N ou M en coda ?",
+  "ou": "ALD, point 19, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[fen]",
+    "carte « foin »"
+   ]
+  ]
+ },
+ {
+  "rang": 167,
+  "lieu": "Müstair",
+  "code": "c02a",
+  "question": "CA latin palatalisé est-il arrivé à la série dentale ?",
+  "ou": "ALD, point 12, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui : [ts], [s], [θ]",
+  "zero": "non : [tʃ], [ʃ], [tɕ], [c]",
+  "cle": [
+   [
+    "",
+    "[tʃald'erɑ]",
+    "carte « chaudière »"
+   ],
+   [
+    "",
+    "[tʃald'erɑs]",
+    "carte « chaudière »"
+   ],
+   [
+    "",
+    "[v'atʃɑ]",
+    "carte « vache »"
+   ]
+  ]
+ },
+ {
+  "rang": 168,
+  "lieu": "Casamazzagno, ALD 130",
+  "code": "f010",
+  "question": "F initial est-il passé à [h] ?",
+  "ou": "ALD, point 130, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[fioŋ]",
+    "carte « foin »"
+   ]
+  ]
+ },
+ {
+  "rang": 169,
+  "lieu": "Cencenighe, AIS 325",
+  "code": "f003",
+  "question": "CA latin est-il palatalisé ?",
+  "ou": "AIS, point 325, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui : [tʃ], [ts], [θ], [c]…",
+  "zero": "non : [k]",
+  "cle": [
+   [
+    "ẹɳ",
+    "[eŋ]",
+    "carte « cheval »"
+   ],
+   [
+    "kavál",
+    "[kav'al]",
+    "carte « cheval »"
+   ],
+   [
+    "kavála",
+    "[kav'ala]",
+    "carte « cheval »"
+   ],
+   [
+    "kámp",
+    "[k'amp]",
+    "carte « champ »"
+   ],
+   [
+    "kárnẹ",
+    "[k'arne]",
+    "carte « viande »"
+   ],
+   [
+    "krū́da",
+    "[kr'uda]",
+    "carte « viande »"
+   ],
+   [
+    "kastẹ́ña",
+    "[kast'eɲa]",
+    "carte « châtaigne »"
+   ],
+   [
+    "kàọδyẹ̄́ra",
+    "[kaoðj'era]",
+    "carte « chaudière »"
+   ],
+   [
+    "bẹṣtyám",
+    "[beʃtj'am]",
+    "carte « vache »"
+   ],
+   [
+    "kẹla",
+    "[kela]",
+    "carte « vache »"
+   ],
+   [
+    "váka",
+    "[v'aka]",
+    "carte « vache »"
+   ]
+  ]
+ },
+ {
+  "rang": 170,
+  "lieu": "Tezze, ALD 117",
+  "code": "f096",
+  "question": "Le pluriel est-il en [e] ou [i], sans [s] ?",
+  "ou": "ALD, point 117, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non : en [s] ou [ʃ]",
+  "cle": [
+   [
+    "",
+    "[v'ake]",
+    "carte « vaches »"
+   ],
+   [
+    "",
+    "[vedð'ei]",
+    "carte « veaux »"
+   ]
+  ]
+ },
+ {
+  "rang": 171,
+  "lieu": "Lanzada",
+  "code": "f023",
+  "question": "-ELLU donne-t-il [ew], [ɛw] ?",
+  "ou": "AIS, point 216, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "vẹdé̜l",
+    "[ved'ɛl]",
+    "carte « veau »"
+   ],
+   [
+    "vẹdé̜y",
+    "[ved'ɛj]",
+    "carte « veau »"
+   ],
+   [
+    "añé̜l",
+    "[aɲ'ɛl]",
+    "carte « agneau »"
+   ],
+   [
+    "añẹ́y",
+    "[aɲ'ej]",
+    "carte « agneau »"
+   ]
+  ]
+ },
+ {
+  "rang": 172,
+  "lieu": "Budoia",
+  "code": "f003",
+  "question": "CA latin est-il palatalisé ?",
+  "ou": "ALD, point 211, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui : [tʃ], [ts], [θ], [c]…",
+  "zero": "non : [k]",
+  "cle": [
+   [
+    "",
+    "[tʃaldi'era]",
+    "carte « chaudière »"
+   ],
+   [
+    "",
+    "[tʃaldi'ere]",
+    "carte « chaudière »"
+   ],
+   [
+    "",
+    "[v'atʃa]",
+    "carte « vache »"
+   ]
+  ]
+ },
+ {
+  "rang": 173,
+  "lieu": "Coi, ALD 142",
+  "code": "f042",
+  "question": "L'infinitif en -ARE a-t-il perdu son R ?",
+  "ou": "ALD, point 142, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[kol'a]",
+    "carte « colare »"
+   ]
+  ]
+ },
+ {
+  "rang": 174,
+  "lieu": "La Vacherie",
+  "code": "f025",
+  "question": "-ELLU donne-t-il [e], [ɛ] ?",
+  "ou": "ALP, point 15, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[vɛ]",
+    "carte « veau »"
+   ]
+  ]
+ },
+ {
+  "rang": 175,
+  "lieu": "Tarasp",
+  "code": "f019",
+  "question": "L intervocalique est-il passé à [r] ?",
+  "ou": "ALD, point 4, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[kul'ar]",
+    "carte « colare »"
+   ]
+  ]
+ },
+ {
+  "rang": 176,
+  "lieu": "Borno",
+  "code": "f057",
+  "question": "N intervocalique est-il tombé ?",
+  "ou": "AIS, point 238, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "lǖ́n<sup>o̜</sup>",
+    "[l'ʏnɔ]",
+    "carte « lune »"
+   ],
+   [
+    "me̜zα",
+    "[mɛzɑ]",
+    "carte « lune »"
+   ],
+   [
+    "lǘnα",
+    "[l'ynɑ]",
+    "carte « lune »"
+   ],
+   [
+    "lünα",
+    "[lynɑ]",
+    "carte « lune »"
+   ],
+   [
+    "pšẹ́nα̊",
+    "[pʃ'enɐ]",
+    "carte « lune »"
+   ],
+   [
+    "kā́la",
+    "[k'ala]",
+    "carte « lune »"
+   ],
+   [
+    "lǖ́nα",
+    "[l'ʏnɑ]",
+    "carte « lune »"
+   ],
+   [
+    "krẹ́ẓ",
+    "[kr'eʒ]",
+    "carte « lune »"
+   ],
+   [
+    "lǘnα̊",
+    "[l'ynɐ]",
+    "carte « lune »"
+   ],
+   [
+    "ćā́r",
+    "[tʃ'ar]",
+    "carte « lune »"
+   ],
+   [
+    "lǖ́nα̊",
+    "[l'ʏnɐ]",
+    "carte « lune »"
+   ],
+   [
+    "harī́nα̊",
+    "[har'inɐ]",
+    "carte « farine »"
+   ],
+   [
+    "ṣpí",
+    "[ʃp'i]",
+    "carte « épine »"
+   ],
+   [
+    "galína",
+    "[gal'ina]",
+    "carte « poule »"
+   ]
+  ]
+ },
+ {
+  "rang": 177,
+  "lieu": "Prébois",
+  "code": "f026",
+  "question": "-ELLU donne-t-il [jo], [o], [ø] ?",
+  "ou": "ALJA, point 82, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "an̮è",
+    "[aɲ'ɛ]",
+    "carte « agneau »"
+   ]
+  ]
+ },
+ {
+  "rang": 178,
+  "lieu": "Pianezza, AIS 126 (Pianezza (Borgosesia))",
+  "code": "f019",
+  "question": "L intervocalique est-il passé à [r] ?",
+  "ou": "AIS, point 126, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "kúlẹ",
+    "[k'ule]",
+    "carte « colare »"
+   ],
+   [
+    "<span style=\"position : relative\">lá<span style=\"position: relative\">c<span style='position: absolute; width: 1em; font-size: 20%; top: 10%; left: calc(50% - 0.3em); font-weight: 900'><svg viewBox='0 0 100 100' style='display: inline-block; vertical-align: text-bottom'> <g transform='translate(0,-197)'> <path style='opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332' d='m 62.523311,202.6864 31.790967,-0.13364 -33.67596,93.63268 -6.533997,-1e-5 z' /> <path style='opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.27790391' d='m 6.1724299,205.2214 c 2.8820995,-3.5226 9.4948791,-6.54795 16.1445731,-2.03301 46.526871,34.55507 33.752055,62.80626 0.935444,90.3371 C 17.826138,298.07355 9.918232,290.57481 7.1173704,287.74514 39.280556,261.75031 39.571048,235.98616 6.1724299,205.2214 Z'/> </g></svg></span></span></span>",
+    "[l'atɕ]",
+    "carte « colare »"
+   ],
+   [
+    "salẹ̄́",
+    "[sal'e]",
+    "carte « salare »"
+   ],
+   [
+    "furmág͗́u̜",
+    "[furm'adʑʊ]",
+    "carte « salare »"
+   ]
+  ]
+ },
+ {
+  "rang": 179,
+  "lieu": "Penìa, AIS 313 (Penìa (Canazei))",
+  "code": "f038",
+  "question": "PL latin est-il passé par [pj] ?",
+  "ou": "AIS, point 313, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui : [pj], ou [kj], [tʃ] qui en viennent",
+  "zero": "non : [pl]",
+  "cle": [
+   [
+    "pyẹ́ve̜r",
+    "[pj'evɛr]",
+    "carte « pleuvoir »"
+   ],
+   [
+    "pyéf",
+    "[pj'ef]",
+    "carte « pleuvoir »"
+   ]
+  ]
+ },
+ {
+  "rang": 180,
+  "lieu": "Monestier-de-Clermont (Monestier-de-Clermont (Isère))",
+  "code": "f144",
+  "question": "CE, CI latin sont-ils palatalisés ?",
+  "ou": "ALF, point 849, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non : [k]",
+  "cle": [
+   [
+    "sĭ́rḕ̩yzŏ́",
+    "[sir'ɛjzo]",
+    "carte « cerise »"
+   ]
+  ]
+ },
+ {
+  "rang": 181,
+  "lieu": "Raveo",
+  "code": "f088",
+  "question": "Les voyelles finales autres que -A sont-elles tombées ?",
+  "ou": "ASLEF, point 26, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "čamp",
+    "[tʃamp]",
+    "carte « champ »"
+   ]
+  ]
+ },
+ {
+  "rang": 182,
+  "lieu": "S-chanf",
+  "code": "f058",
+  "question": "N final est-il tombé sans laisser de nasalité ?",
+  "ou": "ALD, point 9, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[feɲ]",
+    "carte « foin »"
+   ]
+  ]
+ },
+ {
+  "rang": 183,
+  "lieu": "Malnísio",
+  "code": "f023",
+  "question": "-ELLU donne-t-il [ew], [ɛw] ?",
+  "ou": "ALD, point 209, d'après la base VerbaAlpina 23/2.",
+  "aide": "Colonne 1 : notation de l'atlas. Colonne 2 : conversion en API faite par VerbaAlpina, l'accent est marqué par ' devant la voyelle. Un ʃ ou un s peut noter un son intermédiaire. Il peut y avoir plusieurs formes, un pluriel ou un mot d'un autre type.",
+  "un": "oui",
+  "zero": "non",
+  "cle": [
+   [
+    "",
+    "[vidʒ'el]",
+    "carte « veau »"
+   ]
+  ]
+ }
+]
