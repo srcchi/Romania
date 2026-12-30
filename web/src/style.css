@@ -130,3 +130,8 @@ td button:hover { text-decoration: underline; }
   .cartes.n2 { grid-template-columns: 1fr; height: 100vh; }
   .segments { flex-wrap: wrap; }
 }
+.choix-famille { width: auto; font-size: 1.1em; font-weight: 600; }
+.barre > .aboutissement { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; }
+.barre > .aboutissement[aria-pressed='true'] small { color: inherit; }
+.pastille.suite { display: grid; place-items: center; }
+.pastille.suite::after { content: ''; width: 4px; height: 4px; border-radius: 50%; background: #191919; }

@@ -107,6 +107,15 @@ REGLES = {
     "f088": ("tot|molt|set|vuit|nit|fet|dit|mort|temps", "[^aeɛiouəɔ]$", "[aeɛiouəɔ]$"),
     "f096": ("coses|cases|dies|festes|vegades|persones|dones|altres|moltes|totes|dos|tots", JAMAIS, "[szʃʒ]$"),
     "c01a": (ATONE, "ə$", "[aɛeɔo]$"),
+    # relus le 31/12/2026
+    "f010": (F := "fet|feta|fets|festa|festes|foc|família|fill|fills|filla|feina|fer|formatge|farina|fred", "^h", "^f"),
+    "f011": (F, JAMAIS, "^[fh]"),
+    "f031": ("quan|quatre|quaranta|quasi|qualsevol|quant|quants|quantes", "^k(?!w)", "^kw"),
+    "f047": ("tota|totes|tot|tots", "^tu", "^t[oɔ]"),
+    "f056": ("camp|camps|quan|tant|temps|gran|cent|vint|pont|contents|moment", "[ãẽĩõũ\u0303]", "[aɛeɔoiuə][nmŋɱ]"),
+    "f058": ("pa|bé|vi|nin|demà|matí|algun|germà|jardí|camí", "[aɛeɔoiuə]$", "[nŋ]$"),
+    "f115": ("contents|quaranta|cinquanta|setanta|cantar|muntanya|plantar|pintar|entrar|contar|festa", "n[dð]", "nt"),
+    "f116": ("quan|venda|vendre|mandar|banda|tenda|dependre|grandet|merienda", JAMAIS, "n[dð]"),
 }
 NOTE = {"f046": "O prétonique, mots à I tonique écartés (harmonie régulière)", "f007": "un [s] initial seul n'est pas compté 0, la voyelle s'élide après voyelle", "f042": "le -r peut reparaître devant enclitique", "f051": "consonnes intervocaliques", "c01a": "timbre autre que [ə] compté 0", "c10": "/k/ initial devant A"}
 # Formentera : le fichier « orthographique » en ligne est aussi la phonétique, donc rien à aligner ; formes relevées à la lecture

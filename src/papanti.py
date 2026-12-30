@@ -8,13 +8,13 @@ Lit data/brut/papanti/papanti.txt, texte numérisé (iparlariitalian00unkngoog, 
 Une forme compte une fois par mot, pas par occurrence. Valeurs : mêmes règles que src/tppsr.py.
 Quand la graphie du trait absent est celle de l'italien, elle ne prouve rien : f046, f053, f115 et f145 ne reçoivent que des 1,
 et -o, -are, « quando » ne valent pas 0 (Naples écrit « tempo » et dit [ə]).
-Non codé, car la graphie ne tranche pas : [y], timbre des voyelles, CT > [jt] sous « fat », clitiques sujets.
+Compare aux points de l'étude à moins de 12 km. Non codé, car la graphie ne tranche pas : [y], timbre des voyelles, CT > [jt] sous « fat », clitiques sujets.
 """
 import csv, re, sys, urllib.request
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 
-from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, xyz
+from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
 from tppsr import STATUT, ZONE, valeur
 
 TEXTE = RACINE / "data/brut/papanti/papanti.txt"
@@ -47,6 +47,11 @@ SONORE = {"fatica": ("fadi\\w*", "fati[ck]\\w*"), "participe en -ATA": (PART + "
 CT = {"fatto": ("fai[tc]\\w{0,2}|fac'?h?|facc", "fatt[ou]")}
 PJ, KJ, TCH, PL = "pi[ùuüòö]", "c?chi[ùuòó]", "ci[ùuü]", "plui?s?|pl[ùüi]s?"      # formes de PLUS ; « ciò » est un démonstratif, « pio » un adjectif
 VIDE = "(?!)"      # ne correspond à rien
+# article devant « re » ou « primo », contractions comprises (al, dal, del). « o re » peut être un vocatif : écarté dès que « al re » paraît dans le même texte
+ROI = r"(?:r+[eèé][ij]?|pr[iu]m+[oue]?i?\w{0,2}) "
+ILLE_L = r"\b(?:il|el|ol|ul|[adn]\w{0,2}l|l+[uoe]|(?:da|de|ne|a)?ll[uoe])"
+ILLE = rf"(?:{ILLE_L}|\b(?:[eaud]r|d[ae]r|r[uo]|[adn]?u)|(?<!\w)u)"
+F10 = {"femme": (r"h[eèéi]m+[ie]?n\w", r"f[eéèiou]m+[ie]?n\w"), "fait": (r"h[ae]tt?[oua]|h[ae]cc?[iu]\w*|har[ei]", r"fatt?[oua]|fa[cr][ei]\w*|fait\w?"), "fin": ("h[iì]n[aouei]", "f[iì]n[aouei]"), "force, hors, fort": (r"h[ou]r[zt]?[aei]\w?", r"f[ou]r[zt]?[aei]\w?"), "fatigue": (r"hat[iì]\w+", r"fa[td][iì]\w+")}
 REGLES = {
     "f051": SONORE,
     "f053": {"vendetta": ("b[ei]n[dn][ei]\\w+", VIDE), "venire": ("b[ei]n(?:ir\\w*|ut\\w*|ud\\w*)", VIDE), "vedere": ("b[ei]d(?:e(?!t)|i)\\w*|bist[oau]", VIDE)},
@@ -67,6 +72,23 @@ REGLES = {
     "f115": {"santo": ("sand[oue]?", VIDE)},             # pas « tandu », qui veut dire « alors » dans le Sud
     "f116": {"quando": ("quan+[oue]", "quand[ui]?"), "vendetta": ("[vb][ei]nn[ei]tt?\\w+", VIDE), "piangendo": ("(?:pia|chia)\\w+[ei]nn[ou]", "(?:pian[zs]|chia)\\w+[ei]nd[ou]?")},
     "f145": {"donna": ("(?:d|f)[oóuò]+na", VIDE), "spalle": ("spal[eiaì]", VIDE), "vendetta": ("[vb][ei]n[dn][eéèi]ta", VIDE), "quella": ("(?:qu|ch|k)[eéèi]l[ai]", VIDE), "fatta": ("fata", VIDE)},
+    # ajoutés le 31/12/2026 ; « ~ » : motif cherché dans le texte, pas sur un mot
+    "f005": {"était": (VIDE, "[eéè]ra|[éè]re|(?:i|j)[eéè]r[ae]")},
+    "f007": {"stato": ("(?:i|e)st(?:ad|at)[aou]s?", "st(?:at|ad)[aoue]"), "spalle": ("(?:i|e)spal\\w+", "spa[ld][ld]?[aeiou]\\w*")},
+    "f010": F10, "f011": {m: (VIDE, r0) for m, (_, r0) in F10.items()},        # F ou [h] conservé : pas de chute
+    "f012": {"terra": ("t(?:i[eéèa]|j[eéè])rr?[ae]", "t[eéè]rr?[ae]"), "morta, forte": ("(?:m|f)(?:uo|uó|ue|ua)rt[ae]", "(?:m|f)[oóò]rt[ae]"), "corpo, porta": ("p(?:uo|ue|ua)rta", "p[oóò]rta")},
+    "f013": {"tempo": ("t[ij][eéè]mp[oueièò]?", "t[eéèi]mp[oui]")},
+    "f016": {"le roi, le premier": (f"~{ILLE} {ROI}", VIDE), "le roi": (VIDE, f"~\\bsu {ROI}")},
+    "f017": {"le roi, le premier": (f"~\\bsu {ROI}", f"~{ILLE} {ROI}")},
+    "f019": {"douleur": ("d[ou]r[ouó]r\\w*", "d[ou]l[ouóù]+r\\w*"), "consoler": ("c[ou]ns[ou]r\\w+", "c[ou]ns[ou]l\\w+"), "malheur, mal": (VIDE, "mal[eiua]")},
+    "f031": {"quando": ("[ck]an[dt][ou]?", "(?:qu|cu|k[uw])an[dtn]\\w{0,2}")},
+    "f047": {"tutto": ("tutt?[aeiou]?", "tott?[aeou]?s?")},
+    "f057": {"una": (VIDE, "un+a"), "corona": ("c[ou]r[ouóò]+a", "c[ou]?r[ouóò]+n+a"), "persona": (VIDE, "p[ei]rs[ouóò]+n+[aei]")},
+    "f075": {"faisait, disait": ("(?:fac|dic)(?:ìa|ían|iìa|[iì]a(?:n+[uo]|n))", "(?:fa[csz]|di[csgz])[eéiè]v\\w{1,3}"), "avait": ("av[iìí]a(?:n+[uo])?", "av[eéè]v[aeo]\\w{0,2}")},
+    "f101": {"sa couronne": ("~\\b(?:l?la|ra|[dn]\\w*[li]a|al+a) s\\w{1,3}'? c[ou]?r[ouóò]+n+a", "~\\b(?:di?|de|d|per|ed) s\\w{1,3} c[ou]?r[ouóò]+n+a")},
+    "f111": {"le roi, le premier": (f"~(?:(?<![\\w'])u|\\b[adn]u|\\bô|\\bo) {ROI}", f"~{ILLE_L} {ROI}")},
+    "f120": {"premier": ("pr[eiu]m+i[eéè]\\w{0,2}", "prim+[aoeiu]?|prin")},
+    "f126": {"dire": ("ri(?:ss[ie]\\w{0,4}|tt[oui]|ci(?:a|t|nn)\\w*)", "di(?:ss[ie]\\w{0,4}|tt[oui]|ci(?:a|t|nn)\\w*)"), "dopo": ("rop+[ou]", "dop+[ouei]?"), "donna": ("r[ou]nn[aeu]", "d[ou]nn[aeu]")},
 }
 NOTE = "d'après la graphie de 1875"
 
@@ -137,12 +159,13 @@ def coder(texte, classes):
     for trait, regles in REGLES.items():
         un, zero = [], []
         for etymon, (r1, r0) in regles.items():
-            f1, f0 = (sorted(m for m in mots if re.fullmatch(r, m)) for r in (r1, r0))
+            f1, f0 = (sorted({m[0].strip() for m in re.finditer(r[1:], t)} if r[0] == "~" else {m for m in mots if re.fullmatch(r, m)}) for r in (r1, r0))
             for f, k in ((f1, "1"), (f0, "0")):
                 for m in f: classes[trait][k, etymon, m] += 1
             if bool(f1) != bool(f0): (un if f1 else zero).append(f"{etymon} : {', '.join((f1 or f0)[:3])}")    # les deux formes dans un texte : mot non compté
         if trait == "f145" and len(un) < 2: continue        # une consonne simple isolée peut être une négligence
         if v := valeur(len(un), len(zero)): sortie[trait] = v, un, zero
+    if sortie.get("f013", "0")[0] != "0" and sortie.get("f012", "?")[0] != "0": del sortie["f013"]      # diphtongue peut-être spontanée, comme dans fable.py
     return sortie
 
 
@@ -164,12 +187,22 @@ def main():
             compte = f"{len(un)} mots contre {len(zero)} ; " if un and zero else ""
             nouvelles.append(dict(lieu=lieu, trait=t, valeur=v, source=f"Pap75 p. {S[i][2]}", statut=STATUT,
                                   note=compte + " / ".join(", ".join(x) for x in (un, zero) if x) + f" ; {NOTE}" + (f" ; {note}" if note else "")))
+    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig"))); bilan = defaultdict(Counter)
+    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+    ref = [(xyz(*m[1:3]), c) for c, m in localiser_etude(noms)[0].items()]
+    for i, (r, _) in places.items():        # communes à moins de 12 km d'un point de l'étude : la variété peut différer
+        for p, c in ref:
+            if r[6] in vus and r[6] not in exclus and km(p, xyz(*r[1:3])) < 12:
+                for t, v in coder(S[i][3], defaultdict(Counter)).items():
+                    if (e := M[t][c + 9]) in "01":
+                        bilan[t][v[0] == e] += 1
+                        if v[0] != e: print(f"  écart {t} {r[6]} / {L[3][c + 9]} : étude {e}, texte {v}")
     if "--formes" in sys.argv:
         for t, c in classes.items():
             for k in "10": print(t, k, "|", " ".join(f"{m}×{n}" for (kk, _, m), n in c.most_common() if kk == k)[:600])
         return
     print(len(S), "textes,", len(places), "placés,", len(vus), "communes ; non placés :", "; ".join(manque), "\nHOMONYMES écartés :", homonymes, "\nLANGUE ou longueur, écartés :", exclus)
-    for t in REGLES: print(t, dict(Counter(r["valeur"] for r in nouvelles if r["trait"] == t)))
+    for t in REGLES: print(t, dict(Counter(r["valeur"] for r in nouvelles if r["trait"] == t)), "étude", dict(bilan[t]))
     print(len(nouvelles), "valeurs nouvelles")
     if "--ecrire" in sys.argv:
         with open(ZONE, "w", encoding="utf-8-sig", newline="") as f:

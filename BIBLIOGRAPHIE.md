@@ -98,6 +98,7 @@ Formes tirées de Krefeld, Thomas et Stephan Lücke (dir.), *VerbaAlpina*, versi
 | Abréviation | Référence |
 |---|---|
 | AtlS | *Atlas sonore des langues régionales de France* et ses extensions, LISN, CNRS, textes de la fable, CC BY-NC-SA 4.0. Suivi de l'identifiant de l'entrée |
+| AtlR | Même corpus que AtlS, lieux hors du domaine d'oïl, relus par `src/fable.py`. Suivi de l'identifiant de l'entrée |
 
 ### Sardaigne, sud de l'Italie, Sicile
 

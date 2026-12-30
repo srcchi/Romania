@@ -63,6 +63,20 @@ REGLES = {
     "c01b": {m: (f"[^aeiouyøœɔɛɪʊʏʉæɑɒəɐɞʌ{T}]$", "ə$") for m in FIN_A},
     "v03": {m: ("[ɔouʊ]$", "[aɑɒeɛə]$") for m in FIN_A},
     "k05": {m: ("[ɛe]$", "[aɑɒɔoəuʊ]$") for m in FIN_A},
+    # relus le 31/12/2026
+    "f005": {20: (f"^{V}?s?t", f"^j?[eɛiɪæ][rʀɾ]")},                                             # était
+    "f011": debut((187, 201, 95, 195), "(?!)", "[fh]"),
+    "f012": {99: (f"^p[wɥj]{V}", f"^p{V}[rʀ]"), 151: (f"^k[wɥj]{V}", f"^k{V}[rʀ]"), 189: (f"^j{V}[rʀ]", f"^{V}[rʀ]")},         # porte, corde, herbe
+    "f015": debut((31, 450, 420), "ʎ", "l"),                                              # lune, loup, langue
+    "f016": {-m: ("^l", "(?!)") for m in (75, 99, 151, 174)}, "f017": {-m: ("(?!)", "^l") for m in (75, 99, 151, 174)},
+    "f019": fin((112, 135), "[rʀɾ]{V}?".replace("{V}", V), f"[lɫʎ]{V}?"),                              # pelle, toile
+    "f034": debut((234, 240, 270, 461, 323), "[pk][rʀ]", "[pk]?ʲ?[lʎjçθ]"),
+    "f036": debut((240, 270, 461, 323), "ʎ", "p"), "f037": debut((240, 270, 461, 323), "j", "p"),
+    "f041": {**debut((240, 270, 461, 323), "ʃ", "p"), **debut((103, 234), "ʃ", "[kt]")},
+    "f047": {312: (f"^t[uyʊʏ]", f"^t[oɔ]")},                                               # toutes
+    "f115": {315: (f"^[^d]*{T}[nŋ]?d", f"^[^d]*{T}[nŋ]?t"), 299: (f"^[^d]*{T}[nŋ]?d", f"^[^d]*{T}[nŋ]?t")},                    # chanter, chante
+    "f116": {175: (f"{T}?[nŋ]+[yʏu]$", f"{V}{T}?[nŋ]?d"), 210: ("(?!)", f"{V}{T}?[nŋ]?d")},                          # vendu, cendres
+    "f134": debut((195,), f"f{V}+[xχh]", f"f[wj]?{V}+[ʎj]"),
 }
 NOTE = {"f051": "d'après P intervocalique, devenu [v]", "f038": "[pç] compté comme [pj] assourdi", "c02b": "affriquée = 0",
         "f139": "finales en [ie], [jɛ] non comptées", "c10": "devant voyelle d'avant", "c01a": "« vache » non compté : -A réduit après palatale dans tout le domaine"}
@@ -82,6 +96,7 @@ def lire():
     for r in csv.DictReader(open(RACINE / "data/brut/tppsr/formes.csv", encoding="utf-8")):
         api = unicodedata.normalize("NFD", r["api"]).replace("ː", "").replace("c\u0327", "ç").split("+")[-1]
         formes[r["lieu"], int(r["numero"])].append((r["mot"], r["notation"], api))
+        if "+" in r["api"]: formes[r["lieu"], -int(r["numero"])].append((r["mot"], r["notation"], unicodedata.normalize("NFD", r["api"]).split("+")[0]))      # numéro négatif : l'article
     return formes
 
 
@@ -121,7 +136,7 @@ def main():
         if (l, t) in deja: continue
         compte = f"{len(un)} mots contre {len(zero)} ; " if un and zero else ""
         detail = " / ".join(", ".join(x) for x in (un, zero) if x)
-        nouvelles.append(dict(lieu=l, trait=t, valeur=v, source="TPPSR col. " + ", ".join(map(str, REGLES[t])), statut=STATUT,
+        nouvelles.append(dict(lieu=l, trait=t, valeur=v, source="TPPSR col. " + ", ".join(str(abs(m)) for m in REGLES[t]), statut=STATUT,
                               note=compte + detail + (f" ; {NOTE[t]}" if t in NOTE else "")))
     print(len(nouvelles), "valeurs nouvelles,", len({r["lieu"] for r in nouvelles}), "lieux")
     if "--ecrire" in sys.argv:

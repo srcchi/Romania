@@ -25,11 +25,17 @@ PROVINCES = {"La Coruña": "C", "A Coruña": "C", "Lugo": "LU", "Pontevedra": "P
 ALIAS = {"103": "Oleiros", "112": "Lavacolla", "141": "Irixo", "220": "Sobreiró de Baixo", "267": "Belver", "275": "Alcabideche", "325": "Lillo del Bierzo", "346": "Losacio",
          "351": "El Campo de Peñaranda", "352": "Hinojosa de Duero", "365": "Herrera de Alcántara", "376": "Valencia del Mombuey", "420": "Villalba de Losa"}
 V = "[aɑɐæeɛəɘɨiɪoɔuʉʊøœɵ]"
+ARTICLE = r"\b(?:[oó]|al|el) (?=s[eou]|t[ií])"      # « a seu tío » sans article : a est la préposition
 # trait : {mot : (phrase, forme qui vaut 1, forme qui vaut 0)}. Phrases : A abandonner, O orthographe de A, Q vouloir, B boire, R revenir
 REGLES = {
     "f098": {"seu": ("A", "s[jç]?[eɛəøœ][wu]?(?=ti)", "s[jç]?(?:[oɔɵ][wu]?|u)(?=ti)")},
     "f099": {"seu": ("A", "s(?:[oɔɵ][wu]?)(?=ti)", "s(?:[jç]?[eɛəøœ][wu]?|u)(?=ti)")},
     "f101": {"seu": ("O", r"\b(?:o|ó|al|el|no) (?:seu|sou|so|su) t", "(?!)")},
+    "f016": {"article": ("O", ARTICLE, "(?!)")}, "f017": {"article": ("O", "(?!)", ARTICLE)},
+    "f111": {"article": ("O", r"\b[oó] (?=s[eou]|t[ií])", r"\b(?:al|el) (?=s[eou]|t[ií])")},
+    "f116": {"abandonner": ("A", f"[βb][aɑɐ]n+[oɔuɵ]n", f"[βb][aɑɐ]nd[oɔuɵ]")},
+    "f115": {"aguardiente": ("B", f"[ɾɹrl][ðd]j?{V}j?nd", f"[ɾɹrl][ðd]j?{V}j?n?t"), "pronto": ("R", "p[ɾɹr][oɔuɵ]nd", "p[ɾɹr][oɔuɵ]n?t")},
+    "f012": {"aguardiente": ("B", f"[ɾɹrl][ðd]j[eɛə]", f"[ɾɹrl][ðd][eɛə]"), "luego": ("R", "(?:l|ʎ|ts|ʃ)w[eɛoɔ]", "(?:l|ʎ|ts|ʃ)[oɔ][ɣwʁg]")},
     "f122": {"abandonner": ("A", "(?!)", f"{V}[nŋ]a(?=s|lt|lst)")},
     "f015": {"laver": ("Q", f"(?:ʎ|tsʰ?|ʃ)[aɐ][βv]", f"l[aɐ][βv]"), "luego": ("R", "(?:ʎ|ts|ʃ)[wuo]", "l(?:w|[oɔ][ɣwʁ])")},
     "f053": {"vaso": ("B", f"[βb]{V}s[ouʉ]", f"v{V}s[ouʉ]"), "revenir": ("R", "^[βbɡgɣɢ][oɔuɵ]l", "^v"), "vos": ("Q", f"[βb]{V}[sʃzʒ]", f"[vf]{V}[sʃzʒ]")},
@@ -40,7 +46,8 @@ REGLES = {
     "f088": {"vaso, copo": ("B", "(?!)", f"(?:[βbv]{V}s|k[wu]?[oɔ]p)[ouʉɨøœ]")},
 }
 NOTE = {"f098": "pronom masculin singulier", "f099": "pronom masculin singulier", "f101": "article lu dans la transcription orthographique du jeu", "f118": "S devant consonne sourde",
-        "f053": "V initial, clitique vos compris", "f122": "verbe suivi de voyelle"}
+        "f053": "V initial, clitique vos compris", "f122": "verbe suivi de voyelle", "f012": "Ĕ, Ŏ toniques", "f016": "article lu dans la transcription orthographique du jeu",
+        "f017": "article lu dans la transcription orthographique du jeu", "f111": "article lu dans la transcription orthographique du jeu"}
 
 
 def feuilles(f):
@@ -81,6 +88,7 @@ def coder(F):
             if t in ("f098", "f099") and p >= "300" and any("seti" in x for x in phrases["A"]): continue      # « se tío » : seu ou su affaibli
             un, zero = [], []
             for mot, (ph, r1, r0) in mots.items():
+                if t == "f012" and mot == "aguardiente" and p < "300": r1 = "(?!)"      # Galice, Portugal : -iente y est un castillanisme
                 f1, f0 = ([m[0] for x in phrases[ph] if (m := re.search(q, x))] for q in (r1, r0))
                 for f, k in ((f1, "1"), (f0, "0")): classes[t].update((k, mot, x) for x in f)
                 if bool(f1) != bool(f0): (un if f1 else zero).append(f"{mot} [{(f1 or f0)[0]}]" if ph != "O" else (f1 or f0)[0][:-2])

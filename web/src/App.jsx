@@ -4,8 +4,9 @@ import { useDonnees } from './donnees.js'
 import VueTrait from './VueTrait.jsx'
 import VueFaisceaux from './VueFaisceaux.jsx'
 import VueBilan from './VueBilan.jsx'
+import VueFamilles from './VueFamilles.jsx'
 
-const ONGLETS = { trait: 'Carte par trait', faisceaux: 'Faisceaux d’isoglosses', bilan: 'Bilan étude / corpus' }
+const ONGLETS = { familles: 'Cartes fusionnées', trait: 'Carte par trait', faisceaux: 'Faisceaux d’isoglosses', bilan: 'Bilan étude / corpus' }
 
 class Garde extends Component {
   state = {}
@@ -19,7 +20,7 @@ class Garde extends Component {
 
 function Atlas() {
   const index = useDonnees(['index'])?.[0]
-  const [onglet, setOnglet] = useAdresse('page', 'trait', parmi(Object.keys(ONGLETS)))
+  const [onglet, setOnglet] = useAdresse('page', 'familles', parmi(Object.keys(ONGLETS)))
   const [trait, setTrait] = useAdresse('trait', 'f003')
   if (!index) return <main className="panne"><p>Chargement…</p></main>
   const ouvrir = (id) => { ecrire('mot', ''); ecrire('source', ''); setTrait(id); setOnglet('trait') }
@@ -32,6 +33,7 @@ function Atlas() {
           {Object.entries(ONGLETS).map(([k, n]) => <button key={k} aria-current={onglet === k ? 'page' : undefined} onClick={() => setOnglet(k)}>{n}</button>)}
         </nav>
       </header>
+      {onglet === 'familles' && <VueFamilles index={index} ouvrir={ouvrir} />}
       {onglet === 'trait' && <VueTrait index={index} trait={connu} setTrait={setTrait} />}
       {onglet === 'faisceaux' && <VueFaisceaux index={index} ouvrir={ouvrir} />}
       {onglet === 'bilan' && <VueBilan index={index} ouvrir={ouvrir} />}

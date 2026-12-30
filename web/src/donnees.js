@@ -34,7 +34,7 @@ const [UN, ZERO] = ['#f47230', '#257de0']
 // valeur : couleurs de la moitié gauche et de la moitié droite, puis libellé
 export const VALEURS = { 1: [UN, UN, 'innovation présente'], '1/0': [UN, ZERO, 'les deux résultats'], 0: [ZERO, ZERO, 'innovation absente'], '?': ['#8a8a8a', '#8a8a8a', 'non tranché ou masqué'] }
 export const ORDRE = ['1', '1/0', '0', '?']
-export const pastille = (v) => ({ background: `linear-gradient(90deg, ${VALEURS[v][0]} 50%, ${VALEURS[v][1]} 50%)` })
+export const pastille = (v, valeurs = VALEURS) => ({ background: `linear-gradient(90deg, ${valeurs[v][0]} 50%, ${valeurs[v][1]} 50%)` })
 export const ORIGINES = { étude: 'Étude 2025', confirmé: 'Études de zone', ALF: 'ALF', atlas: 'Atlas sonore, forme lue', 'à revoir': 'Études de zone', 'ALF proposé': 'ALF', texte: 'Point pilote' }
 export const GROUPES = {
   etude: { nom: 'Étude 2025', forme: 'carre', origines: ['étude'] },

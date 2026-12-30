@@ -59,7 +59,7 @@ def lire():
         if not (46.45 < la < 51.5 and -5.5 < lo < 7.7) or r["affiche"] != "1" or r["motif"] or not r["texte"] or r["texte_identique_a"] or EXCLUS.search(r["nom"]) or r["nom"] == "Paris": continue
         if r["dialecte_atlas"].split()[:1] in (["bre"], ["als"]): continue
         nom = re.sub(r"- ", "-", re.sub(r"\d+$", "", r["nom"])).strip()
-        T[nom].append((r["id"], la, lo, "FR" if r["pays_atlas"].startswith(("France", "luxembourg france")) else "BE" if r["pays_atlas"].startswith("Belg") else "CH" if r["pays_atlas"].startswith("Su") else "GB" if la > 49 and lo < -2 else "FR", " ".join(r["texte"].split())))
+        T[nom].append((r["id"], la, lo, "FR" if r["pays_atlas"].startswith(("France", "luxembourg france")) else "BE" if r["pays_atlas"].startswith("Belg") and not nom.startswith("Rieux") else "CH" if r["pays_atlas"].startswith("Su") else "GB" if la > 49 and lo < -2 else "FR", " ".join(r["texte"].split())))
     return T
 
 

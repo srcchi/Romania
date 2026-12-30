@@ -1,0 +1,408 @@
+[
+ {
+  "rang": 243,
+  "lieu": "Vocance, atlas sonore",
+  "code": "13 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Atlas sonore du LISN, atlas:432. Texte complet de la fable ci-dessus.",
+  "aide": "TEXTE\nL'aura e le solelh se bigornavan, chascun assurava qu'èra le plus fòrt, quand veguèran un barrutlaire que s'avançava, empaquetat dins sa capa. Tombèran d'acòrd que quau qu'arrivará le promeir a faire quitar sa capa au barrutlaire seriá gaitat coma le plus fòrt. Alòrs l'aura s'es metaa a bofar de totas sas fòrças mès mielh bofava, mielh le barrutlaire sarrava sa capa autorn de ilo e a la fin l'aura a abandonnat de li faire quitar. Alòrs le solelh a començat a chaufar e dins un moment, le barrutlaire, bien eschaufat, a quitat sa capa. Alòrs l'aura a deuput reconeistre que le solelh l'èra le plus fòrt daus dos.\n\nVALEURS\nf002 = 1 (MAGIS « plus » remplacé par PLUS) : plus : plus f\nf003 = 1 (Velar palatalisation: k > *ky / _a) : chaque : chascun; chauffer : chaufar, eschaufat\nf004 = 1 (SOL « soleil » remplacé par *SOLICLU) : soleil : solelh\nf005 = 0 (ERA- « être », imparfait, remplacé par STABA- (de STARE)) : était : èra\nf006 = 1 (OMNIS « chaque » remplacé par *CATASCUNU) : chacun : chascun\nf007 = 1 (Voyelle prothétique devant *sC initial) : *sC initial : eschaufat\nf010 = 0 (Debuccalisation: *F > *H) : fort : fòrt; force : fòrças\nf016 = 1 (ILLE grammaticalisé en article défini) : le soleil, le vent : le solelh\nf017 = 0 (IPSE grammaticalisé en article défini) : le soleil, le vent : le solelh\nf019 = 0 (L > [r] entre voyelles) : soleil : solelh\nf088 = 1 (Drop of final unstressed vowels other than A) : fort : fòrt ; [ə] compté comme chute\nf101 = 0 (Déterminant devant le possessif) : le son manteau : dins sa\nf120 = 1 (PRIMU(M) « premier » remplacé par *primariu(m)) : premier : promeir",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "occitan classique",
+    "atlas sonore, pas de clé publiée"
+   ]
+  ]
+ },
+ {
+  "rang": 244,
+  "lieu": "Flumet, atlas sonore",
+  "code": "9 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Atlas sonore du LISN, atlas:365. Texte complet de la fable ci-dessus.",
+  "aide": "TEXTE\nLa biz è le solye se disputâv : stâkon achurâv k'âl' tè le pè for. Pwé yan vu on passan s'avanché anvelopâ djan son manté ; é son tonbâ d'akor kè sé k'arvâvè le premyé a fér voutâ son manté u passan sara avzâ man le pe for. Apré, la biz s'è btâ a soflâ dè tot sa fôrs : pè l'soflâv, pè l' passan sarâv son manté utor de lẅi, è pwé la biz a rnonchâ a lẅi fér voutâ. Le solye a kminchâ a pwontâ. Na varba apré, le passan, rèsteudâ, a voutâ son manté. Dinche, la biz a rekonyu ke le solye étè le pe for dé dou !\n\nVALEURS\nf023 = 0 (Vocalisation de -ELLU(M) > *-ɛaw) : manteau : manté\nf025 = 1 (-ELLU > -e) : manteau : manté\nf026 = 0 (-ELLU > -(i)o) : manteau : manté\nf045 = 0 (F > p dans SUFFLARE) : souffler : soflâ, soflâv\nf047 = 0 (TOTA > /tut(t)(a)/) : tout, toute : tot\nf053 = 0 (Betacism: V > [b]) : vent, voir, voyageur : varba, voutâ, vu ; V initial ; v écrit compté 0 seulement là où la graphie le permet\nf097 = 1 (Possessif SUUM > *soN) : son : son\nf098 = 0 (Possessif SUUM > *se(u)) : son : son\nf099 = 0 (Possessif SUUM > *so(u)) : son : son",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "franco-provençal, à la française",
+    "atlas sonore, pas de clé publiée"
+   ]
+  ]
+ },
+ {
+  "rang": 245,
+  "lieu": "L'Aínsa, atlas sonore",
+  "code": "11 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Atlas sonore du LISN, atlas:689. Texte complet de la fable ci-dessus.",
+  "aide": "TEXTE\nO Viento Norte y o Sol porfiaban en cuál d'os dos yera o más fuerte, cuan enzertó a pasar-ie un viachero envolicau en una ampla capa. Convenión en que qui antes aconseguise obligar a lo viachero a sacar-se a capa sería considerau o más poderoso. O Viento Norte bufó con gran furia, pero cuanto más bufaba, más se rebullaba en a suya capa o viachero; a la fin o Viento Norte deixó de bufar. Allora briló o Sol con rasmia, y a l'inte s'espulló d'a suya capa o viachero. Asinas que o Viento Norte tenió que reconoixer a superioridat d'o Sol.\n\nVALEURS\nf002 = 0 (MAGIS « plus » remplacé par PLUS) : plus : más f\nf004 = 0 (SOL « soleil » remplacé par *SOLICLU) : soleil : sol\nf007 = 1 (Voyelle prothétique devant *sC initial) : *sC initial : espulló\nf012 = 1 (Diphtongaison de Ĕ, Ŏ toniques) : fort : fuerte\nf016 = 1 (ILLE grammaticalisé en article défini) : le soleil, le vent : o sol, o viento\nf017 = 0 (IPSE grammaticalisé en article défini) : le soleil, le vent : o sol, o viento\nf031 = 0 (Délabialisation de QUA- > *ka-) : quand : cuanto\nf088 = 0 (Drop of final unstressed vowels other than A) : vent : viento ; [ə] compté comme chute\nf101 = 1 (Déterminant devant le possessif) : le son manteau : a suya\nf111 = 1 (Chute de la latérale dans l'article défini, *lo > /o/, *la > /a/) : le soleil, le vent : o sol, o viento\nf117 = 0 (Indéfini UNA(M) > uma « une ») : una : una",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "norme locale ibérique",
+    "atlas sonore, pas de clé publiée"
+   ]
+  ]
+ },
+ {
+  "rang": 246,
+  "lieu": "Airolo, atlas sonore",
+  "code": "14 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Atlas sonore du LISN, AtlasCH:20. Texte complet de la fable ci-dessus.",
+  "aide": "TEXTE\nLa bisa e l só — Un dí, la bisa e l só i évan dré a ċarpinass parché tücc düi i pratandévan da véss piünda fòrt ċe l’autru, quand ch’i n’ann vist vügn a ruè scè cun sü n paltò. I düi, ilóra, i s’ann curdéi ċe l piünda fòrt u saröss stècc chèll ch’u i l’aröss fècia a fèi tö fò l paltò. La bisa l’a smanzó a bufè piünda t l’a pudéa, ma piünda la buféa e piünda ċe l’óm u saréa l paltò; tantċe ala fin, u pòuru vént l’a tucütt dasmétt. U só, ilóra, l’é nicc fò n cél e béle sübat l’óm, ċ’u sintiva ċaud, l’a töcc fò l sö paltò. E iscí la bisa l’a tucütt dèi rason al só ċe l piünda fòrt l’éva lüi.\n\nVALEURS\nf007 = 0 (Voyelle prothétique devant *sC initial) : *sC initial : stècc\nf010 = 0 (Debuccalisation: *F > *H) : fort : fòrt\nf012 = 0 (Diphtongaison de Ĕ, Ŏ toniques) : fort : fòrt\nf016 = 1 (ILLE grammaticalisé en article défini) : le soleil, le vent : la bisa\nf017 = 0 (IPSE grammaticalisé en article défini) : le soleil, le vent : la bisa\nf031 = 0 (Délabialisation de QUA- > *ka-) : quand : quand\nf042 = 1 (Chute de -R à l'infinitif du 1er groupe) : infinitif : a bufè\nf053 = 0 (Betacism: V > [b]) : vent, voir, voyageur : vist, vént, véss ; V initial ; v écrit compté 0 seulement là où la graphie le permet\nf082 = 1 (VISU > *vistu) : vu : vist\nf083 = 0 (VISU > *vedutu) : vu : vist\nf088 = 1 (Drop of final unstressed vowels other than A) : fort : fòrt; vent : vént; quand : quand ; [ə] compté comme chute\nf089 = 1 (Chute de -E final à l'infinitif) : infinitif : a bufè\nf115 = 0 (Voisement des occlusives sourdes après nasale, NT > nd, MB > mb, etc.) : vent : vént\nf116 = 0 (Assimilation des occlusives voisées après nasale, ND > nn, MB > mm, etc.) : quand : quand",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "italienne, ü = [y]",
+    "atlas sonore, pas de clé publiée"
+   ]
+  ]
+ },
+ {
+  "rang": 247,
+  "lieu": "Opi, atlas sonore",
+  "code": "15 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Atlas sonore du LISN, atlas:650. Texte complet de la fable ci-dessus.",
+  "aide": "TEXTE\nNë jurnë i Véndë i Tramëndàna e i Sólë s'appëccëchirnë përché ógn'unë prëtënnéva i èssë cchiù fòrtë i dd'àtrë. Pó a nna cèrta vëdirnë n'ómë, chë jéva 'nnànzë tùttë accappàtë. I Véndë e i Sólë dëcëdirnë ca i chiù fòrtë sarrìa štàtë quìdë chë rrëscéva a ffà lëvà i cappóttë a dd'ómë. I Véndë chëmënzèttë a zëffià na frèga fòrtë, ma chiù jìssë zëffiéva, chiù quìd'àtrë së štrëgnéva ind'ai cappóttë, acquëscì i póvërë Véndë s'avètta fërmà i zëffià. Dòppë në póchë i témbë, i Sólë chëmbarèttë n' gélë, i dd'ómë, chë sëndéva càllë, së lëvèttë i cappóttë. Acquëscì la Tramëndàna avètta dìcë ca i Sólë èva i cchiù fòrtë.\n\nVALEURS\nf002 = 1 (MAGIS « plus » remplacé par PLUS) : plus : cchiù, chiù\nf004 = 0 (SOL « soleil » remplacé par *SOLICLU) : soleil : sólë\nf010 = 0 (Debuccalisation: *F > *H) : fort : fòrtë\nf012 = 0 (Diphtongaison de Ĕ, Ŏ toniques) : fort : fòrtë\nf013 = 0 (Diphtongaison métaphonique de Ĕ, Ŏ toniques) : vent : véndë ; VENTU, -U final\nf016 = 1 (ILLE grammaticalisé en article défini) : le soleil, le vent : la tramëndàna\nf017 = 0 (IPSE grammaticalisé en article défini) : le soleil, le vent : la tramëndàna\nf019 = 0 (L > [r] entre voyelles) : soleil : sólë\nf033 = 0 (Fronting of U > ü [y]) : un, plus : cchiù, chiù ; u contre ou dans la graphie, ou ü écrit\nf035 = 1 (Palatalisation après obstruante, *Cl > *Cʎ) : plus : cchiù, chiù\nf038 = 1 (*Cʎ- > Cj-) : plus : cchiù, chiù\nf039 = 1 (*Cʎ- > kj-) : plus : cchiù, chiù\nf040 = 0 (*Cʎ- > tʃ-) : plus : cchiù, chiù\nf088 = 1 (Drop of final unstressed vowels other than A) : fort : fòrtë; vent : véndë; soleil : sólë ; [ə] compté comme chute\nf115 = 1 (Voisement des occlusives sourdes après nasale, NT > nd, MB > mb, etc.) : vent : véndë; tramontane : tramëndàna",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "italienne, ë = [ə]",
+    "atlas sonore, pas de clé publiée"
+   ]
+  ]
+ },
+ {
+  "rang": 248,
+  "lieu": "Cremona",
+  "code": "12 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Papanti 1875, p. 193. Texte numérisé, non corrigé.",
+  "aide": "TEXTE\nDighi donca, che in di tèmp del prim Rè de Cipri, dopo che Gottifréd de Buglion T iva fatt \\ acquist della Tèrra Santa, è success che na gentil donna de Guascogna T èra andata al Sépoulchér in pèllégrinagg, e toumada de là in Cipri, Tè stata insnltada villanamént da di omm baloss, e doulendosén sènza rèsseuna counsoulazioon, \\ ha pénsaat d' andaasen a lamentàa dal lì è: ma ghè stat dit da qualchédeun, che la pérdaraaf la fadiga, perchè lu r èra d' una vita cousé fiacca e cousé de pooc, che non souhimènt él vendicava miga le ingiurie fatte a jalter, ma de peu él soupportava da gran coujoon tutte quelle che jalter i fiva a lu, in ma* néra che tutti quéi che ghiva qualche rouseghiin, i se sfougava coni faghe qualche dispett o vergogna. La donna séntènd sta roba, avèndc^he miga speranza de poudise counsoulà del soo fastidì, la € è fissada de vouli sponzér la misèria de quél Rè, e andata pianzend davanti a lu, la ga ditt: « El me Sieur, me vègni miga davanti a « lu perchè me spetta vendétta dèli' ingiuria che m' è stat fatt , « ma in compèns de quella té prèghi, che té m' insegnet come te ^ té sofret quelle che senti che i té f a, per faa che imparand da <f té me pòssa souppórtàa pazièntémènt la mia, che él Signour él\n\nVALEURS\nf005 = 0 (ERA- « être », imparfait, remplacé par STABA- (de STARE)) : était : èra\nf007 = 0 (Voyelle prothétique devant *sC initial) : stato : stata\nf010 = 0 (Debuccalisation: *F > *H) : fatigue : fadiga\nf011 = 0 (Chute de *F > *H > zéro) : fatigue : fadiga\nf012 = 0 (Diphtongaison de Ĕ, Ŏ toniques) : terra : tèrra\nf016 = 1 (ILLE grammaticalisé en article défini) : le roi, le premier : del prim\nf017 = 0 (IPSE grammaticalisé en article défini) : le roi, le premier : del prim\nf047 = 1 (TOTA > /tut(t)(a)/) : tutto : tutte, tutti\nf057 = 0 (n > 0 / V_V) : una : una\nf111 = 0 (Chute de la latérale dans l'article défini, *lo > /o/, *la > /a/) : le roi, le premier : del prim\nf120 = 0 (PRIMU(M) « premier » remplacé par *primariu(m)) : premier : prim\nf126 = 0 (D > r) : dopo : dopo, donna : donna",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 249,
+  "lieu": "San Pietro Apostolo",
+  "code": "14 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Papanti 1875, p. 166. Texte numérisé, non corrigé.",
+  "aide": "TEXTE\nOra mo' te vuagUu ra<5cuntare ca 'ntiampu dellu primu Re de Cipru, dopu chi Gottifrè de Buglione cunquistau la Terra Santa, vinne ca 'na gentile signora de Guascogna jiu *mperegrinaggiu a visitare lu Santu Sepulcru, e quandu ssi nde ^ tumava, arrivata a Cipru, fu aiEsa da 'na marnata de speranzuni chi la ficeru propiu 'nu vituperu; ed illa pe' chissu afl&iggianduse, senza ce potire trovare rìparu, penzau de jire duve la Be, mu Ili nde dava cuntu illu. Ma cierti le disseru ca vattia Y acqua allu mortaru, pecchi lu Be vivia tantu cuamu 'nu piacuru, senza fare bene a nessunu, chi nu' sulu nu' facia fare giustizia pe' Y autri, ma nemmenu ped illu, chi sse tenia tanti cuarni; tantu veni che tutti chilli chi avianu 'nu cuamu 'ncapu, ssi lu cacciavanu 'nsurtandu ad illu pe* dispiattu. Sentendu chisse cose, la donna disperata pe' nu' sse potire vindicare, pe' avire armenu 'na cunsulazione dell' affirigienza sua, risolviu de jire a stuzzicare i malanni dellu Re; e juta chiangiandu d' avanti d'illu, le disse: « Maestà mio, io nu' su- « gnu venuta ccà alla presienza tua, pe' me vindicane la 'ngiuria « chi m' hannu fattu a mia; ma, pe' mi nde cumpenzare *, ti priagu ^ mu me 'mpari ' cuamu fai pe' sufl&ire chille che sientu dine che « fannu a tie. 'Ccussl, dopu chi mi Y hai 'mparatu, iu puazzu suf- « frire cu' pacienza la mia; che, Diu lu sa, si lu poterà fare, ti la  < cederà cu' tuttu lu core, siendu che tu ti le sai 'nducire de 'sta  < manera. >  Lu Be, che finn a tandu era statu tantu liantu e tantu lundrune, cuamu unu chi si sviglia de lu suannu, 'ncignandu * della 'ngiuria fatta a chista donna, chi vindicau a meraviglia, diventau 'nu cane cu' tutti chilli chi doppu de tandu facianu qualche cosa cuntra Y unure della ciiruna ssua. \n\nVALEURS\nf005 = 0 (ERA- « être », imparfait, remplacé par STABA- (de STARE)) : était : era\nf007 = 0 (Voyelle prothétique devant *sC initial) : stato : statu\nf010 = 0 (Debuccalisation: *F > *H) : fait : facia, facianu, fare\nf011 = 0 (Chute de *F > *H > zéro) : fait : facia, facianu, fare\nf012 = 0 (Diphtongaison de Ĕ, Ŏ toniques) : terra : terra\nf016 = 1 (ILLE grammaticalisé en article défini) : le roi, le premier : dellu primu\nf017 = 0 (IPSE grammaticalisé en article défini) : le roi, le premier : dellu primu\nf019 = 0 (L > [r] entre voyelles) : consoler : cunsulazione\nf031 = 0 (Délabialisation de QUA- > *ka-) : quando : quandu\nf047 = 1 (TOTA > /tut(t)(a)/) : tutto : tutti, tuttu\nf075 = 1 (Chute de la consonne dans les imparfaits en -EBA- (2e groupe)) : faisait, disait : facianu, avait : avianu\nf111 = 0 (Chute de la latérale dans l'article défini, *lo > /o/, *la > /a/) : le roi, le premier : dellu primu\nf120 = 0 (PRIMU(M) « premier » remplacé par *primariu(m)) : premier : primu\nf126 = 0 (D > r) : dire : disse, disseru, dopo : doppu, dopu, donna : donna",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 250,
+  "lieu": "Assisi",
+  "code": "14 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "Papanti 1875, p. 531. Texte numérisé, non corrigé.",
+  "aide": "TEXTE\nÉte donca da sapene che al tiempo del primo Re de Cipro, doppo che Goffrè de Bujjone fico l'acquisto de Terra Santa, successe che 'na signora de Guascogna giede 'n pellegrinaggio al Sepolcro, e- 'n toU' artornasse de tolà, gionta a Cipro, je fu da certe malvivente fatta vergogna. E lia che de sta cosa 'n se podeva da' pace, pensò de gisse a lagna dal Re, ma je fii ditto da più d' uno che sprecaria la fattiga, perchè quel por' ome era tanto minchione che nun solamente 'n era bono a fa' giustizia taijaltre, ma lu 'nco' n'abbozzava de tutte le sorte senza fasse roscio: e si da quaduno je zompaveno le madonne, se sfogava a faje ogne dispetto e porcaria. Quanno la signora ebbe sentuto questo, disperata de la vendetta, per p<}&esse 'n po' consola del su' dolore, pensò almeno de mortifica quel bonomo de quel Re ; je giede piagnenno denanze e       7-^* 'J   532 «AGGI M0DEU:NI  disse; * Sii*nore mia, io nun viengo ne la tu' presenzia p' ave ven- -f detta de roflfesa che m'honno fatta, ma p' arrifazion de qaelk ^ te pmgo de 'nsegnamme corno fé tu a patì quelle che sento che tt te fonuo, acciò che 'mparanno da tene pozza io 'nco' pyjamme ^ \"n santa pace la mia, che Dio '1 sa s'io la vorrebbe arigalà ta < te che le se porta cusì bene. >  El Ke, che 'usino allora era stato accuse! poltrone, corno si se fusse ariscìituto dal sonno, comenzò dal gastigà l'offesa fatta ta sta donna ; eppò doppo si se trovone chi je ne facesse quaduna de quelle, doventone 'n vero dimogno, e chi je ne fice, ve so di' io che 'n re trovone più gusto. \n\nVALEURS\nf005 = 0 (ERA- « être », imparfait, remplacé par STABA- (de STARE)) : était : era\nf007 = 0 (Voyelle prothétique devant *sC initial) : stato : stato\nf010 = 0 (Debuccalisation: *F > *H) : fait : facesse, fatta\nf011 = 0 (Chute de *F > *H > zéro) : fait : facesse, fatta\nf012 = 0 (Diphtongaison de Ĕ, Ŏ toniques) : terra : terra, corpo, porta : porta\nf013 = 1 (Diphtongaison métaphonique de Ĕ, Ŏ toniques) : tempo : tiempo\nf016 = 1 (ILLE grammaticalisé en article défini) : le roi, le premier : del primo\nf017 = 0 (IPSE grammaticalisé en article défini) : le roi, le premier : del primo\nf019 = 0 (L > [r] entre voyelles) : douleur : dolore, consoler : consola\nf031 = 0 (Délabialisation de QUA- > *ka-) : quando : quanno\nf047 = 1 (TOTA > /tut(t)(a)/) : tutto : tutte\nf111 = 0 (Chute de la latérale dans l'article défini, *lo > /o/, *la > /a/) : le roi, le premier : del primo\nf120 = 0 (PRIMU(M) « premier » remplacé par *primariu(m)) : premier : primo\nf126 = 0 (D > r) : dire : disse, ditto, dopo : doppo, donna : donna",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie italienne",
+    "chi = [kj], ci = [tʃ], gn = [ɲ], z = [ts] ou [dz]",
+    "notes de chaque traducteur"
+   ]
+  ]
+ },
+ {
+  "rang": 251,
+  "lieu": "Moulinet",
+  "code": "7 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "ALP pt 95, formes en API de VerbaAlpina",
+  "aide": "f007 = 1 (Voyelle prothétique devant *sC initial) : étable [ɛstabi]\nf008 = 0 (Deletion of S in codas) : étable [ɛstabi]\nf019 = 0 (L > [r] entre voyelles) : colare [kulaʀ]\nf042 = 0 (Chute de -R à l'infinitif du 1er groupe) : écrémer [kʀamaʀ], colare [kulaʀ]\nf044 = 0 (Chute de L intervocalique) : colare [kulaʀ]\nf046 = 1 (O prétonique > [u]) : colare [kulaʀ]\nf089 = 1 (Chute de -E final à l'infinitif) : écrémer [kʀamaʀ], colare [kulaʀ]",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "formes",
+    "déjà en API",
+    "VerbaAlpina"
+   ]
+  ]
+ },
+ {
+  "rang": 252,
+  "lieu": "Ems-Domat, AIS 5",
+  "code": "10 valeurs",
+  "question": "Ces valeurs, relevées après coup, te conviennent-elles ?",
+  "ou": "AIS pt 5, formes en API de VerbaAlpina",
+  "aide": "f011 = 0 (Chute de *F > *H > zéro) : farine [freŋjɑ], feuille [fəʟ, fəʟɑ], fourmi [fuʀmikla, fuʀmiklɑs]\nf013 = 1 (Diphtongaison métaphonique de Ĕ, Ŏ toniques) : porc (AIS) [piɑrk]\nf016 = 1 (ILLE grammaticalisé en article défini) : article [lɑ, il]\nf017 = 0 (IPSE grammaticalisé en article défini) : article [lɑ, il]\nf034 = 0 (Rhotacisme de L > [r] après consonne) : pleuvoir [plovɑʀ, ploviʟ]\nf036 = 0 (*Cʎ- > ʎ-) : pleuvoir [plovɑʀ, ploviʟ]\nf037 = 0 (*Cʎ- > j-) : pleuvoir [plovɑʀ, ploviʟ]\nf041 = 0 (*Cʎ- > ʃ-) : pleuvoir [plovɑʀ, ploviʟ]\nf048 = 0 (Cacuminalisation de LL > [ɖɖ]) : poule (LL) [gɑʟeŋɑ, gɑʟɪŋɑs]\nf134 = 0 (L + yod > /x/) : feuille [fəʟ, fəʟɑ]",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les traits que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder pour ce lieu"
+   ]
+  ],
+  "cle": [
+   [
+    "formes",
+    "déjà en API",
+    "VerbaAlpina"
+   ]
+  ]
+ },
+ {
+  "rang": 253,
+  "lieu": "Suisse romande",
+  "code": "f012",
+  "question": "[pw], [kw] devant R + consonne valent-ils une diphtongaison de Ŏ (f012) ?",
+  "ou": "TPPSR, « la porte » et « la corde » ; étude 2025, point Treyvaux",
+  "aide": "Arconciel [pwɒrta], [kwɔrda] ; Avry-sur-Matran [pwɔrta], [kworda], mais [ɛrba] « herbe ». À Treyvaux, à quelques kilomètres, l'étude donne f012 = 0. J'ai codé 1 aux 12 lieux où deux mots ont [w].\n\nMon avis : garder 1, la forme est claire, et noter la divergence avec l'étude.",
+  "choix": [
+   [
+    "1",
+    "Oui, garder f012 = 1"
+   ],
+   [
+    "0",
+    "Non, [w] est un développement secondaire, mettre 0"
+   ],
+   [
+    "autre",
+    "À discuter en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "formes",
+    "en API",
+    "voir la source citée"
+   ]
+  ]
+ },
+ {
+  "rang": 254,
+  "lieu": "Engadine et Val Pellice",
+  "code": "f013",
+  "question": "La diphtongue de PORCU est-elle métaphonique (f013) ?",
+  "ou": "AIS 1088, « il porco »",
+  "aide": "Zuoz [pyɑrtɕ], Pomaretto [pyɑrk], contre [vɛnt] « vent ». L'étude donne f013 = 0 à ces deux points. PORCU a un -U final, d'où ma lecture métaphonique.\n\nMon avis : garder 1/0 ou 1 en Engadine ; à Pomaretto, la diphtongue peut être spontanée, comme en occitan, donc vider f013.",
+  "choix": [
+   [
+    "engadine",
+    "Oui en Engadine, vider à Pomaretto"
+   ],
+   [
+    "partout",
+    "Oui aux deux"
+   ],
+   [
+    "non",
+    "Non, vider f013 partout pour ce mot"
+   ]
+  ],
+  "cle": [
+   [
+    "formes",
+    "en API",
+    "voir la source citée"
+   ]
+  ]
+ },
+ {
+  "rang": 255,
+  "lieu": "Macerata, Palerme",
+  "code": "f116",
+  "question": "ND > [nn] (f116) : que faire quand les textes contredisent l'étude ?",
+  "ou": "Étude 2025 et Papanti 1875",
+  "aide": "Macerata : quanno, vennetta, piagnenno. Palerme : chiancennu. L'étude donne f116 = 0 aux deux points.\n\nMon avis : garder 1 dans le corpus. L'étude reste inchangée, la carte signale la divergence.",
+  "choix": [
+   [
+    "1",
+    "Garder 1 dans le corpus, divergence affichée"
+   ],
+   [
+    "0",
+    "Retirer nos valeurs à ces points"
+   ],
+   [
+    "autre",
+    "À discuter en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "nn",
+    "[nn]",
+    "graphie italienne"
+   ]
+  ]
+ },
+ {
+  "rang": 256,
+  "lieu": "Corio, Pomaretto, Nuoro",
+  "code": "f053",
+  "question": "Bétacisme (f053) : garder nos 0 contre l'étude ?",
+  "ou": "Étude 2025, AIS 144, 152 et 937, ALF 982",
+  "aide": "Corio [vakɑ], [vɛnt], [vɛl] ; Pomaretto [vatʃɐ], [vɛl], [valaddɐ]. L'étude donne f053 = 1, bétacisme, à ces points. À Nuoro, [vakka] est dans la même situation, mais l'alternance [b] / [v] selon la position y est connue.\n\nMon avis : garder 0 à Corio et Pomaretto, vider à Nuoro, où V initial de l'AIS suit un article.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "tout",
+    "Garder 0 aux trois"
+   ],
+   [
+    "rien",
+    "Retirer nos valeurs aux trois"
+   ]
+  ],
+  "cle": [
+   [
+    "formes",
+    "en API",
+    "voir la source citée"
+   ]
+  ]
+ }
+]

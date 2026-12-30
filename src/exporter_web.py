@@ -14,6 +14,7 @@ from multiprocessing import Pool
 import numpy as np
 
 import carte
+import familles
 from carte import CADRE, FAISCEAUX, FONDS, LIGNES, NUM, PLEIN, RAPPEL, ROMANS, TIRETS, VILLES, xy
 from maillage import RACINE, charger_geonames, localiser_etude
 
@@ -78,7 +79,7 @@ def relier(segments):
 def trace(pts, masque):
     pts = [p for p in pts if p["v"] in NUM]
     if not pts: return {}
-    seg = carte.isoglosse(np.array([(p["x"], p["y"]) for p in pts]), np.array([NUM[p["v"]] for p in pts]))
+    seg = carte.isoglosse(np.array([(p["x"], p["y"]) for p in pts]), np.array([NUM[p["v"]] for p in pts]), masque)
     classes = defaultdict(list)
     for a, b, d in seg:
         x, y = int((a[0] + b[0]) / 2), int((a[1] + b[1]) / 2)
@@ -113,15 +114,38 @@ def exporter(cle):
         lon, lat = lonlat(p["x"], p["y"])
         points.append(dict(lieu=p["lieu"], v=p["v"], lon=lon, lat=lat, origine=p["origine"], source=source(p),
                            detail=p["detail"], contraire=int(p.get("contraire", 0))))
+    iso = {k: trace(j, MASQUE) for k, j in jeux.items()}
     (SORTIE / "traits" / f"{cle}.json").write_text(json.dumps(dict(
-        id=cle, points=points, iso={k: trace(j, MASQUE) for k, j in jeux.items()}, manque=manque), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    return cle, points
+        id=cle, points=points, iso=iso, manque=manque), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return cle, (points, iso["tout"])
 
 
 def preparer():
     global NOMS, ETUDE, MASQUE, AVEUGLE
     NOMS, _ = charger_geonames()
     ETUDE, MASQUE, AVEUGLE = localiser_etude(NOMS)[0], terre(), aveugle()
+
+
+def fusionner(famille, faits):
+    """Une carte par famille de traits : à chaque emplacement, les aboutissements déduits de l'ensemble des traits."""
+    rubrique, titre, exemple, _, _, isos = familles.FAMILLES[famille]
+    lieux = defaultdict(lambda: defaultdict(list))
+    for t in familles.traits(famille):
+        for p in faits.get(t, ((), {}))[0]:
+            if p["v"] in NUM: lieux[p["lon"], p["lat"]][t].append(p)
+    points = []
+    for (lon, lat), T in lieux.items():
+        v = {t: P[0]["v"] if len({p["v"] for p in P}) == 1 else "1/0" for t, P in T.items()}
+        if not (a := familles.classer(famille, v)): continue
+        P = [p for ps in T.values() for p in ps]
+        notes = dict.fromkeys(p["detail"] for p in P)       # le même mot sert souvent à plusieurs traits
+        points.append(dict(lieu=P[0]["lieu"], lon=lon, lat=lat, v=a, source=P[0]["source"], traits=v,
+                           origine=next((o for o in ("étude", "confirmé", "ALF", "atlas") if any(p["origine"] == o for p in P)), P[0]["origine"]), detail="\n".join(list(notes)[:4])))
+    (SORTIE / "familles" / f"{famille}.json").write_text(json.dumps(dict(points=points, isos=[dict(id=t, nom=n, iso=faits[t][1]) for t, n in isos if t in faits]),
+                                                                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    compte = Counter(a for p in points for a in p["v"])
+    return dict(id=famille, rubrique=rubrique, titre=titre, exemple=exemple, total=len(points), traits=familles.traits(famille),
+                aboutissements=[dict(nom=a, couleur=c, suite=int(s), n=compte[a]) for a, (c, s) in familles.legende(famille).items() if compte[a]])
 
 
 def fond():
@@ -170,22 +194,22 @@ def main():
         for t in R[0].keys() & {x["id"] for x in traits}: mots[t][R[0]["carte"]] = R[0]["titre"].lower()
     mots = {t: m for t, m in mots.items() if len(m) > 1}
 
-    (SORTIE / "traits").mkdir(parents=True, exist_ok=True)
+    for d in ("traits", "familles"): (SORTIE / d).mkdir(parents=True, exist_ok=True)
     fond()
     cles = sys.argv[1:] or [t["id"] for t in traits] + [f"{t}_{c}" for t, m in mots.items() for c in m]
     with Pool(6, preparer) as pool: faits = dict(pool.imap_unordered(exporter, cles))
     if not sys.argv[1:]:
         for t in traits:
-            o = Counter("etude" if p["origine"] == "étude" else "revoir" if p["origine"] in A_REVOIR else "confirme" for p in faits[t["id"]])
+            o = Counter("etude" if p["origine"] == "étude" else "revoir" if p["origine"] in A_REVOIR else "confirme" for p in faits[t["id"]][0])
             t.update(etude=o["etude"], confirme=o["confirme"], revoir=o["revoir"], mots=mots.get(t["id"], {}))
         # une ligne par point, pour le bilan : longitude, latitude, valeur, 0 étude, 1 corpus confirmé, 2 corpus à revoir
         tout = {t["id"]: [[p["lon"], p["lat"], p["v"], 0 if p["origine"] == "étude" else 2 if p["origine"] in A_REVOIR else 1]
-                          for p in faits[t["id"]] if p["v"] in NUM] for t in traits}
+                          for p in faits[t["id"]][0] if p["v"] in NUM] for t in traits}
         for nom, d in (("tout", tout), ("index", dict(
-                traits=traits, villes=[[n, *c] for n, c in VILLES.items()], biblio=bibliographie(),
+                traits=traits, familles=[fusionner(f, faits) for f in familles.FAMILLES], villes=[[n, *c] for n, c in VILLES.items()], biblio=bibliographie(),
                 faisceaux=[dict(titre=n, traits=[dict(id=t, nom=x, couleur=c) for (t, x), c in zip(T.items(), LIGNES)]) for n, T in FAISCEAUX]))):
             (SORTIE / f"{nom}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{len(faits)} cartes, {sum(map(len, faits.values()))} points -> {SORTIE.relative_to(RACINE)}")
+    print(f"{len(faits)} cartes, {sum(len(p) for p, _ in faits.values())} points -> {SORTIE.relative_to(RACINE)}")
 
 
 if __name__ == "__main__":

@@ -25,11 +25,12 @@ MOTS = {
     "chaîne": "ALF221", "chèvre": "AIS1079 ALP763 ASLEF1095", "lait": "AIS1199 ALD-I348! ALF746 ALJA675 ALP720", "lune": "AIS361 ALF788",
     "loup": "AIS434 ALF783", "lard": "AIS1095 ALF753", "mulet": "AIS1067", "cru": "AIS992 AIS993", "farine": "AIS255 ALF539", "foin": "ALD-I252 ALF586",
     "feuille": "AIS562 ALF559", "fourmi": "AIS464 ALF605", "épine": "AIS563 ALF476", "guêpe": "AIS463 ALF672", "épine (ALF)": "ALF476", "guêpe (ALF)": "ALF672", "écorce": "AIS564 ALF442", "mouche": "AIS477",
-    "étable": "AIS1165 ALJA644", "été": "AIS312 ALF491", "août": "AIS323 ALF47", "bois": "AIS530", "colare": "AIS1201 ALD-I139 ASLEF3930", "salare": "AIS1217", "sel": "AIS1009",
+    "étable": "AIS1165 ALJA644 ALP704", "été": "AIS312 ALF491", "août": "AIS323 ALF47", "bois": "AIS530", "colare": "AIS1201 ALD-I139 ASLEF3930 ALP722", "salare": "AIS1217", "sel": "AIS1009",
     "macinare": "AIS254", "tuonare": "AIS396", "aile": "ALF18", "veau": "AIS1046! ALD-I791! ALJA595 ALP672", "veaux": "ALD-I791*", "agneau": "AIS1071 ALF11 ALJA717",
     "oiseau": "AIS513", "soleil": "AIS360 ALF1241", "oignon": "AIS1368", "cerise": "AIS1282 ALF217", "pleuvoir": "AIS366", "pluie": "ALF1039", "fleur": "ALF582 AIS256",
     "glace": "AIS381 ALF647", "gland": "AIS593 ALF648", "poivre": "AIS1010", "ortie": "AIS622", "vinaigre": "AIS1011", "vent": "AIS399 ALF1369", "vallée": "AIS428",
-    "pain": "AIS986", "grenouille": "AIS453", "poule": "AIS1122", "mars": "AIS318", "pré": "AIS1415 ALF1087 ASLEF3608", "montagne": "AIS421 ALF874", "racine": "AIS558"}
+    "pain": "AIS986", "grenouille": "AIS453", "poule": "AIS1122", "mars": "AIS318", "pré": "AIS1415 ALF1087 ASLEF3608", "montagne": "AIS421 ALF874", "racine": "AIS558",
+    "terre": "AIS420", "herbe": "ALF686", "porc": "ALF1061", "porc (AIS)": "AIS1088", "poule (LL)": "AIS1122", "écume": "ALP721 ALJA687", "présure": "ALP735 ALJA707", "fromage": "ALP769 ALP738 ALJA706", "écrémer": "ALP733"}
 V = "[aeiouyøœɔɛɪʊʏʉæɑɒəɐɞʌ]"
 N = "\u0303"
 CH = "ts|tʃ|tjʃ|tɕ|cç|tç|cʃ|kç|kʲ|kɣ|c|st(?=[ɛøœaəã])|s|ʃ|ɕ|ç|tθ|θ|h"
@@ -46,18 +47,23 @@ SI = "[sʃzʒɕɿ]"
 def sc(un, zero, mots): return {m: ((SC[m] if SC[m][0] == "^" else "^" + SC[m]) % un, (SC[m] if SC[m][0] == "^" else "^" + SC[m]) % zero) for m in mots}
 FA = {"farine": f"^f{V}?r{V}*n", "lune": f"^[lʎʟ]{V}*n", "épine (ALF)": f"pj?{V}*n", "guêpe (ALF)": f"^(?:g|v|w|b){V}+j?{SI}?p", "aile": "^[aɑɔ][lrɾ]", "chèvre": "[vbw][rʀ]", "étable": f"^{SI}t{V}l", "grenouille": f"^[rʀ]{V}+n"}
 def final(un, zero): return {m: (f"{x}(?:{un})$", f"{x}(?:{zero})$") for m, x in FA.items()}
-INF = {"colare": "^k[ouʊɔ]e?[lɭrɾ]?", "salare": "^[sʃhɕ][aɑ][lrɾ]", "macinare": "^m[aɑ][zʒsʃh][eiɪə]?n", "tuonare": "^tr?[ouʊɔøœ][nŋ]"}
+INF = {"écrémer": f"^{V}?s?k[rʀ]{V}m", "colare": "^k[ouʊɔ]e?[lɭrɾʀ]?", "salare": "^[sʃhɕ][aɑ][lrɾ]", "macinare": "^m[aɑ][zʒsʃh][eiɪə]?n", "tuonare": "^tr?[ouʊɔøœ][nŋ]"}
 PJ = f"p[jç]{V}"
 
 REGLES = {
     "f003": ca(CH, "k(?!j)|kh"),
     "c02a": ca(S, TS), "c02b": ca("s|ʃ|ɕ|θ|ç", "ts|tʃ|tjʃ|tɕ|cç|tç|c|tθ"), "f136": ca("θ", "ts|tʃ|tjʃ|tɕ|cç|tç|c|s|ʃ|ɕ|ç"),
-    "f007": {"épine": (f"^[eɛiɪəøœa]j?{SI}?[pfx]", f"^{SI}p"), "écorce": (f"^[eɛiɪəøœa]j?{SI}?[kg]", f"^{SI}k")},
-    "f008": {**sc("", SI, ("guêpe", "écorce", "mouche")), "épine": (f"^[eɛiɪəøœa]j?[pfx]{V}", f"^{V}?{SI}[pf]")},
-    "f010": {m: ("^h", "^f") for m in ("farine", "foin", "feuille", "fourmi")},
+    "f007": {"épine": (f"^[eɛiɪəøœa]j?{SI}?[pfx]", f"^{SI}p"), "écorce": (f"^[eɛiɪəøœa]j?{SI}?[kg]", f"^{SI}k"), "étable": (f"^[eɛiɪəøœ]j?{SI}?t{V}", f"^{SI}t{V}"), "écume": (f"^[eɛiɪəøœ]{SI}?k{V}", f"^{SI}k{V}")},
+    "f008": {**sc("", SI, ("guêpe", "écorce", "mouche")), "épine": (f"^[eɛiɪəøœa]j?[pfx]{V}", f"^{V}?{SI}[pf]"), "étable": (f"^[eɛiɪəøœ]j?t{V}", f"^{V}?j?{SI}t{V}"), "écume": (f"^[eɛiɪəøœ]k{V}", f"^{V}?{SI}k{V}")},
+    "f010": {**{m: ("^h", "^f") for m in ("farine", "foin", "feuille", "fourmi")}, "fromage": (f"^h[rʀ]{V}m", f"^f[rʀ]{V}m")},
+    "f011": {**{m: (VIDE, "^[fh]") for m in ("farine", "foin", "feuille", "fourmi")}, "fromage": (VIDE, f"^[fh][rʀ]{V}m")},
+    # syllabe fermée : la diphtongue n'y est pas celle de la syllabe libre (type « cuore »)
+    "f012": {"terre": (f"^t(?:j|i|ɪ)[eɛaɑæ]r+{V}$", f"^t[eɛæ]r+{V}$"), "herbe": ("^j[eɛ]rb", "^[eɛa]rb"), "porc": (f"^p(?:w|ɥ|u|j|i|y){V}(?:[rʀ]|k|ᵏ|t|$)", "^p[oɔ][rʀ][ktsʃᵏ]?$")},
+    "f013": {"vent": (f"^v[jiɪ][eɛæ]n", "^v[eɛæ]n"), "porc (AIS)": (f"^p[wɥuijy][aɑɐeɛ][rʀ](?:k|t|ʃ|s)", "^p[oɔ][rʀ](?:k|t|ʃ|s|θ)\\S?s?[ouʊi]?$")},
+    "f016": {"article": ("l", VIDE)}, "f017": {"article": (VIDE, "l")},
     "f015": {m: ("^ʎ", "^[lʟɫ]") for m in ("lune", "loup", "lard")},
     "f018": {"grenouille": (f"^ʀ{V}", f"^r{V}"), "racine": (f"^ʀ{V}", f"^r{V}")},                        # AIS seulement, l'ALF ne distingue pas toujours
-    "f019": {"colare": ("^k[ouʊɔ][rɾ][aɑɛe]", "^k[ouʊɔ][lɭ]˺?[aɑɛe]"), "aile": (f"^[aɑɔ][rɾ]{V}+$", f"^[aɑɔ][lɿ]{V}+$"), "salare": ("^[sʃhɕ][aɑ][rɾ][aɑɛe]", "^[sʃhɕ][aɑ]l[aɑɛe]")},
+    "f019": {"colare": ("^k[ouʊɔ][rɾʀ][aɑɛe]", "^k[ouʊɔ][lɭ]˺?[aɑɛe]"), "aile": (f"^[aɑɔ][rɾ]{V}+$", f"^[aɑɔ][lɿ]{V}+$"), "salare": ("^[sʃhɕ][aɑ][rɾ][aɑɛe]", "^[sʃhɕ][aɑ]l[aɑɛe]")},
     "f021": {"chaudière": (f"^(?:k|{CH})j?(?:[aɑɔo][uʊw]|[uʊo])(?:[dð]|l$)", f"^(?:k|{CH})j?[aɑouʊ][lɫɭ][dð]")},
     "f025": {m: ("[^jiɪ][eɛ]$", f"[oɔøœ]$|[eɛ][wuʊlɫʎrt]$") for m in ("veau", "agneau")},
     "f026": {m: ("(?:v|ɲ|d)[jʝ]?[oɔøœ]$", "[eɛ][lɫʎwuʊrt]?$") for m in ("veau", "agneau")},
@@ -66,7 +72,12 @@ REGLES = {
     "f032": {"oignon": (f"^ʃ{V}", f"^(?:tʃ|ts|s|θ|tθ|tɕ){V}"), "cerise": (f"^ʃ{V}", f"^(?:tʃ|ts|s|θ|tθ|tɕ){V}")},
     "f135": {"oignon": (f"^t?θ{V}", f"^(?:tʃ|ts|s|ʃ|tɕ){V}"), "cerise": (f"^t?θ{V}", f"^(?:tʃ|ts|s|ʃ|tɕ){V}")},
     "f144": {"oignon": (f"^(?:ʃ|tʃ|ts|s|θ|tθ|tɕ){V}", f"^k{V}"), "cerise": (f"^(?:ʃ|tʃ|ts|s|θ|tθ|tɕ){V}", VIDE)},          # « kerscha », emprunt à l'alémanique
-    "f033": {"lune": ("^[lʎʟ][yʏøœ]", "^[lʎʟ][uʊo]"), "mulet": ("^m[yʏøœ]+[lj]", "^m[uʊ]+[lj]"), "cru": ("^kr[yʏøœ]", "^kr[uʊo]")},
+    "f033": {"lune": ("^[lʎʟ][yʏøœ]", "^[lʎʟ][uʊo]"), "mulet": ("^m[yʏøœ]+[lj]", "^m[uʊ]+[lj]"), "cru": ("^kr[yʏøœ]", "^kr[uʊo]"), "écume": ("k[yʏ]m", "k[uʊ]m"), "présure": ("p[rʀ].z[yʏøœ][rʀɹ]", "p[rʀ].z[uʊ][rʀɹ]")},
+    "f034": {m: ("^[pfkh][rɾʀ]", "^[pfkh][lʎjçɭ]") for m in ("pluie", "pleuvoir")} | {"fleur": ("^fr[ouøœ]", "^f[lʎj]")},
+    "f036": {m: (f"^ʎ{V}", "^(?:p|k|tʃ|c|ʃ)") for m in ("pluie", "pleuvoir")}, "f037": {m: (f"^j{V}", "^(?:p|k|tʃ|c|ʃ|ʎ)") for m in ("pluie", "pleuvoir")},
+    "f041": {**{m: (f"^ʃ{V}", "^(?:p|k|tʃ|c|ʎ|j)") for m in ("pluie", "pleuvoir")}, "fleur": ("^ʃ[uʊoø]r", "^f[lʎjr][ouøœ]")},
+    "f048": {"veau": ("[eɛ]ɖ+[ou]?$", "^[vb](?!.*[eɛ]ɖ+[ou]?$).*[eɛ]"), "poule (LL)": ("ɖ", f"^(?:g|dʒ|dʑ|j|k|ɟ){V}[lʟɭ]")},
+    "f134": {"feuille": (f"^[fhɸ]{V}.*[xχ]", f"^[fhɸ].*(?:ʎ|j|ʟ|ʝ){V}?s?$")},
     "f035": {"pleuvoir": (f"^(?:p[jçʎʃ]|tʃ|ʃ|c|kj){V}", "^pl"), "pluie": (f"^(?:p[jçʎθʃ]|tʃ|ʃ|kj){V}", "^pl"), "fleur": (f"^(?:f[jʎ]|ʃ|ɕ|sj|hj){V}", "^(?:fl|hl)"),
              "glace": (f"^(?:gʎ|gj|dʒj?|dʑ|dj|ʎ|j|ʒ){V}", f"^[gd]l{V}"), "gland": (f"^a?(?:gʎ|gj|dʒj?|dʑ|dj|ʎ|j|ʒ){V}", f"^a?gl{V}")},
     "f038": {"pleuvoir": (f"^(?:{PJ}|tʃ|kj|c)", "^p[lʎ]"), "pluie": (f"^(?:{PJ}|tʃ|kj|c)", "^p[lʎ]")},
@@ -75,8 +86,8 @@ REGLES = {
     # accent noté « ' » devant la voyelle : les infinitifs se distinguent ainsi de la 3e personne
     "f042": {m: (f"@{x}'[aɑæɐɛe]$", f"@{x}'[aɑæɐɛe][rʀɾl][eiɪə]?$") for m, x in INF.items()},
     "f089": {m: (f"@{x}'[aɑæɐɛe][rʀɾl]?$", f"@{x}'[aɑæɐɛe]r+[eiɪəu]$") for m, x in INF.items()},
-    "f044": {"colare": ("^k[ouʊɔ]e?˺?[ij]?[aɑɛe]", "^k[ouʊɔ][lɭrɾ]˺?[aɑɛe]"), "aile": (f"^aa$", f"^[aɑɔ][lrɾɿ]{V}+$")},
-    "f046": {"colare": ("^k[uʊ][lɭrɾ]", "^k[oɔ][lɭrɾ]"), "fourmi": ("^f[uʊ]r", "^f[oɔ]r"), "montagne": (f"^m[uʊ]{N}? ?[nŋ]?t[aɑɔ]", f"^m[oɔ]{N}?n?t[aɑɔ]")},
+    "f044": {"colare": ("^k[ouʊɔ]e?˺?[ij]?[aɑɛe]", "^k[ouʊɔ][lɭrɾʀ]˺?[aɑɛe]"), "aile": (f"^aa$", f"^[aɑɔ][lrɾɿ]{V}+$")},
+    "f046": {"colare": ("^k[uʊ][lɭrɾʀ]", "^k[oɔ][lɭrɾʀ]"), "fourmi": ("^f[uʊ]r", "^f[oɔ]r"), "montagne": (f"^m[uʊ]{N}? ?[nŋ]?t[aɑɔ]", f"^m[oɔ]{N}?n?t[aɑɔ]")},
     "f051": {"fourmi": (f"^f.*m[iɪyøʏe]+(?:[gɣ]{V}*|j?[aɑɐəɛeɔ])$", f"^f.*m[iɪyøʏe]+k{V}$"), "ortie": (f"^[ouʊyʏøɔ]rt[iɪyøʏe]+(?:[gɣ]{V}*|j?[aɑɐəɛeɔ])$", f"^[ouʊyʏøɔ]rt[iɪyøʏe]+k{V}$"),
              "chèvre": (f"^(?:k|{CH})j?{V}+[vwb]{V}?[rʀ]", f"^kr?{V}p|^k{V}rp"), "poivre": (f"^p{V}+j?[vbw]", f"^p{V}+p"), "vinaigre": (f"^{V}?[zʒðdʃ]{V}+[dð]?{V}?t?$", f"^{V}?(?:tʃ|ts|ʃ)?{V}t[ouʊə]$"),
              "loup": (f"^l{V}+[vb]{V}$", f"^l{V}+p[oueəaʊ]$")},
@@ -130,6 +141,7 @@ def lire():
             enonces[ATLAS[r["atlas"]], r["point"], mot, r["enonce"]].append((norme(r["api"]), norme(r["api"], True), r["notation"]))
     F = defaultdict(lambda: defaultdict(list))
     for (a, p, mot, _), f in enonces.items():
+        if len(f) > 1: F[a, p]["article"] += [x for x in f if re.fullmatch(f"[lʟɭ]{V}|{V}[lʟɭ]", x[0])]
         F[a, p][mot] += [x for x in f if not ARTICLE.fullmatch(x[0])] or f         # l'article seulement s'il est seul
     P = {}
     for r in csv.DictReader(open(DOSSIER / "points.csv", encoding="utf-8")): P[ATLAS[r["atlas"]], r["point"]] = r["localite"], float(r["lat"]), float(r["lon"])
@@ -154,6 +166,7 @@ def coder(F):
             if trait in VETO and any(re.search(VETO[trait][1], f[0]) for m in VETO[trait][0] for f in mots.get(m, ())): v = ""
             if trait in SUBORDONNE and sortie.get((p, SUBORDONNE[trait]), "0")[0] == "0": v = ""
             if v: sortie[p, trait] = v, un, zero
+        if sortie.get((p, "f013"), "0")[0] != "0" and sortie.get((p, "f012"), "0")[0] != "0": del sortie[p, "f013"]      # diphtongue spontanée
     return sortie, classes
 
 

@@ -115,20 +115,32 @@ def surface(P, V, X, Y):
     return (w * V).sum(-1) / w.sum(-1)
 
 
-def isoglosse(P, V):
-    """Segments où la surface passe par 0,5 (marching squares), avec la distance au plus éloigné des deux camps."""
+MAILLES = {}        # masque, calculé une fois par processus
+
+
+def isoglosse(P, V, terre=None):
+    """Segments où la surface passe par 0,5 (marching squares), avec la distance au plus éloigné des deux camps.
+    terre : masque au km [y, x] ; ailleurs, rien n'est calculé."""
     xs, ys = np.arange(0, xy(0, CADRE[1])[0], PAS), np.arange(0, xy(CADRE[2], 0)[1], PAS)
-    dx2 = (xs[:, None] - P[:, 0]) ** 2 + 64.     # même calcul que surface(), ligne par ligne : cinq fois plus rapide
-    def ligne(y):
-        w = dx2 + (y - P[:, 1]) ** 2
+    utile = np.ones((len(ys), len(xs)), bool)
+    if terre is not None:       # mailles à moins de deux pas d'une terre, pour que la côte soit complète
+        if id(terre) not in MAILLES:
+            MAILLES[id(terre)] = np.array([[terre[max(0, int(y) - 2 * PAS):int(y) + 2 * PAS, max(0, int(x) - 2 * PAS):int(x) + 2 * PAS].any() for x in xs] for y in ys])
+        utile = MAILLES[id(terre)]
+    dx2 = ((xs[:, None] - P[:, 0]) ** 2 + 64.).astype(np.float32)     # même calcul que surface(), ligne par ligne : cinq fois plus rapide
+    py, V32 = P[:, 1].astype(np.float32), V.astype(np.float32)
+    Z = np.full(utile.shape, np.nan)
+    for i, y in enumerate(ys):
+        if not utile[i].any(): continue
+        w = dx2[utile[i]] + (np.float32(y) - py) ** 2
         w = 1 / (w * w)
-        return w @ V / w.sum(-1)
-    Z = np.array([ligne(y) for y in ys]) - .5 + 1e-9
+        Z[i, utile[i]] = w @ V32 / w.sum(-1) - .5 + 1e-9
     non, oui = P[V <= .5], P[V >= .5]
     if not len(non) or not len(oui): return []
     seg = []
     coins = sum((Z > 0)[a:len(ys) - 1 + a, b:len(xs) - 1 + b].astype(int) for a in (0, 1) for b in (0, 1))
-    for i, j in zip(*np.where((coins > 0) & (coins < 4))):
+    connus = sum(np.isfinite(Z)[a:len(ys) - 1 + a, b:len(xs) - 1 + b].astype(int) for a in (0, 1) for b in (0, 1))
+    for i, j in zip(*np.where((coins > 0) & (coins < 4) & (connus == 4))):
         c = [(xs[j], ys[i], Z[i, j]), (xs[j + 1], ys[i], Z[i, j + 1]), (xs[j + 1], ys[i + 1], Z[i + 1, j + 1]), (xs[j], ys[i + 1], Z[i + 1, j])]
         t = [(a[0] + (b[0] - a[0]) * a[2] / (a[2] - b[2]), a[1] + (b[1] - a[1]) * a[2] / (a[2] - b[2]))
              for a, b in zip(c, c[1:] + c[:1]) if (a[2] > 0) != (b[2] > 0)]

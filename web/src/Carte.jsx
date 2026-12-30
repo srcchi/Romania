@@ -21,8 +21,8 @@ const LIMITES = [[-45, 20], [55, 63]]
 const TRAITS = { plein: { l: 2.6 }, tirets: { l: 1.8, d: [3, 2] }, points: { l: 1.1, d: [2, 3] } }
 const LIGNE_RONDE = { 'line-join': 'round' }
 
-function icones(carte) {
-  for (const [g, { forme, creux }] of Object.entries(GROUPES)) for (const [v, couleurs] of Object.entries(VALEURS)) {
+function icones(carte, valeurs) {
+  for (const [g, { forme, creux }] of Object.entries(GROUPES)) for (const [v, couleurs] of Object.entries(valeurs)) {
     const c = document.createElement('canvas')
     c.width = c.height = 48
     const x = c.getContext('2d')
@@ -41,6 +41,11 @@ function icones(carte) {
       x.lineWidth = 3.4
       creux ? x.stroke(trace) : x.fill(trace)
       x.restore()
+      if (!couleurs.suite?.[moitie]) continue      // étape suivante d'une série : point central, lisible sans la couleur
+      x.beginPath()
+      x.arc(couleurs[0] === couleurs[1] ? 12 : 8.5 + 7 * moitie, 12, 2.4, 0, 7)
+      x.fillStyle = '#191919'
+      x.fill()
     }
     const nom = `${g}|${v}`
     if (!carte.hasImage(nom)) carte.addImage(nom, x.getImageData(0, 0, 48, 48), { pixelRatio: 2 })
@@ -104,13 +109,13 @@ function Isoglosse({ id, iso, couleur }) {
   )
 }
 
-function Fiche({ groupe, biblio, complet }) {
+function Fiche({ groupe, biblio, complet, valeurs }) {
   return groupe.map((p, i) => {
     const ref = complet && biblio?.[p.source]
     return (
       <article className="fiche" key={i}>
         <h4>{p.lieu}</h4>
-        <p className="fiche-valeur"><i style={pastille(p.v)} /><b>{p.v}</b> {VALEURS[p.v][2]}</p>
+        <p className="fiche-valeur"><i style={pastille(p.v, valeurs)} />{valeurs === VALEURS && <b>{p.v}</b>} {valeurs[p.v][2]}</p>
         <p className="fiche-origine">{ORIGINES[p.origine]}{p.origine !== 'étude' && (groupeDe[p.origine] === 'confirme' ? ', valeur confirmée' : ', valeur à revoir')}{p.contraire ? ', contraire à son voisinage' : ''}</p>
         <p className="api">{p.detail}</p>
         {ref && <p className="fiche-ref">{ref.ref}{ref.lien && <> <a href={ref.lien} target="_blank" rel="noreferrer">Ouvrir la source</a></>}</p>}
@@ -120,12 +125,14 @@ function Fiche({ groupe, biblio, complet }) {
 }
 
 /** Carte : points et isoglosses. `vue` et `setVue` viennent du parent, pour synchroniser deux cartes. */
-export default function Carte({ titre, points = [], isos, villes, biblio, vue, setVue, cible, cernes, couverts, children }) {
+export default function Carte({ titre, points = [], isos, villes, biblio, vue, setVue, cible, cernes, couverts, valeurs = VALEURS, children }) {
   const [pret, setPret] = useState(false)
   const [survol, setSurvol] = useState(null)
   const [fixe, setFixe] = useState(null)
   useEffect(() => { setSurvol(null); setFixe(null) }, [points])
   useEffect(() => { if (cible) setFixe([cible]) }, [cible])
+
+  useEffect(() => { if (pret) icones(pret, valeurs) }, [pret, valeurs])
 
   const donnees = useMemo(() => collection(points.map((p, i) => point(p, {
     i, icone: `${groupeDe[p.origine]}|${p.v}`, rang: p.v === '?' ? 0 : p.origine === 'étude' ? 3 : p.v === '1/0' ? 2 : 1 }))), [points])
@@ -151,7 +158,7 @@ export default function Carte({ titre, points = [], isos, villes, biblio, vue, s
     <div className="carte" role="region" aria-label={titre}>
       <Map {...vue} onMove={(e) => setVue(e.viewState)} mapStyle={STYLE} maxBounds={LIMITES} minZoom={3.5} maxZoom={12}
         dragRotate={false} pitchWithRotate={false} touchPitch={false} attributionControl={false}
-        onLoad={(e) => { icones(e.target); e.target.touchZoomRotate.disableRotation(); setPret(true) }}
+        onLoad={(e) => { icones(e.target, valeurs); e.target.touchZoomRotate.disableRotation(); setPret(e.target) }}
         onMouseMove={survoler} onMouseOut={() => setSurvol(null)} onClick={(e) => { setFixe(sousPointeur(e)) }}
         cursor={survol ? 'pointer' : 'grab'}>
         <NavigationControl showCompass={false} position="top-right" />
@@ -174,7 +181,7 @@ export default function Carte({ titre, points = [], isos, villes, biblio, vue, s
         {bulle && (
           <Popup longitude={bulle[0].lon} latitude={bulle[0].lat} offset={12} maxWidth="340px" closeOnClick={false}
             closeButton={!!fixe} onClose={() => setFixe(null)} className={fixe ? 'fixe' : 'survol'} focusAfterOpen={false}>
-            <Fiche groupe={bulle} biblio={biblio} complet={!!fixe} />
+            <Fiche groupe={bulle} biblio={biblio} complet={!!fixe} valeurs={valeurs} />
             {!fixe && <p className="aide">Cliquer pour garder la fiche et voir la référence</p>}
           </Popup>
         )}

@@ -1,6 +1,6 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 31258 lignes au 30/12/2026 : 2606 confirmées, **28652 à revoir**, dont 1756 des TPPSR, 2928 de Papanti , 13158 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 1691 de l'ALPI, 2291 de l'atlas sonore (oïl), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 47214 lignes au 31/12/2026 : 2606 confirmées, **44608 à revoir**, dont 2643 des TPPSR, 7288 de Papanti, 16864 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 2566 de l'ALPI, 2291 de l'atlas sonore (oïl), 5976 de l'atlas sonore (reste du domaine, AtlR), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
 **Contrôle terminé** : 60 lignes au hasard relues à l'aveugle par Sami sur l'image de la source (`data/brut/controle/`), 58 valeurs conservées. Erreur estimée à 3 %, intervalle de confiance à 95 % de 0,4 à 11,5 %. Le contrôle ne mesure ni les oublis ni les extractions automatiques.
 
@@ -242,3 +242,16 @@ Pages lues sur scan : 20 à 26, 29 à 38, 313 ; dans le texte numérisé : 27, 2
 - **Vide :** o02 à Mazelay (h « guttural », son entre [j] et [ʃ]) ; c02a et c02b à Mandray (graphie « cht »).
 - **Cause des erreurs d'o02 :** codé sur les mots isolés des p. 25-27, sans les listes par commune des p. 29 à 38.
 - **Conformes à la source :** 318 des 357 valeurs de départ. Elles restent « à revoir » tant que Sami ne les a pas validées. f003, c02a et c02b reposent sur la graphie de correspondants, souvent un seul mot par commune ; o02 à Crévic et Saint-Amé sur un ou deux mots.
+
+## Réanalyse des sources déjà codées (31/12/2026)
+
+Demande de Sami : chercher dans les sources déjà utilisées les autres traits que leurs mots permettent de trancher. 15956 valeurs nouvelles, détail dans `docs/autres_zones.md`. Lot 243-256 à répondre.
+
+- **Trois valeurs « à revoir » changées** avec les nouveaux mots de VerbaAlpina : Nonio f007 (0 devient `1/0`), Bruzolo f008 (`1/0` devient 0), Pontechianale f007 (1 devient `1/0`). Aucune valeur confirmée n'a bougé.
+- **Écarts avec l'étude, deux valeurs gardées.** Papanti : f126 et f111 à Naples et Palerme, f116 à Macerata, Treia et Palerme, f019 à Rome, f101 à Valperga et Corio, f012 à Spilimbergo. Fable : 29 écarts pour 839 accords. VerbaAlpina : 24 pour 335.
+- **ALPI, f111** : l'étude met 0 à Vilalba, l'ALPI a *o* dans toute la Galice. Article lu dans la transcription orthographique du jeu, pas en API.
+- **ALPI, f116 à Grândola** : 1 sur une seule forme, [ɐβɐnunaɾu], isolée au Portugal, peut-être un accident de transcription.
+- **ALPI, f012** : *aguardiente* en -iente n'est pas compté en Galice ni au Portugal, castillanisme.
+- **ALPI, f056 et f058 non codés** : le tilde y est noté en Galice comme au Portugal, consonne nasale présente. Rien ne permet de trancher.
+- **Adam 1881, glossaire comparé** : essai abandonné, le texte numérisé mêle formes et titres. À lire sur image.
+- **Encore vides** : f053 au centre et au sud de l'Espagne ; f058 dans le domaine d'oïl et en Italie péninsulaire. Dans Papanti, le *v* écrit ne prouve pas l'absence de bétacisme.

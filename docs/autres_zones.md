@@ -503,3 +503,16 @@ Codage automatique (`src/verbaalpina.py`) sur les formes en API de VerbaAlpina. 
 - Perpignan : la phonétique manque en ligne, non codé.
 
 Article salat hors des Baléares (Busquet 2010) : f017 = 1 à Tàrbena ; état de 1902-1918 et état de 2007 en deux lignes là où ils diffèrent (Bas-Empordà, Vall de Gallinera). Écartés : Torrent, homonyme, Fonolleres et Sant Iscle d'Empordà, sans coordonnées. Cambrils : erreur d'Alcover selon Busquet.
+
+## Réanalyse des sources déjà codées (31/12/2026, à revoir)
+
+| Source | Script | Traits ajoutés | Valeurs ajoutées |
+|---|---|---|---|
+| Atlas sonore, hors oïl (AtlR) | `src/fable.py` | relevé nouveau, 476 lieux | 5976 |
+| Papanti 1875 | `src/papanti.py` | f005, f007, f010 à f013, f016, f017, f019, f031, f047, f057, f075, f101, f111, f120, f126 | 4360 |
+| Atlas alpins (VerbaAlpina) | `src/verbaalpina.py` | f011, f012, f013, f016, f017, f034, f036, f037, f041, f048, f134, et de nouvelles cartes (terre, herbe, porc, poule, étable, couler, écume, présure, fromage, écrémer) | 3706 |
+| TPPSR | `src/tppsr.py` | f005, f011, f012, f015 à f017, f019, f034, f036, f037, f041, f047, f115, f116, f134 | 887 |
+| ALPI | `src/alpi.py` | f012, f016, f017, f111, f115, f116 | 875 |
+| Corpus oral dialectal | `src/cod.py` | f010, f011, f031, f047, f056, f058, f115, f116 | 152 |
+
+Les accords entre sources ne sont pas indépendants de la règle : ils montrent que la règle suit l'usage de l'étude, pas que chaque valeur est juste.
