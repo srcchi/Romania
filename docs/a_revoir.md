@@ -9,7 +9,7 @@ Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.
 But constant : resserrer le maillage sur toute la Romania. Règle : Claude propose, Sami confirme.
 
 **Sami**
-- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, 272-277, `intitules`.
+- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, 272-277, 278-281, `intitules`.
 - f003 `1/0` ou 1 selon l'accent : posé dans le lot 257-263, cas 263. Trois points AIS sur 18 suivent la règle accentuelle, les 15 autres non.
 - « dataset NEG ALL withTYPES.csv », à la racine, est identique à `data/brut/negation/pescarini_2022.csv` : peut être supprimé.
 
@@ -17,7 +17,7 @@ But constant : resserrer le maillage sur toute la Romania. Règle : Claude propo
 1. Appliquer les exports arrivés.
 2. Lot HTML 257-263 : **préparé le 31/12/2026**, réponses attendues. Rien n'est appliqué.
 3. Adam 1881 : **codé le 31/12/2026**, réponses au lot 264-271 attendues.
-4. CT latin en France : carte ALF 746 LAIT **lue le 31/12/2026**, réponses au lot 272-277 attendues. Ensuite, si Sami le veut, « nuit » ou « fait » pour départager les 72 points en [la], [lat], [lɔ].
+4. CT latin en France : carte ALF 746 LAIT **lue le 31/12/2026**, réponses au lot 272-277 attendues. Carte 929 TOUTE LA NUIT **lue le 31/12/2026**, lot 278-281. Pour départager f060 en Provence et en Limousin, il faut un mot où CT est resté entre voyelles : LA MAIN DROITE (ALF 427 A et B).
 5. Pluriel (f096) en France et au Portugal, puis les autres manques listés dans `priorites.md`.
 6. Guerlin 1899, f056, sur image.
 
@@ -295,7 +295,7 @@ Contrôle : les 12 scripts rejoués dans une copie, aucune valeur changée. Une 
 - Waimes, Éghezée et Gouvy : chaque village a maintenant son point (Ovifat, Sourbrodt, Taviers, Hanret, Sterpigny).
 - 21 lieux ajoutés mais inutilisés retirés de `lieux_ajoutes.csv`.
 - COSER : pluriel en -s (f096) ajouté, 192 valeurs. Le *s* écrit ne dit pas s'il est prononcé.
-- Pages HTML de `carte.py` supprimées du code, l'application les remplace. **Perdu avec elles :** la liste des sources divergentes à moins de 3 km. Les 44 anciennes pages restent dans `data/produit/cartes/` : ne pas les ouvrir avant d'avoir rendu les lots 144-163 et 164-183.
+- `romania.html` et ses 16 cartes détaillées sont de nouveau produites, par `src/romania.py` (demande de Sami, 31/12/2026). Les autres pages HTML de `carte.py` supprimées du code, l'application les remplace. **Perdu avec elles :** la liste des sources divergentes à moins de 3 km. Les 44 anciennes pages restent dans `data/produit/cartes/` : ne pas les ouvrir avant d'avoir rendu les lots 144-163 et 164-183.
 - Cartes fusionnées : 29 faits, classés d'après le cours de Lieutard (`priorites.md`).
 
 ## CT latin (31/12/2026)
@@ -303,12 +303,17 @@ Contrôle : les 12 scripts rejoués dans une copie, aucune valeur changée. Une 
 La carte fusionnée « CT latin » donne trois aboutissements : [tt], [jt] et [tʃ]. Elle passe de 546 à 1236 lieux : le COSER, sept lieux catalans (f059 ajouté au Corpus oral dialectal, *fet, llet, vuit*), et environ 500 points qui étaient codés mais non affichés.
 - « [t] simple, sans [j] » (236) : Ladin, Frioul, Grisons, type [lat]. La source ne dit pas si [t] vient de [tt].
 - Gris (259) : la source exclut [tʃ] sans permettre de choisir entre [tt] et [jt] (Papanti au nord, Suisse romande, Catalogne). Rien n'est déduit de l'aire.
-- **France, ALF 746 LAIT** (31/12/2026, lecture de Claude, à revoir, lot 272-277) : 637 points lus sur image, `data/produit/alf/0746_ct_relecture.csv`. 396 avec yod ou ce qui en vient (f059 = 1, f060 = 0), 46 avec affriquée (f060 = 1, dont 16 [ts] et 2 [tθ]), 72 indécidables en [la], [lat], [lɔ], laissés vides, 122 dérivés type *lasé, lafé*, non codés, 1 sans forme (Saint-Amour, 918). [E] = timbre non distingué.
+- **France, ALF 746 LAIT** (31/12/2026, lecture de Claude, à revoir, lot 272-277) : 637 points lus sur image, `data/produit/alf/0746_ct_relecture.csv`. 396 avec yod ou ce qui en vient (f059 = 1, f060 = 0), 46 avec affriquée (f060 = 1, dont 16 [ts] et 2 [tθ]), 72 indécidables en [la], [lat], [lɔ], laissés vides, 123 dérivés type *lasé, lafé*, non codés. [E] = timbre non distingué.
   - Contrôle : même aboutissement aux 37 points de l'ALF que VerbaAlpina donne en API pour ce mot, et aux 19 points de l'étude proches d'un point codé. Écarts avec les sources voisines : frontière de Menton, Drôme (mot différent), Trièves, val Pellice.
   - Divergence de règle : pour [lE] (931, 940), `verbaalpina.py` laisse f060 vide, l'ALF met 0. Cas 272. Si Sami choisit « vide », 272 points changent.
-  - VerbaAlpina et cette carte sont une seule et même source à ces 37 points : ne pas les compter deux fois.
+  - Saint-Amour (918) : le gabarit le plaçait dans le Rhône, le numéro est imprimé dans le Jura, entre 927 et 928. Gabarit corrigé. La proposition de la carte 0823 à ce point date d'avant la correction.
+- **France, ALF 929 TOUTE LA NUIT** (31/12/2026, lecture de Claude, à revoir, lot 278-281) : 637 points, `data/produit/alf/0929_ct_relecture.csv`. 255 avec yod (f059 = 1, f060 = 0), 34 avec affriquée (f060 = 1), 279 avec voyelle issue du yod mais finale tombée ou réduite (f059 = 1, f060 vide), 38 indécidables, 31 dérivés ou autres mots.
+  - f060 vide pour [nE], [nœ], [nɥE] : la voyelle est la même devant [jt] et devant [tʃ]. La carte ne départage donc pas f060 aux 72 points en [la] (un seul, 140), mais y donne f059 à 57.
+  - Huit points du Languedoc ont [tʃ], [ts] ou [tθ] dans « lait » et [j] dans « nuit » : 649, 744, 753, 755, 757, 764, 777, 778. Affichés 1/0, cas 279.
+  - Ensemble des deux cartes : f059 à 589 points, f060 à 453. Les 23 points de l'étude comparables s'accordent pour f059.
+  - VerbaAlpina et la carte LAIT sont une seule et même source à ces 37 points : ne pas les compter deux fois.
 
-## Soumis à Sami dans le lot 257-263 (prochain rang libre : 278)
+## Soumis à Sami dans le lot 257-263 (prochain rang libre : 282)
 
 Cas 257 à 260 ci-dessous, puis 261 (MB et ND, r01 et r02 sous f116), 262 (NN > [ɲ], r03), 263 (f003 et accent).
 

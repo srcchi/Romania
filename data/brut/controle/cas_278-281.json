@@ -1,0 +1,262 @@
+[
+ {
+  "rang": 278,
+  "lieu": "[nE], [nœ], [nɥE]..., 279 points",
+  "code": "f059, f060",
+  "question": "Voyelle antérieure sans yod ni affriquée : f059 = 1, f060 vide ?",
+  "ou": "ALF, carte 929, TOUTE LA NUIT",
+  "aide": "Ŏ ne donne [œ], [ɥE] ou [E] dans ce mot que devant un ancien yod : f059 = 1.\nMais la voyelle est la même devant les deux aboutissements, [nEjt] et [nɥEtʃ]. Une fois la finale tombée ou réduite à [t], rien ne dit s'il y a eu [tʃ].\n\nCe n'est pas le cas de « lait » (cas 272) : là, [tʃ] garde presque toujours A, [latʃ], donc [lE] parle contre [tʃ].\n\nConséquence : cette carte ne départage pas pour f060 les points en [la] du cas 273. Sur 72, elle donne f059 = 1 à 57, mais f060 à un seul (140).\n\nMon avis : f059 = 1, f060 vide.",
+  "choix": [
+   [
+    "avis",
+    "f059 = 1, f060 vide (avis de Claude)"
+   ],
+   [
+    "zero",
+    "f059 = 1, f060 = 0"
+   ],
+   [
+    "vide",
+    "Les deux vides"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, timbre non distingué"
+   ],
+   [
+    "œ",
+    "[œ] ou [ø]",
+    "noté [œ], timbre non distingué"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude, d'après [nɥi] en oïl"
+   ],
+   [
+    "n avec crochet",
+    "[ɲ], noté [n] ici",
+    "sans effet sur CT"
+   ],
+   [
+    "u",
+    "[u] ou [y], noté [U] ici",
+    "le signe de longueur peut cacher un tréma"
+   ],
+   [
+    "y, petit y",
+    "[j], [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ]
+  ]
+ },
+ {
+  "rang": 279,
+  "lieu": "8 points du Languedoc",
+  "code": "f059, f060",
+  "question": "« Lait » a [tʃ], [ts] ou [tθ], « nuit » a [j] : noter 1/0 pour f060 ?",
+  "ou": "ALF, carte 929, TOUTE LA NUIT",
+  "aide": "Les deux mots se contredisent au même point, avec le même enquêteur :\nMoissac (649) : [lats], [nEj]\nValderiès (744) : [lats], [nEjt]\nBrousse (753) : [lats], [nEjt]\nVabre (755) : [lats], [nEjt]\nLamalou-les-Bains (757) : [latʃ], [nEjt]\nAussillon (764) : [latθ], [nEjt]\nNissan-lez-Enserune (777) : [latʃ], [nEjt]\nAgde (778) : [latʃ], [nEj]\n\nJ'ai relu ces huit formes agrandies, elles sont nettes. Moissac et Agde ont un yod final sans [t].\nL'inverse, « lait » avec yod et « nuit » avec affriquée, n'existe nulle part.\n\nNotre règle demande deux mots de chaque côté pour 1/0 dans un texte, mais nous avons déjà noté 1/0 pour « chat » et « chanter » avec un mot de chaque côté.\n\nMon avis : 1/0.",
+  "choix": [
+   [
+    "avis",
+    "1/0 (avis de Claude)"
+   ],
+   [
+    "un",
+    "1, « lait » l'emporte"
+   ],
+   [
+    "zero",
+    "0, « nuit » l'emporte"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, timbre non distingué"
+   ],
+   [
+    "œ",
+    "[œ] ou [ø]",
+    "noté [œ], timbre non distingué"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude, d'après [nɥi] en oïl"
+   ],
+   [
+    "n avec crochet",
+    "[ɲ], noté [n] ici",
+    "sans effet sur CT"
+   ],
+   [
+    "u",
+    "[u] ou [y], noté [U] ici",
+    "le signe de longueur peut cacher un tréma"
+   ],
+   [
+    "y, petit y",
+    "[j], [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ]
+  ]
+ },
+ {
+  "rang": 280,
+  "lieu": "[nU], [nA], [nɔ] et dérivés, 69 points",
+  "code": "f059, f060",
+  "question": "Laisser les deux traits vides ?",
+  "ou": "ALF, carte 929, TOUTE LA NUIT",
+  "aide": "[nU], [nUt], [nA], [nat], [nɔ]... (38 points) : le yod ne se voit pas dans la voyelle, je ne code rien. La Wallonie a surtout [nUt], où « lait » suffit déjà.\n\nDérivés et autres mots (31 points) : [nœjti], [nUti], [nœtE] en Lorraine et en Bretagne, « vêpre » à Le Monestier de Clermont (849), Le Bourg-d'Oisans (950), Le Monêtier-les-Bains (971), [nEdo] à Gramat (712).\n\nMon avis : vides.",
+  "choix": [
+   [
+    "avis",
+    "Laisser vides (avis de Claude)"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, timbre non distingué"
+   ],
+   [
+    "œ",
+    "[œ] ou [ø]",
+    "noté [œ], timbre non distingué"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude, d'après [nɥi] en oïl"
+   ],
+   [
+    "n avec crochet",
+    "[ɲ], noté [n] ici",
+    "sans effet sur CT"
+   ],
+   [
+    "u",
+    "[u] ou [y], noté [U] ici",
+    "le signe de longueur peut cacher un tréma"
+   ],
+   [
+    "y, petit y",
+    "[j], [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ]
+  ]
+ },
+ {
+  "rang": 281,
+  "lieu": "Ensemble de la carte",
+  "code": "f059, f060",
+  "question": "Peut-on valider les lectures de cette carte ?",
+  "ou": "ALF, carte 929, TOUTE LA NUIT",
+  "aide": "637 points, tous lus sur image : 255 avec yod visible, 34 avec affriquée, 279 avec voyelle issue du yod seulement, 38 indécidables, 31 dérivés ou autres mots.\n\nCiblage à regarder : Saint-Firmin (869), [nɥœs], où je compte [s] comme un [ts] réduit (« lait » y a [lats]), et des points dont le numéro touche une frontière.\n\nLes points codés par « lait » et par « nuit » se confirment partout, sauf aux 8 points du cas 279.",
+  "choix": [
+   [
+    "tout",
+    "Valider"
+   ],
+   [
+    "sauf",
+    "Valider, sauf ce que je note en remarque"
+   ],
+   [
+    "non",
+    "Ne pas valider"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, timbre non distingué"
+   ],
+   [
+    "œ",
+    "[œ] ou [ø]",
+    "noté [œ], timbre non distingué"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude, d'après [nɥi] en oïl"
+   ],
+   [
+    "n avec crochet",
+    "[ɲ], noté [n] ici",
+    "sans effet sur CT"
+   ],
+   [
+    "u",
+    "[u] ou [y], noté [U] ici",
+    "le signe de longueur peut cacher un tréma"
+   ],
+   [
+    "y, petit y",
+    "[j], [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ]
+  ]
+ }
+]

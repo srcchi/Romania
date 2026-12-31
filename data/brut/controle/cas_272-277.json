@@ -159,7 +159,7 @@
  },
  {
   "rang": 275,
-  "lieu": "Dérivés, 122 points",
+  "lieu": "Dérivés, 123 points",
   "code": "f059, f060",
   "question": "[lase], [lafe], [laʃo]... : ne rien coder ?",
   "ou": "ALF, carte 746, LAIT",
@@ -267,7 +267,7 @@
   "code": "f059, f060",
   "question": "Peut-on valider les lectures de cette carte ?",
   "ou": "ALF, carte 746, LAIT",
-  "aide": "637 points, tous lus sur image : 396 avec yod ou ce qui en vient, 46 avec affriquée, 72 indécidables, 122 dérivés, 1 sans forme (Saint-Amour, 918).\n\nContrôles : VerbaAlpina donne ce mot en API à 37 de ces points, les 37 lectures ont le même aboutissement. Les 19 points de l'étude situés à moins de 30 km d'un point codé concordent tous.\n\nCi-dessous, les attributions les plus délicates : numéro contre une frontière, ou forme entre deux numéros. Le nom du lieu et ma lecture sont au-dessus de chaque vignette, le numéro du point est vers le centre.",
+  "aide": "637 points, tous lus sur image : 396 avec yod ou ce qui en vient, 46 avec affriquée, 72 indécidables, 123 dérivés.\n\nContrôles : VerbaAlpina donne ce mot en API à 37 de ces points, les 37 lectures ont le même aboutissement. Les 19 points de l'étude situés à moins de 30 km d'un point codé concordent tous.\n\nCi-dessous, les attributions les plus délicates : numéro contre une frontière, ou forme entre deux numéros. Le nom du lieu et ma lecture sont au-dessus de chaque vignette, le numéro du point est vers le centre.",
   "choix": [
    [
     "tout",
