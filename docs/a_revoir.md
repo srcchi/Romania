@@ -9,7 +9,7 @@ Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.
 But constant : resserrer le maillage sur toute la Romania. Règle : Claude propose, Sami confirme.
 
 **Sami**
-- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, `intitules`.
+- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, 272-277, `intitules`.
 - f003 `1/0` ou 1 selon l'accent : posé dans le lot 257-263, cas 263. Trois points AIS sur 18 suivent la règle accentuelle, les 15 autres non.
 - « dataset NEG ALL withTYPES.csv », à la racine, est identique à `data/brut/negation/pescarini_2022.csv` : peut être supprimé.
 
@@ -17,7 +17,7 @@ But constant : resserrer le maillage sur toute la Romania. Règle : Claude propo
 1. Appliquer les exports arrivés.
 2. Lot HTML 257-263 : **préparé le 31/12/2026**, réponses attendues. Rien n'est appliqué.
 3. Adam 1881 : **codé le 31/12/2026**, réponses au lot 264-271 attendues.
-4. CT latin en France : une carte de l'ALF, « lait », « nuit » ou « fait », soumise en lectures API.
+4. CT latin en France : carte ALF 746 LAIT **lue le 31/12/2026**, réponses au lot 272-277 attendues. Ensuite, si Sami le veut, « nuit » ou « fait » pour départager les 72 points en [la], [lat], [lɔ].
 5. Pluriel (f096) en France et au Portugal, puis les autres manques listés dans `priorites.md`.
 6. Guerlin 1899, f056, sur image.
 
@@ -303,9 +303,12 @@ Contrôle : les 12 scripts rejoués dans une copie, aucune valeur changée. Une 
 La carte fusionnée « CT latin » donne trois aboutissements : [tt], [jt] et [tʃ]. Elle passe de 546 à 1236 lieux : le COSER, sept lieux catalans (f059 ajouté au Corpus oral dialectal, *fet, llet, vuit*), et environ 500 points qui étaient codés mais non affichés.
 - « [t] simple, sans [j] » (236) : Ladin, Frioul, Grisons, type [lat]. La source ne dit pas si [t] vient de [tt].
 - Gris (259) : la source exclut [tʃ] sans permettre de choisir entre [tt] et [jt] (Papanti au nord, Suisse romande, Catalogne). Rien n'est déduit de l'aire.
-- La France hors des Alpes et du Roussillon n'a presque que les points de l'étude. La fable de l'atlas ne contient pas de mot utilisable partout. Il faudrait une carte de l'ALF, « lait », « nuit » ou « fait ».
+- **France, ALF 746 LAIT** (31/12/2026, lecture de Claude, à revoir, lot 272-277) : 637 points lus sur image, `data/produit/alf/0746_ct_relecture.csv`. 396 avec yod ou ce qui en vient (f059 = 1, f060 = 0), 46 avec affriquée (f060 = 1, dont 16 [ts] et 2 [tθ]), 72 indécidables en [la], [lat], [lɔ], laissés vides, 122 dérivés type *lasé, lafé*, non codés, 1 sans forme (Saint-Amour, 918). [E] = timbre non distingué.
+  - Contrôle : même aboutissement aux 37 points de l'ALF que VerbaAlpina donne en API pour ce mot, et aux 19 points de l'étude proches d'un point codé. Écarts avec les sources voisines : frontière de Menton, Drôme (mot différent), Trièves, val Pellice.
+  - Divergence de règle : pour [lE] (931, 940), `verbaalpina.py` laisse f060 vide, l'ALF met 0. Cas 272. Si Sami choisit « vide », 272 points changent.
+  - VerbaAlpina et cette carte sont une seule et même source à ces 37 points : ne pas les compter deux fois.
 
-## Soumis à Sami dans le lot 257-263 (prochain rang libre : 272)
+## Soumis à Sami dans le lot 257-263 (prochain rang libre : 278)
 
 Cas 257 à 260 ci-dessous, puis 261 (MB et ND, r01 et r02 sous f116), 262 (NN > [ɲ], r03), 263 (f003 et accent).
 

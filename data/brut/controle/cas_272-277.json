@@ -1,0 +1,318 @@
+[
+ {
+  "rang": 272,
+  "lieu": "[lE], 272 points",
+  "code": "f059, f060",
+  "question": "[lE] sans consonne finale : f059 = 1 et f060 = 0 ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "Le [E] suppose un ancien yod : A latin ne passe pas à [E] sans lui dans ce mot. f059 = 1 semble sûr.\nPour f060 (passage à [tʃ]), une finale tombée ne se voit plus. En théorie [lE] peut venir de [lEtʃ], attesté à un seul point, Le Monêtier (971).\n\nL'étude met f060 = 0 aux points d'oïl comparables. VerbaAlpina donne [lE] à deux points (931, 940), où j'avais laissé f060 vide.\n\nMon avis : f060 = 0, sinon presque toute la moitié nord reste sans valeur.",
+  "choix": [
+   [
+    "avis",
+    "f059 = 1, f060 = 0 (avis de Claude)"
+   ],
+   [
+    "vide",
+    "f059 = 1, f060 vide"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ]
+  ]
+ },
+ {
+  "rang": 273,
+  "lieu": "[la], [lat], [lɔ], 72 points",
+  "code": "f059, f060",
+  "question": "[la], [lat], [lɔ] : laisser les deux traits vides ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "[la] peut venir de [latʃ] ou de [lajt], la forme seule ne le dit pas. On le trouve en Provence, en Languedoc, en Limousin et aussi en Lorraine. J'ai refusé de trancher d'après les voisins, ce serait déduire de l'aire.\n\nÀ savoir : l'étude met f060 = 1 à Sanary, tout près de La Ciotat (882), où l'ALF a [la].\n\n[lat] : Villefranche-du-Périgord (628), Figeac (713), Saint-Mamet (715), Vic-sur-Cère (717), Cahors (720)\n[lɔ] : Seilhac (609), Saint-Lager (914), Davayé (916)\n\nMon avis : vides. Ces points restent en gris sur la carte. Un autre mot, comme « nuit » ou « fait », peut les départager.",
+  "choix": [
+   [
+    "avis",
+    "Laisser vides (avis de Claude)"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ]
+  ]
+ },
+ {
+  "rang": 274,
+  "lieu": "[lats], [latθ], 18 points",
+  "code": "f060",
+  "question": "[ts] et [tθ] : comptés comme aboutissement de [tʃ] ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "Pour CA latin, tu as validé f003 = 1 pour [ts] et [θ] comme pour [tʃ]. Je propose la même règle ici : f060 = 1, la forme exacte étant gardée dans les données.\nVerbaAlpina suit déjà cette règle à Veynes (868) et Chorges (879).\n\n[lats] : Tournon-d'Agenais (638), Moissac (649), Promilhanes (722), Rieupeyroux (724), Montpezat-de-Quercy (731), Laguépie (733), Calmont (735), Vaissac (741), Valderiès (744), Belmont-sur-Rance (746), Brousse (753), Vabre (755), Langogne (821), Veynes (868), Saint-Firmin (869), Chorges (879)\n[latθ] : Gaillac (743), Aussillon (764)",
+  "choix": [
+   [
+    "avis",
+    "f060 = 1 (avis de Claude)"
+   ],
+   [
+    "vide",
+    "f060 vide"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ]
+  ]
+ },
+ {
+  "rang": 275,
+  "lieu": "Dérivés, 122 points",
+  "code": "f059, f060",
+  "question": "[lase], [lafe], [laʃo]... : ne rien coder ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "De la Franche-Comté à la Suisse romande et à la Savoie, la carte donne un autre mot, dérivé (type LACTICELLU). Le CT y est devant I et non en finale, le résultat n'est pas comparable à celui de LACTE.\n\nDeux formes à part : [lae] à Saint-Martin-de-la-Porte (963) et à Oulx (972). Je ne sais pas si c'est LACTE ou le dérivé avec chute de la consonne : non codées.\n\nMon avis : ne rien coder.",
+  "choix": [
+   [
+    "avis",
+    "Ne rien coder (avis de Claude)"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ]
+  ]
+ },
+ {
+  "rang": 276,
+  "lieu": "Pontgibaud, Ligny-Saint-Flochel, Saint-Symphorien-sur-Coise",
+  "code": "f059, f060",
+  "question": "Trois formes isolées : f059 = 1 et f060 = 0 ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "[li] : Pontgibaud (703). Je le lis comme un ancien [lej], fermé en [i].\n[lᵅe] : Ligny-Saint-Flochel (276). Voyelle diphtonguée, les voisins ont [lE].\n[lœ] : Saint-Symphorien-sur-Coise (818).\n\nMon avis : f059 = 1, f060 = 0, comme pour [lE]. [li] est le moins sûr.",
+  "choix": [
+   [
+    "tout",
+    "Oui pour les trois"
+   ],
+   [
+    "sauf",
+    "Oui, sauf ce que je note en remarque"
+   ],
+   [
+    "vide",
+    "Laisser les trois vides"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ]
+  ]
+ },
+ {
+  "rang": 277,
+  "lieu": "Ensemble de la carte",
+  "code": "f059, f060",
+  "question": "Peut-on valider les lectures de cette carte ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "637 points, tous lus sur image : 396 avec yod ou ce qui en vient, 46 avec affriquée, 72 indécidables, 122 dérivés, 1 sans forme (Saint-Amour, 918).\n\nContrôles : VerbaAlpina donne ce mot en API à 37 de ces points, les 37 lectures ont le même aboutissement. Les 19 points de l'étude situés à moins de 30 km d'un point codé concordent tous.\n\nCi-dessous, les attributions les plus délicates : numéro contre une frontière, ou forme entre deux numéros. Le nom du lieu et ma lecture sont au-dessus de chaque vignette, le numéro du point est vers le centre.",
+  "choix": [
+   [
+    "tout",
+    "Valider"
+   ],
+   [
+    "sauf",
+    "Valider, sauf ce que je note en remarque"
+   ],
+   [
+    "non",
+    "Ne pas valider"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ]
+  ]
+ }
+]

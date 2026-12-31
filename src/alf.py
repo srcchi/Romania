@@ -20,7 +20,7 @@ BRUT, PROD = RACINE / "data/brut/alf", RACINE / "data/produit/alf"
 URL = "https://lig-tdcge.imag.fr/steamer/eclats/cartesALF/DZC/cartealf"
 LARGEUR = 6192              # échelle de travail : celle de la carte 0233, 300 dpi
 VW, VH = 190, 84            # taille d'une vignette
-COURTS = {"0250": 24}       # largeur minimale d'un mot, 40 par défaut : « chat » n'a que deux lettres
+COURTS = {"0250": 24, "0746": 17}       # largeur minimale d'un mot, 40 par défaut : « chat » et « lait » n'ont que deux ou trois lettres
 
 def charger_carte(carte):
     f = BRUT / "images" / f"{carte}.png"

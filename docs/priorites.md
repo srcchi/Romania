@@ -38,7 +38,7 @@ Les huit autres cartes (C devant E et I, article, -ELLU, infinitif, possessif, �
 
 1. **Pronom sujet** : 129 lieux, dont 57 en Lorraine (Adam 1881, à revoir). Presque rien ailleurs hors étude.
 2. **Pluriel** : en France, seulement les points de l'étude ; au Portugal, presque rien. En Espagne, le COSER écrit le *s* sans distinguer [s], [h] et zéro : la carte dit « -s, ou ce qui en reste ».
-3. **CT en France** : hors des Alpes et du Roussillon, presque rien que l'étude. Il faut une carte de l'ALF, « lait », « nuit » ou « fait ».
+3. **CT en France** : ALF 746 LAIT lue, 442 points codés, à revoir (lot 272-277). Restent sans valeur 72 points en [la], [lat], [lɔ] et l'aire des dérivés (Franche-Comté, Savoie, Suisse romande) : il faut « nuit » ou « fait ».
 4. **Géminées** : 332 lieux.
 5. **V et B** : rien au centre et au sud de l'Espagne, où la graphie du COSER ne prouve rien.
 6. **AU latin** (k01) : 63 valeurs, presque toutes dans l'aire catalane et ses abords (Salow 1912).

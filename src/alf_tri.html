@@ -28,7 +28,7 @@ const cle=()=>`alf:${D.carte}:${$('trait').value.trim()}`, id=f=>f.p+'.'+f.k;
 $('t').textContent=`ALF ${D.carte} ${D.titre}`;
 const memo=JSON.parse(localStorage.getItem('alf:'+D.carte)||'{}');
 const PROP=D.formes.some(f=>f.prop); if(PROP){$('z').prepend(new Option('proposition','prop',true,true));if(memo.trait==='c02')memo.trait=memo.vals=''}
-$('trait').value=memo.trait||(PROP?'nasale':'c02'); $('vals').value=memo.vals||(PROP?[...new Set(D.formes.map(f=>f.prop)),'oral+j'].filter(v=>v!=='?').join(' ')+' ?':0)||'k tʃ ʃ ts s θ tθ st f Ø ?';
+$('trait').value=memo.trait||(PROP?({'0823':'nasale','0250':'f003'}[D.carte]||'forme'):'c02'); $('vals').value=memo.vals||(PROP?[...new Set(D.formes.map(f=>f.prop)),'oral+j'].filter(v=>v!=='?').join(' ')+' ?':0)||'k tʃ ʃ ts s θ tθ st f Ø ?';
 function charge(){R=JSON.parse(localStorage.getItem(cle())||'{}');sel.clear();dessine()}
 function visible(f){const a=$('aire').value.split(',').map(Number);return !$('aire').value||(f.lat>=a[0]&&f.lat<=a[1]&&f.lon>=a[2]&&f.lon<=a[3])}
 function compte(){const v=D.formes.filter(visible);$('n').textContent=`${v.filter(f=>R[id(f)]).length} / ${v.length} formes triées, ${sel.size} sélectionnées`}
