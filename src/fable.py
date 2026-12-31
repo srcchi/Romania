@@ -12,15 +12,14 @@ import csv, re, sys
 from collections import Counter, defaultdict
 
 import atlas_oil
-from maillage import RACINE, charger_geonames, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from maillage import RACINE, charger_geonames, km, localiser_etude, matrice_etude, xyz
+from tppsr import STATUT, ZONE, ecrire_zone, lire_ajouts, valeur
 
 # groupes de graphies : C oc classique, M oc mistralienne ou à la française, O oïl, F francoprovençal, T catalan, B ibérique, N Italie du Nord et Ligurie, U frioulan,
 #                       R romanche et ladin, S Italie du Centre et du Sud, K corse, gallurais et sassarais, D sarde
 HORS = re.compile(r"alger|oran$|tunis|berbere|tanger|judeo|istrorom|nador|gibraltar|guadeloup|martiniq|guyane|reunion|tayo|^paris$|carloforte")
 FRP = {"420", "422", "423", "323", "362", "473", "640", ":57", "H:5", "H:6", "H:7"}
 OC = {"636", "638", "647", "651", "870", "871"}
-LIB = {"IBE": "B"}
 MANT = r"(?=(?:mant|tabar|cap|sail|abri))"
 SOL = r"(?:s?s(?:[oòóôuùú]|ou|a[uù]|àu)l(?!id|t|d)\w*|s[oó]r[ei]\w*|sour\w+|sùu)"
 VENT, TRAM = r"v[iy]?[eèéiëa]{1,2}", r"tr[ae]m\w{1,3}"
@@ -153,8 +152,7 @@ def main():
         for t, c in classes.items():
             for k in "10": print(t, k, " ".join(f"{g}:{f}×{n}" for (kk, g, f), n in c.most_common() if kk == k)[:1500])
         return
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+    M = matrice_etude()
     noms, _ = charger_geonames(); ref = [(m[6], xyz(*m[1:3]), c) for c, m in localiser_etude(noms)[0].items()]
     bilan, pres = defaultdict(Counter), {}
     for lieu, X in T.items():
@@ -175,9 +173,7 @@ def main():
     if "--ecrire" in sys.argv:
         lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))
         garde = [r for r in lignes if not (r["source"].startswith("AtlR ") and r["statut"] == STATUT)]
-        ici = {r["lieu"] for r in neuf}
-        ecrire_ajouts({n: X[0][1:4] for l, X in T.items() if (n := f"{l}, atlas sonore") in ici} | lire_ajouts())
-        ecrire_zone(garde + neuf)
+        ecrire_zone(garde + neuf, {f"{l}, atlas sonore": X[0][1:4] for l, X in T.items()} | lire_ajouts())
 
 
 if __name__ == "__main__":

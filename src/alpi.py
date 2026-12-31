@@ -10,8 +10,8 @@ Dubert-García d'après l'ALPI-CSIC, CC BY 4.0. Un mot compte une fois ; un mot 
 import csv, html, re, sys, unicodedata, zipfile
 from collections import Counter, defaultdict
 
-from maillage import RACINE, charger_geonames, choisir, cle, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from maillage import RACINE, charger_geonames, choisir, cle, km, localiser_etude, matrice_etude, xyz
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 DOSSIER = RACINE / "data/brut/alpi"
 # province : préfixe du code GeoNames
@@ -120,8 +120,7 @@ def main():
     noms, _ = charger_geonames(); nom, ajouts, sans = nommer(P, noms)
     for t in REGLES: print(t, dict(Counter(v[0] for (_, tt), v in sortie.items() if tt == t)), end=" ; ")
     print(f"\n{len(P)} points, {len(ajouts)} placés ; sans place sûre : " + ", ".join(f"{p} {n} ({q}{f', {k} homonymes' if k else ''})" for p, n, q, k in sans))
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+    M = matrice_etude()
     for col, m in localiser_etude(noms)[0].items():
         if m[0] not in ("ES", "PT"): continue
         for (p, t), v in sortie.items():
@@ -132,8 +131,7 @@ def main():
                  note=" / ".join(", ".join(x) for x in (un, zero) if x) + (f" ; {NOTE[t]}" if t in NOTE else "")) for (p, t), (v, un, zero) in sortie.items()]
     print(len(neuf), "valeurs")
     if "--ecrire" in sys.argv:
-        ecrire_ajouts({l: v for l, v in lire_ajouts().items() if ", ALPI " not in l} | ajouts)
-        ecrire_zone(garde + neuf)
+        ecrire_zone(garde + neuf, ajouts)
 
 
 if __name__ == "__main__":

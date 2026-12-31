@@ -8,7 +8,7 @@ data/brut/controle/extraits/
 # Noms de lieux de GeoNames, téléchargés par src/maillage.py
 data/brut/geonames/
 
-# Fonds de carte et cartes générées (src/carte.py)
+# Fonds de carte (src/carte.py) et anciennes pages de cartes, plus produites
 data/brut/fonds/
 data/produit/cartes/
 

@@ -61,7 +61,7 @@ export default function VueFamilles({ index, ouvrir }) {
         </div>
       </div>
       <div className="cartes n1"><Carte points={points} valeurs={valeurs} isos={isos} villes={index.villes} biblio={index.biblio} couverts={donnees?.points} vue={vue} setVue={setVue} /></div>
-      <p className="legende">Cliquer sur un aboutissement pour l’isoler. Symbole coupé en deux : les deux résultats au même lieu. Symbole creux : valeur à revoir. Bleu : état latin conservé. Point central : étape suivante de la même série. Gris : détail non codé. Zone grisée : aucun point à moins de 90 km. Les isoglosses sont interpolées entre les points, elles ne viennent d’aucun atlas.</p>
+      <p className="legende">Faits classés d’après les repères du cours d’Hervé Lieutard, « Initiation à la linguistique romane ». Cliquer sur un aboutissement pour l’isoler. Symbole coupé en deux : les deux résultats au même lieu. Symbole creux : valeur à revoir. Bleu : état latin conservé. Point central : étape suivante de la même série. Gris : détail non codé. Zone grisée : aucun point à moins de 90 km. Les isoglosses sont interpolées entre les points, elles ne viennent d’aucun atlas.</p>
     </main>
   )
 }

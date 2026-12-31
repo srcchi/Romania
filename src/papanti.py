@@ -14,7 +14,7 @@ import csv, re, sys, urllib.request
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 
-from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
+from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, matrice_etude, xyz
 from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 TEXTE = RACINE / "data/brut/papanti/papanti.txt"
@@ -176,7 +176,7 @@ def main():
     places, manque = placer(S, noms)
     classes, nouvelles, vus, homonymes, exclus = defaultdict(Counter), [], set(), [], []
     with open(ZONE, encoding="utf-8-sig", newline="") as f: lignes = list(csv.DictReader(f))
-    deja = {(r["lieu"], r["trait"]) for r in lignes if r["source"].startswith("Pap75")}
+    garde = [r for r in lignes if not (r["source"].startswith("Pap75 ") and r["statut"] == STATUT)]
     for i, (r, note) in places.items():
         lieu = r[6]
         if lieu in vus: continue                    # seconde version au même lieu : la première seulement
@@ -185,29 +185,27 @@ def main():
         vus.add(lieu)
         if lieu in NON_ROMANS or len(S[i][3].split()) < 120: exclus.append(lieu); continue
         for t, (v, un, zero) in coder(S[i][3], classes).items():
-            if (lieu, t) in deja: continue
             compte = f"{len(un)} mots contre {len(zero)} ; " if un and zero else ""
             nouvelles.append(dict(lieu=lieu, trait=t, valeur=v, source=f"Pap75 p. {S[i][2]}", statut=STATUT,
                                   note=compte + " / ".join(", ".join(x) for x in (un, zero) if x) + f" ; {NOTE}" + (f" ; {note}" if note else "")))
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig"))); bilan = defaultdict(Counter)
-    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
-    ref = [(xyz(*m[1:3]), c) for c, m in localiser_etude(noms)[0].items()]
+    M, bilan = matrice_etude(), defaultdict(Counter)
+    ref = [(xyz(*m[1:3]), c, m[6]) for c, m in localiser_etude(noms)[0].items()]
     for i, (r, _) in places.items():        # communes à moins de 12 km d'un point de l'étude : la variété peut différer
-        for p, c in ref:
+        for p, c, voisin in ref:
             if r[6] in vus and r[6] not in exclus and km(p, xyz(*r[1:3])) < 12:
                 for t, v in coder(S[i][3], defaultdict(Counter)).items():
                     if (e := M[t][c + 9]) in "01":
                         bilan[t][v[0] == e] += 1
-                        if v[0] != e: print(f"  écart {t} {r[6]} / {L[3][c + 9]} : étude {e}, texte {v}")
+                        if v[0] != e: print(f"  écart {t} {r[6]} / {voisin} : étude {e}, texte {v}")
     if "--formes" in sys.argv:
         for t, c in classes.items():
             for k in "10": print(t, k, "|", " ".join(f"{m}×{n}" for (kk, _, m), n in c.most_common() if kk == k)[:600])
         return
     print(len(S), "textes,", len(places), "placés,", len(vus), "communes ; non placés :", "; ".join(manque), "\nHOMONYMES écartés :", homonymes, "\nLANGUE ou longueur, écartés :", exclus)
     for t in REGLES: print(t, dict(Counter(r["valeur"] for r in nouvelles if r["trait"] == t)), "étude", dict(bilan[t]))
-    print(len(nouvelles), "valeurs nouvelles")
+    print(len(nouvelles), "valeurs")
     if "--ecrire" in sys.argv:
-        ecrire_zone(lignes + nouvelles)
+        ecrire_zone(garde + nouvelles)
 
 
 if __name__ == "__main__":

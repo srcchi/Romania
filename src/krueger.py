@@ -10,7 +10,7 @@ de ses villages : « [hilu] 1, 3, 8 ». La numérisation abîme les signes rares
 import csv, re, sys
 from collections import Counter, defaultdict
 
-from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
+from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, xyz
 from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 TEXTE = RACINE / "data/brut/krueger/studienzurlautge00krge_djvu.txt"

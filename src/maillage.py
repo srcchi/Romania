@@ -105,6 +105,12 @@ def dans_emprise(r, source):
     return r[0] in pays.split() and s <= r[1] <= n and o <= r[2] <= e
 
 
+def matrice_etude():
+    """{trait: ligne de la matrice de l'étude}, premier point en colonne 9"""
+    with open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig") as f: L = list(csv.reader(f))
+    return {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+
+
 def localiser_etude(noms):
     """Points de l'étude cherchés par nom et pays : {colonne: lieu GeoNames}, absents, homonymes possibles."""
     lignes = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))

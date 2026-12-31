@@ -519,7 +519,7 @@ Les accords entre sources ne sont pas indépendants de la règle : ils montrent 
 
 ## Centre, sud et nord de l'Espagne, COSER (31/12/2026, à revoir)
 
-`src/coser.py` lit la parole des témoins dans les entretiens du *Corpus Oral y Sonoro del Español Rural* : 194 localités retenues, 192 placées, 7383 valeurs. Azcona et Villalba de Lampreana n'ont pas de place sûre.
+`src/coser.py` lit la parole des témoins dans les entretiens du *Corpus Oral y Sonoro del Español Rural* : 194 localités retenues, 192 placées, 7575 valeurs, dont 192 pour f096 (pluriel en -s écrit, [s], [h] ou zéro non distingués). Azcona et Villalba de Lampreana n'ont pas de place sûre.
 
 - La plupart des traits, morphologie et lexique, sont constants en castillan. Varient vraiment : f042 (*cantá*), f063 (*verdá*), f064 (*comprao*) et f101 (*la mi madre*, sept lieux à `1/0`).
 - La notice dit que les changements de timbre ne sont pas transcrits. Ne sont donc pas codés : f053 (bétacisme), S affaibli, [h], [x], voyelles nasales, yeísmo, seseo.

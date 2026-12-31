@@ -247,4 +247,5 @@ def main(carte):
           f"{sum(d['doute'] for d in donnees)} numéros douteux, {len(manque)} sans forme")
 
 if __name__ == "__main__":
+    if len(sys.argv) < 2: raise SystemExit(__doc__)
     main(sys.argv[1])

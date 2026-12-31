@@ -11,8 +11,8 @@ ALP, cartes chaudière et étable : graphie normalisée, écartées.
 import csv, re, sys, unicodedata
 from collections import Counter, defaultdict
 
-from maillage import EMPRISES, RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from maillage import EMPRISES, RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, matrice_etude, xyz
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 DOSSIER = RACINE / "data/brut/verbaalpina"
 ATLAS = {"AIS": "AIS", "ALF": "ALF", "ALD-I": "ALD", "ALD-II": "ALD", "ASLEF": "ASLEF", "ALJA": "ALJA", "ALP": "ALP"}
@@ -195,8 +195,7 @@ def main():
     noms, _ = charger_geonames(); nom, ajouts = nommer(P, noms)
     for t in REGLES: print(t, dict(Counter(v[0] for (_, tt), v in sortie.items() if tt == t)), end=" ; ")
     # comparaison avec les points de l'étude à moins de 6 km
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {next(x for x in r if re.fullmatch(r"f\d{3}", x)): r for r in L[4:] if any(re.fullmatch(r"f\d{3}", x) for x in r)}
+    M = matrice_etude()
     accord, ecarts = 0, []
     for col, m in localiser_etude(noms)[0].items():
         for (p, t), v in sortie.items():
@@ -215,8 +214,7 @@ def main():
                          note=compte + " / ".join(", ".join(x) for x in (un, zero) if x) + (f" ; {NOTE[t]}" if t in NOTE else "") + " ; VerbaAlpina"))
     print(len(neuf), "valeurs,", len({r["lieu"] for r in neuf}), "lieux, dont", len({r["lieu"] for r in neuf} - {r["lieu"] for r in garde}), "nouveaux ;", len(ajouts), "lieux ajoutés hors GeoNames")
     if "--ecrire" in sys.argv:
-        ecrire_ajouts(lire_ajouts() | ajouts)
-        ecrire_zone(garde + neuf)
+        ecrire_zone(garde + neuf, ajouts)
 
 
 if __name__ == "__main__":

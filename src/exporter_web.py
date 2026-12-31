@@ -7,7 +7,7 @@ Reprend les points et l'isoglosse de src/carte.py. Noms des traits ajoutés : da
 intitulés français de ceux de l'étude : data/brut/traits_francais.csv, l'original anglais reste affiché.
 Écrit  web/public/data/ (hors git). Une valeur en cours de relecture à l'aveugle est exportée sans sa valeur.
 """
-import csv, json, math, re, sys
+import json, math, re, sys
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 
@@ -15,17 +15,13 @@ import numpy as np
 
 import carte
 import familles
-from carte import CADRE, FAISCEAUX, FONDS, LIGNES, NUM, PLEIN, RAPPEL, ROMANS, TIRETS, VILLES, xy
+from carte import CADRE, FAISCEAUX, FONDS, LIGNES, NUM, PLEIN, RAPPEL, ROMANS, TIRETS, VILLES, lire, xy
 from maillage import RACINE, charger_geonames, localiser_etude
 
 SORTIE = RACINE / "web/public/data"
 A_REVOIR = ("à revoir", "ALF proposé", "texte")      # points pilotes : codés par règles, non relus
 TYPES = {"RSC": "Changement phonétique régulier", "ISC": "Changement phonétique irrégulier", "Morph": "Morphologie",
          "Lex": "Lexique", "Synt": "Syntaxe", "Phras/Phon": "Phonétique de phrase"}
-
-
-def lire(chemin):
-    return list(csv.DictReader(open(RACINE / chemin, encoding="utf-8-sig")))
 
 
 def lonlat(x, y):

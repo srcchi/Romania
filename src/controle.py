@@ -6,6 +6,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 D = R / 'data/brut/controle'
+if len(sys.argv) < 2: raise SystemExit(__doc__)
 lot = sys.argv[1]
 cas = json.loads((D / f'cas_{lot}.json').read_text(encoding='utf-8'))
 e = html.escape

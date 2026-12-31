@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 
-from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
+from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, matrice_etude, xyz
 from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 TEXTES = RACINE / "data/brut/cod"
@@ -180,8 +180,7 @@ def main():
     for t in [*REGLES, "f016", "f017"]: print(t, {k: ", ".join(l for (l, tt), v in sortie.items() if tt == t and v[0] == k) for k in ("1", "0", "1/0") if any(tt == t and v[0] == k for (_, tt), v in sortie.items())})
     noms, _ = charger_geonames(); lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))
     place = {l: choisir([r for r in noms[cle(l)] if dans_emprise(r, "COD")])[0] for l in mots}
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}; accord = 0
+    M = matrice_etude(); accord = 0
     ref = [(m[6], xyz(*m[1:3]), col) for col, m in localiser_etude(noms)[0].items()]
     for (l, t), v in sortie.items():
         for n, p, col in ref:

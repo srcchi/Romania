@@ -2,7 +2,7 @@
 
 Usage, depuis la racine :  python src/tppsr.py            compte les valeurs, compare à etudes_zone.csv, n'écrit rien
                            python src/tppsr.py --formes   montre les formes rangées dans chaque classe, pour contrôler les règles
-                           python src/tppsr.py --ecrire   ajoute à etudes_zone.csv les valeurs qui n'y sont pas (« à revoir »)
+                           python src/tppsr.py --ecrire   remplace ses propres lignes encore « à revoir » dans etudes_zone.csv
 
 Lit data/brut/tppsr/formes.csv, tiré de https://github.com/lexibank/tppsr (CC BY 4.0) : numéro, mot, étymon, lieu, notation d'origine, API.
 Chaque trait repose sur plusieurs mots. Valeur : docs/codage.md, règles 2 et 3 (`1/0` à deux mots de chaque côté, ou un contre un).
@@ -100,10 +100,16 @@ def ecrire(chemin, lignes, **format):
     tmp.replace(chemin)
 
 
-def ecrire_zone(lignes):
-    """Réécrit etudes_zone.csv, sauf si une ligne validée par Sami manque ou a changé."""
+def ecrire_zone(lignes, ajouts={}):
+    """Réécrit etudes_zone.csv, et lieux_ajoutes.csv avec les nouveaux `ajouts`. Seul un lieu qui ne sert plus à aucune ligne en sort.
+    Une valeur validée par Sami l'emporte sur celle qu'un script repropose ; refus si une ligne validée manque ou a changé."""
+    cle = lambda r: (r["lieu"], r["trait"], re.match(r"\w+", r["source"])[0])      # l'abréviation seule : pages et colonnes peuvent changer
     with open(ZONE, encoding="utf-8-sig", newline="") as f: validees = {tuple(r.values()) for r in csv.DictReader(f) if r["statut"] != STATUT}
     if perdues := validees - {tuple(r.values()) for r in lignes}: raise SystemExit(f"Rien n'est écrit : {len(perdues)} lignes validées seraient perdues, dont {sorted(perdues)[0]}")
+    tranche = {cle(r) for r in lignes if r["statut"] != STATUT}
+    lignes = [r for r in lignes if r["statut"] != STATUT or cle(r) not in tranche]
+    lieux = {r["lieu"] for r in lignes}
+    ecrire_ajouts({l: v for l, v in (lire_ajouts() | ajouts).items() if l in lieux})
     ecrire(ZONE, lignes, encoding="utf-8-sig", fin="\r\n")
 
 
@@ -153,19 +159,21 @@ def main():
         return
     for t in REGLES: print(t, dict(Counter(v[0] for (_, tt), v in sortie.items() if tt == t)))
     with open(ZONE, encoding="utf-8-sig", newline="") as f: lignes = list(csv.DictReader(f))
-    deja = {(r["lieu"], r["trait"]): r for r in lignes if r["source"].startswith("TPPSR")}
-    for (l, t), r in deja.items():
-        if (l, t) in sortie and sortie[l, t][0] != r["valeur"]: print("DIVERGE", l, t, "ancien", r["valeur"], "nouveau", sortie[l, t])
+    # les lignes à page (« col. 315, p. 104 ») ont été relevées à la main : elles restent, avec leur page
+    garde = [r for r in lignes if not (r["source"].startswith("TPPSR ") and " p. " not in r["source"] and r["statut"] == STATUT)]
+    tenues = {(r["lieu"], r["trait"]) for r in garde if r["source"].startswith("TPPSR ")}
+    for r in lignes:
+        if r["source"].startswith("TPPSR ") and (v := sortie.get((r["lieu"], r["trait"]))) and v[0] != r["valeur"]: print("DIVERGE", r["lieu"], r["trait"], "ancien", r["valeur"], "nouveau", v)
     nouvelles = []
     for (l, t), (v, un, zero) in sortie.items():
-        if (l, t) in deja: continue
+        if (l, t) in tenues: continue
         compte = f"{len(un)} mots contre {len(zero)} ; " if un and zero else ""
         detail = " / ".join(", ".join(x) for x in (un, zero) if x)
         nouvelles.append(dict(lieu=l, trait=t, valeur=v, source="TPPSR col. " + ", ".join(str(abs(m)) for m in REGLES[t]), statut=STATUT,
                               note=compte + detail + (f" ; {NOTE[t]}" if t in NOTE else "")))
-    print(len(nouvelles), "valeurs nouvelles,", len({r["lieu"] for r in nouvelles}), "lieux")
+    print(len(nouvelles), "valeurs,", len({r["lieu"] for r in nouvelles}), "lieux")
     if "--ecrire" in sys.argv:
-        ecrire_zone(lignes + nouvelles)
+        ecrire_zone(garde + nouvelles)
 
 
 if __name__ == "__main__":

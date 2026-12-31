@@ -7,6 +7,7 @@ Cette page donne la clé des abréviations de la colonne `source` de [`data/brut
 - Boula de Mareüil, Philippe, Marc Evrard, Alexandre François et Antonio Romano (2025), « Computer modelling of innovations relative to Latin in contemporary Romance dialects », *Isogloss. Open Journal of Romance Linguistics*, 11(3)/8, p. 1-31. [DOI](https://doi.org/10.5565/rev/isogloss.423)
 - LISN, *Atlas sonore des langues régionales*, Université Paris-Saclay. [Site](https://atlas.lisn.upsaclay.fr/)
 - Gilliéron, Jules et Edmond Edmont (1902-1910), *Atlas linguistique de la France* (ALF), Paris, Champion. [CartoDialect](https://lig-tdcge.imag.fr/cartodialect5/)
+- Lieutard, Hervé, *Initiation à la linguistique romane*, cours W123OC9, université Montpellier 3, non daté, non publié. Sert à classer les cartes, aucune valeur n'en vient.
 
 ## Études dialectologiques citées dans les données
 
@@ -25,7 +26,7 @@ Cette page donne la clé des abréviations de la colonne `source` de [`data/brut
 | Abréviation | Référence |
 |---|---|
 | C76 | Chabaneau, Camille (1876), *Grammaire limousine : phonétique, parties du discours*, Paris, Maisonneuve. [Archive.org](https://archive.org/details/grammairelimousi00chabuoft) |
-| L | Lieutard, *Dialectologia occitana, lemosin-gascon*, cours E31OC9, université Montpellier 3, non daté, non publié |
+| L | Lieutard, Hervé, *Dialectologia occitana, lemosin-gascon*, cours E31OC9, université Montpellier 3, non daté, non publié |
 | D06 | Dauzat, Albert (1906), *Géographie phonétique d'une région de la Basse-Auvergne*, Paris, Champion. [Archive.org](https://archive.org/details/gographiephon00dauzuoft) |
 | D38 | Dauzat, Albert (1938), « Géographie phonétique de la Basse-Auvergne », *Revue de linguistique romane*, 14, p. 1-210. [DOI](https://doi.org/10.5169/seals-399153) |
 | R77 | Rivière, J.-C. (1977), « Quelques caractéristiques d'un parler auvergnat du sud », *Revue de linguistique romane*, 41. [DOI](https://doi.org/10.5169/seals-399650) |

@@ -10,8 +10,8 @@ Phrases à indéfini négatif (plus, jamais, rien, personne, ni) et réponses in
 import csv, io, json, re, sys
 from collections import Counter, defaultdict
 
-from maillage import ALF_CORRIGES, EMPRISES, RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from maillage import ALF_CORRIGES, EMPRISES, RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, matrice_etude, xyz
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 from verbaalpina import nommer
 
 FICHIER = RACINE / "data/brut/negation/pescarini_2022.csv"
@@ -72,15 +72,12 @@ def main():
         note = f"ne… pas {c['11']}, pas seul {c['01']}, ne seul {c['10']} phrases" + (" ; localité la plus proche du point, nom absent de la source" if p in proches else "")
         neuf.append(dict(lieu=nom[p], trait="f091", valeur=V[p], source=f"Neg22 {p[0]} pt {p[1]}", statut=STATUT, note=note))
     print(len(neuf), "valeurs", {a: dict(Counter(v for p, v in V.items() if p[0] == a)) for a in ("ALF", "AIS")}, len(ajouts), "lieux ajoutés")
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    f = next(x for x in L if "f091" in x)
+    f = matrice_etude()["f091"]
     for col, m in localiser_etude(noms)[0].items():
         d, p = min((km(xyz(*XY[p]), xyz(*m[1:3])), p) for p in V)
         if d < 25: print(f"  {'ok   ' if V[p] == f[col + 9] else 'ÉCART'} {m[6]} {f[col + 9]} / {p[0]} {p[1]} ({d:.0f} km) {V[p]} {dict(N[p])}")
     if "--ecrire" in sys.argv:
-        caducs = {r["lieu"] for r in lignes} - {r["lieu"] for r in garde + neuf}      # renommés depuis le dernier passage
-        ecrire_ajouts({l: v for l, v in lire_ajouts().items() if l not in caducs} | ajouts)
-        ecrire_zone(garde + neuf)
+        ecrire_zone(garde + neuf, ajouts)
 
 
 if __name__ == "__main__":

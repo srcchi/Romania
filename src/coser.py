@@ -13,8 +13,8 @@ import csv, io, re, sys, urllib.request, zipfile
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 
-from maillage import RACINE, charger_geonames, choisir, cle, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from maillage import RACINE, charger_geonames, choisir, cle, km, localiser_etude, matrice_etude, xyz
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 DOSSIER = RACINE / "data/brut/coser"
 URL = "https://corpusrural.fe.uam.es/coser-editor/download-TXT-LATIN1.php"
@@ -40,6 +40,7 @@ REGLES = {
     "f035": {"pleuvoir, pluie": ("llov\\w+|llueve|lluvias?|chov\\w+|chueve", "plov\\w+|pluev\\w*|pluvia"), "plein": ("llen[oa]s?|chen[oa]s?", "plen[oa]s?"), "clé": ("llaves?|chaves?", "claus?"), "appeler": ("llama\\w*|chama\\w*", "clam[aá]\\w*"),
              "flamme": ("llamas|chamas", "flamas?")},
     "f045": {"souffler": ("sopl(?:ar?|as|an|á|ao|aba[ns]?|ando|ó|e)", "sofl\\w+|sufl\\w+")},
+    "f096": {m: ("(?!)", q) for m, q in {"choses": "cosas", "années": "años", "femmes": "mujeres", "maisons": "casas", "jours": "días"}.items()},
     "f060": {"lait": ("leche", "leit[ei]?"), "nuit": ("noches?", "nueit[ei]?|noite"), "huit": ("ocho", "ueito|oito"), "fait": ("hech[oa]s?", "feit[oa]s?"), "dit": ("dich[oa]s?", "di?eito")},
     "f059": {"lait": ("leche|leit[ei]?", "llet"), "nuit": ("noches?|nueit[ei]?|noite", "nit"), "huit": ("ocho|ueito|oito", "vuit"), "fait": ("hech[oa]s?|feit[oa]s?", "fets?")},
     "f073": {"laisser": ("de[jx]\\w+", "ll?[ae]i?x\\w+")}, "f138": {"homme": ("hombres?", "homes?|omes?")}, "f128": {"connaître": ("conoc\\w+|conozc\\w+", "coñec\\w+|coneix\\w+")},
@@ -62,7 +63,7 @@ NOMS_ADO = r"\b(?!(?:híga|gana|merca|superm\w*|esta|sena|aboga|pra|sába|gra|pe
 EMPLOIS = {"f042": (PREP + r"(?!estar|az[uú]car|hogar|lugar|pajar|allá|está|verdá|navidá|papá|mamá|ciudá|edá|quizá|será|jorná|canadá|mitá|calidá|enfermedá)\w{2,}[bcdgjlmnñprstvyzu]á(?![\w’'])", PREP + r"(?!estar|az[uú]car|hogar|lugar|pajar|allá|está|verdá|navidá|papá|mamá|ciudá|edá|quizá|será|jorná|canadá|mitá|calidá|enfermedá)\w{2,}[bcdgjlmnñprstvyzu]ar(?![\w’'])"),
            "f063": (r"\b(?:ver|ciu|mi|canti|cali|navi|e|enferme|necesi|liber|socie|uni|humani|fertili|electrici|humeda)dá\b", r"\b(?:ver|ciu|mi|canti|cali|navi|e|enferme|necesi|liber|socie|uni|humani|fertili|electrici)dad\b"),
            "f064": (NOMS_ADO + r"\w{2,}ao\b", NOMS_ADO + r"\w{2,}ado\b")}
-NOTE = {"f012": "diphtongue transcrite comme dans l'orthographe, une monophtongue serait notée", "f010": "h écrit : [h] ou zéro, la source ne distingue pas", "f042": "emplois après préposition ou verbe modal",
+NOTE = {"f096": "s écrit : [s], [h] ou zéro, la source ne distingue pas", "f012": "diphtongue transcrite comme dans l'orthographe, une monophtongue serait notée", "f010": "h écrit : [h] ou zéro, la source ne distingue pas", "f042": "emplois après préposition ou verbe modal",
         "f064": "participes en -ATU, emplois", "f063": "noms en -ITATE, emplois"}
 N_FINAL = (r"\b(?:tambié|quié|jamó|corazó|camió|razó|cajó|jabó|ningú|algú|sarté)(?!\w)", r"\b(?:también|quién|jamón|corazón|camión|razón|cajón|jabón|ningún|algún|sartén)\b")
 SEUIL = .1      # les deux résultats : le moins fréquent fait au moins deux emplois et 10 % du total
@@ -147,7 +148,7 @@ def main():
     noms, _ = charger_geonames(); ajouts, sans = nommer(X, noms)
     for t in [*REGLES, *EMPLOIS, "f058"]: print(t, dict(Counter(v[0] for (_, tt), v in sortie.items() if tt == t)), end=" ; ")
     print(f"\n{len(X)} localités, {len(ajouts)} placées ; sans place sûre : {', '.join(sans)}")
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig"))); M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+    M = matrice_etude()
     ok = 0
     for col, m in localiser_etude(noms)[0].items():
         if m[0] != "ES": continue
@@ -162,8 +163,7 @@ def main():
             for (c, t), (v, un, zero) in sortie.items() if c in ajouts]
     print(len(neuf), "valeurs")
     if "--ecrire" in sys.argv:
-        ecrire_ajouts({l: v for l, v in lire_ajouts().items() if ", COSER " not in l} | {a[0]: a[1:] for a in ajouts.values()})
-        ecrire_zone(garde + neuf)
+        ecrire_zone(garde + neuf, {a[0]: a[1:] for a in ajouts.values()})
 
 
 if __name__ == "__main__":

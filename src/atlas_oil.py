@@ -10,8 +10,8 @@ ou de lexique. Rien n'est déduit d'une graphie calquée sur le français. Un mo
 import csv, re, sys
 from collections import Counter, defaultdict
 
-from maillage import RACINE, charger_geonames, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from maillage import RACINE, charger_geonames, km, localiser_etude, matrice_etude, xyz
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 G = r"(?<![\w])"       # début de mot
 MANT, PAL = r"m[aäåo]n?(?:in)?t", r"(?:mant|pal|cab|cas|cap|pard|pèl|saur|cot|frak)"
@@ -58,6 +58,7 @@ def lire():
         if not (46.45 < la < 51.5 and -5.5 < lo < 7.7) or r["affiche"] != "1" or r["motif"] or not r["texte"] or r["texte_identique_a"] or EXCLUS.search(r["nom"]) or r["nom"] == "Paris": continue
         if r["dialecte_atlas"].split()[:1] in (["bre"], ["als"]): continue
         nom = re.sub(r"- ", "-", re.sub(r"\d+$", "", r["nom"])).strip()
+        nom = re.sub(r"\s*\((.+)\)$", r", \1", nom)      # « Waimes (Ovifat) » : une parenthèse est ignorée en cherchant le lieu
         T[nom].append((r["id"], la, lo, "FR" if r["pays_atlas"].startswith(("France", "luxembourg france")) else "BE" if r["pays_atlas"].startswith("Belg") and not nom.startswith("Rieux") else "CH" if r["pays_atlas"].startswith("Su") else "GB" if la > 49 and lo < -2 else "FR", " ".join(r["texte"].split())))
     return T
 
@@ -84,8 +85,7 @@ def main():
         for t, c in classes.items():
             for k in "10": print(t, k, ", ".join(f"{f} {n}" if n > 1 else f for (kk, m, f), n in c.most_common() if kk == k)[:900])
         return
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+    M = matrice_etude()
     noms, _ = charger_geonames(); ref = [(m[6], xyz(*m[1:3]), c) for c, m in localiser_etude(noms)[0].items()]
     bilan, pres = defaultdict(Counter), {}
     for lieu, X in T.items():
@@ -104,9 +104,7 @@ def main():
     if "--ecrire" in sys.argv:
         lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))
         garde = [r for r in lignes if not (r["source"].startswith("AtlS ") and r["statut"] == STATUT)]
-        ecrire_zone(garde + neuf)
-        ici = {r["lieu"] for r in neuf}      # ceux de fable.py ont le même suffixe, on les garde
-        ecrire_ajouts(lire_ajouts() | {n: X[0][1:4] for l, X in T.items() if (n := f"{l}, atlas sonore") in ici})
+        ecrire_zone(garde + neuf, {f"{l}, atlas sonore": X[0][1:4] for l, X in T.items()})
 
 
 if __name__ == "__main__":

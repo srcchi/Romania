@@ -3,6 +3,7 @@
 « Consulté » = lu par extraits automatiques, pas intégralement. Vérifier dans le PDF avant de citer ou de coder.
 
 ## Socle
+- Lieutard, Hervé, *Initiation à la linguistique romane*, cours W123OC9, université Montpellier 3, non daté, fourni par Sami. Langues standard, pas de localités : sert à classer les cartes (`docs/priorites.md`), pas à coder. Roumain, histoire et textes d'exercice non lus.
 - Boula de Mareüil, Evrard, François, Romano (2025), *Computer modelling of innovations relative to Latin in contemporary Romance dialects*, Isogloss 11(3)/8. DOI 10.5565/rev/isogloss.423. PDF : https://ddd.uab.cat/pub/artpub/2025/309978/isogloss_a2025v11n3a10.pdf (consulté)
 - Matrice 145 traits × 61 points : https://tiny.cc/Romance_innovations (Google Sheet, copie dans `data/brut/matrice_etude.csv`)
 - Atlas sonore : https://atlas.lisn.upsaclay.fr/ , tableau : https://atlas.lisn.upsaclay.fr/liste.html (CC BY-NC-SA 4.0). Données : atlas.json, AtlasI.json, AtlasCH.json, AtlasG.json, AtlasBO.json, AtlasWords.json, récupérées le 28/12/2026 dans `data/brut/atlas/`

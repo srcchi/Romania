@@ -1,10 +1,27 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 55087 lignes au 31/12/2026 : 2606 confirmées, **52481 à revoir**, dont 2643 des TPPSR, 7288 de Papanti, 16864 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 2566 de l'ALPI, 2291 de l'atlas sonore (oïl), 5976 de l'atlas sonore (reste du domaine, AtlR), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 55279 lignes au 31/12/2026 : 2606 confirmées, **52673 à revoir**, dont 2643 des TPPSR, 7288 de Papanti, 16864 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 2566 de l'ALPI, 2291 de l'atlas sonore (oïl), 5976 de l'atlas sonore (reste du domaine, AtlR), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
 **Contrôle terminé** : 60 lignes au hasard relues à l'aveugle par Sami sur l'image de la source (`data/brut/controle/`), 58 valeurs conservées. Erreur estimée à 3 %, intervalle de confiance à 95 % de 0,4 à 11,5 %. Le contrôle ne mesure ni les oublis ni les extractions automatiques.
 
-## Reprise : ce qu'il reste à faire (état au 29/12/2026)
+## Prochaine session (consigné le 31/12/2026)
+
+But constant : resserrer le maillage sur toute la Romania. Règle : Claude propose, Sami confirme.
+
+**Sami**
+- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, `intitules`.
+- Question ouverte : f003 en Surselva, `1/0` ou 1.
+- « dataset NEG ALL withTYPES.csv », à la racine, est identique à `data/brut/negation/pescarini_2022.csv` : peut être supprimé.
+
+**Claude, dans l'ordre**
+1. Appliquer les exports arrivés.
+2. Préparer le lot HTML 257 et suivants : les quatre points de la section « À soumettre à Sami dans un lot HTML », plus deux traits à créer ou non, MB distinct de ND (sous f116) et NN > [ɲ] (`priorites.md`).
+3. Coder Adam 1881 à partir des listes de communes plus bas, après lecture des p. 49-50 sur image. Le pronom sujet (p. 163-166) d'abord : c'est la carte la plus pauvre.
+4. CT latin en France : une carte de l'ALF, « lait », « nuit » ou « fait », soumise en lectures API.
+5. Pluriel (f096) en France et au Portugal, puis les autres manques listés dans `priorites.md`.
+6. Guerlin 1899, f056, sur image.
+
+## Liste plus ancienne (état au 29/12/2026)
 
 Règle : Claude propose, Sami confirme avant toute modification de valeur.
 
@@ -21,7 +38,7 @@ Règle : Claude propose, Sami confirme avant toute modification de valeur.
 
 **À décider par Sami**
 - Licence du dépôt GitHub, aujourd'hui public et sans licence.
-- Prénoms de Garnier, Morin et Lieutard, manquants dans `BIBLIOGRAPHIE.md`.
+- Prénoms de Garnier et Morin, manquants dans `BIBLIOGRAPHIE.md`.
 - Copie de sauvegarde hors GitHub des PDF et de `data/brut/controle/extraits/`, exclus du dépôt.
 - Nouveau tirage de contrôle ou non, voir ci-dessous.
 
@@ -258,7 +275,7 @@ Demande de Sami : chercher dans les sources déjà utilisées les autres traits 
 
 ## Audit du 31/12/2026
 
-Contrôle : chaque script a été rejoué dans une copie du projet, puis comparé ligne à ligne. Les valeurs enregistrées correspondent toutes aux règles actuelles, y compris Papanti (7527) et les Tableaux romands (2891), qui ne se remplacent pas d'eux-mêmes.
+Contrôle : chaque script a été rejoué dans une copie du projet, puis comparé ligne à ligne. Les valeurs enregistrées correspondent toutes aux règles actuelles, y compris Papanti (7527) et les Tableaux romands (2891).
 
 Corrigé :
 - `atlas_oil.py --ecrire` aurait effacé les coordonnées de 302 lieux ajoutés par `fable.py`. Rien n'a été perdu, le cas ne s'était pas produit.
@@ -268,7 +285,18 @@ Corrigé :
 - Sassari, point 922 de l'AIS, figurait sous deux noms : un seul maintenant.
 - Clés COSER, RL2 à RL26 et Atlas absentes de la bibliographie de l'application.
 
-Reste, sans correction : 61 lieux non localisés, donc absents des cartes (liste donnée par `maillage.py`) ; Waimes et Éghezée ont chacun deux textes de villages voisins placés au même endroit.
+Reste, sans correction : 61 lieux non localisés, donc absents des cartes (liste donnée par `maillage.py`).
+
+## Second audit du 31/12/2026
+
+Contrôle : les 12 scripts rejoués dans une copie, aucune valeur changée. Une validation simulée de Sami sur six sources est conservée au relancement.
+
+- Une valeur corrigée par Sami n'est plus doublée par celle que le script repropose. Papanti et les Tableaux romands remplacent désormais leurs propres lignes, sauf celles relevées à la main avec la page.
+- Waimes, Éghezée et Gouvy : chaque village a maintenant son point (Ovifat, Sourbrodt, Taviers, Hanret, Sterpigny).
+- 21 lieux ajoutés mais inutilisés retirés de `lieux_ajoutes.csv`.
+- COSER : pluriel en -s (f096) ajouté, 192 valeurs. Le *s* écrit ne dit pas s'il est prononcé.
+- Pages HTML de `carte.py` supprimées du code, l'application les remplace. **Perdu avec elles :** la liste des sources divergentes à moins de 3 km. Les 44 anciennes pages restent dans `data/produit/cartes/` : ne pas les ouvrir avant d'avoir rendu les lots 144-163 et 164-183.
+- Cartes fusionnées : 29 faits, classés d'après le cours de Lieutard (`priorites.md`).
 
 ## CT latin (31/12/2026)
 

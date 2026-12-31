@@ -7,9 +7,9 @@ Lit data/brut/ais/*.csv : carte, titre, mot, point, api, lecteur. Une lecture se
 Un mot compte une fois ; un mot aux deux résultats au même point ne compte pas. Source écrite « AISn pt 937 », pour ne pas la mêler à VerbaAlpina (« AIS pt »).
 """
 import csv, re, sys
-from collections import Counter, defaultdict
+from collections import defaultdict
 
-from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
+from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, matrice_etude, xyz
 from tppsr import STATUT, ZONE, ecrire_zone, lire_ajouts, valeur
 
 V = "[aeiouɛɔãõũ]"
@@ -88,8 +88,7 @@ def main():
     place = {l: (float(v[0]), float(v[1])) for l, v in lire_ajouts().items()}
     for n in {lieu[p] for p, _ in sortie} - set(place):       # nom simple, donné par GeoNames
         place[n] = choisir([r for r in noms[cle(n)] if dans_emprise(r, "AISn")])[0][1:3]
-    L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {x: r for r in L[4:] for x in r if re.fullmatch(r"f\d{3}", x)}
+    M = matrice_etude()
     accord = 0
     for col, m in localiser_etude(noms)[0].items():
         for (p, t), v in sortie.items():
