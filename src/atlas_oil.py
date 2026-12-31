@@ -14,7 +14,7 @@ from maillage import RACINE, charger_geonames, km, localiser_etude, matrice_etud
 from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 G = r"(?<![\w])"       # début de mot
-MANT, PAL = r"m[aäåo]n?(?:in)?t", r"(?:mant|pal|cab|cas|cap|pard|pèl|saur|cot|frak)"
+MANT, PAL = r"m[aäåo]n?(?:in)?t", r"(?:mant|pal|cab|cas|cap(?!uch|ét)|pard|pèl|saur|cot|frak)"
 PRET = r"\b(?:b[ou]\w*f+|s[ou]+f+l*|ch?o\w*fl|c\w*m\w+n[cç]h?|q\w*m\w*n[cç]h?|r?e?r?a?n?\w*n[ou]+n[cç]h?|h[ao]l|d[ée]hal|out|ôt|tir)"
 AUX = r"(?:\ba|\bè|\bé|\bo|\bot|\best?|\bs[oae]+n?t?|\bse|\bsont|\bsant|\bs['’]|\bs['’]? ?ont) ?"
 # trait : {mot : (forme qui vaut 1, forme qui vaut 0)}
@@ -29,9 +29,9 @@ REGLES = {
     "f024": {"manteau": (rf"\b{MANT}(?:ea|ia|ya)\b", rf"\b{MANT}(?:ia[uoüw]|iô|ê|é|è|ez|ieu|ai)\b")},
     "f025": {"manteau": (rf"\b{MANT}(?:ê|é|è|ez|ai)\b", rf"\b{MANT}(?:ia[uoüw]|iô|ea|ia|ya|ieu)\b")},
     "f032": {"commencer": (r"\b(?:[ck]|qu)\S{0,5}m(?:[aeiëïéoîâ]+n?)?ch\w*", r"\b(?:[ck]|qu)\S{0,4}m(?:[aeiëïéîâ]+n?)?[cs](?!h)[îiïéèea]\w*"), "force": (r"\bf[oôuûwaâ]+\w{0,2}ches?\b", r"\bf[oôuûwaâåèéê]+\w{0,2}ces?\b"), "renoncer": (r"\b\w*r?['’]?n[oôu]+nch\w*", r"\b\w{0,3}['’]?n[oôu]+n[cs](?!h)\w+")},
-    "f042": {"souffler": (r"(?:\bà|\ba|\bè|\bd['’]) ?(?:s|ch|sh)\w*f+l?y?i?[éèêîàë]+y?(?![\wrz])", N)},
+    "f042": {"souffler": (r"\b(?:m[iîeèéo]\w*|bot\w*|atak\w*|\w*min\w*)[´'’]? (?:à|a|è|d['’]) ?(?:s|ch|sh)\w*f+l?y?i?[éèêîàë]+y?(?![\wrz])", N)},
     "f045": {"souffler": (r"(?:s|ch|sh)[ou]\w*p+l\w*", r"\b(?:s|ch|sh|çh|h)[ouôeéû]\w{0,3}f+['’]?[liy]\w*")},
-    "f074": {"souffler": (r"\b(?:s|ch|sh|çh)\w*f+l?i?\w?(?:ait|eut|eût|oit|oait|ot|out|oût|et|eot|ét|wot)\b", r"\b(?:s|ch|sh|çh)\w*f+l\w?[éèeî]+v[eé]?\b"), "serrer": (r"\br['’]?\w{0,3}s\w{1,2}r+(?:ait|eut|eût|oit|oait|ot|out|et|eot|ét)\b|\bs\wrr(?:ait|eut|eût|oit|oait|ot|out|et|eot|ét)\b", r"\b\w{0,3}s[eèéa]r+[éèeî]+v[eé]?\b"),
+    "f074": {"souffler": (r"\b(?:s|ch|sh|çh)\w*f+l?i?\w?(?:ait|eut|eût|oit|oait|ot|out|oût|et|eot|ét|wot)\b", r"\b(?:s|ch|sh|çh)\w*f+l\w?[éèeî]+v[eé]?\b"), "serrer": (r"\br(?![eèéë]\w?us)['’]?\w{0,3}s\w{1,2}r+(?:ait|eut|eût|oit|oait|ot|out|et|eot|ét)\b|\bs\wrr(?:ait|eut|eût|oit|oait|ot|out|et|eot|ét)\b", r"\b\w{0,3}s[eèéa]r+[éèeî]+v[eé]?\b"),
              "avancer": (r"\w*van[cç]h?e?(?:ait|eut|eût|oit|oait|ot|out|et|eot|ét)\b", r"\w*van[cç]\w?[éèeî]+v[eé]?\b")},
     "f077": {"imparfait, 3e pers. du pl.": (r"\b(?!\w*m[iéeaî]+n|parv|r?at\w*nt|conv|dev|rev|\w*chur|conn)\w{4,}(?:[iïîy]nn?t|aint|ént|[îï]t)\b|\bdisp\w+[iîé]n['’]?(?!\w)|\b\w{4,}[iîé]n['’](?=,)", r"\b\w{3,}(?:aient|ott?['’]?nt|eott['’]nt|iont|oint|ouent|oétent|eutent)\b")},
     "f080": {"prétérit": (PRET + r"it(?:ent|ant)?\b", PRET + r"a\b")},
@@ -39,7 +39,7 @@ REGLES = {
     "f097": {"son": (rf"\b(?:sin|sen|son|sun|san|sén|soun|s['’]n|sïn|sôn)(?= ?['’]?{PAL})", rf"\b(?:si|sé|su|së|sè|se|so)(?= {PAL})")},
     "f099": {"son": (rf"\b(?:so|sou|sau)(?= {PAL})", rf"\b(?:sin|sen|son|sun|san|sén|soun|si|sé|su|së|sè|se)(?= {PAL})")},
     "f113": {"celui qui": (r"\b(?:l['’]?|le|li|lu|lé|él|el|èl)\s?(?:sien|syin|syi[nñ]|si[eé]n)\b", r"\b(?:c[iîéèu]|ç[uoiî]|ch?['’]?t[iîu]|cti|çti|sti|cén|cia|cel?|ceu|ceû|celu\w*|çta|sute|cht\w+|tchi|ceuss?|chti)['’]? ?(?:l[aoà] ?)?(?=k|q|c?h?['’]?k|qu)")},
-    "f120": {"premier": (r"\bp[rëeéuèoi'’]{1,4}m[iîyéèeoë]{1,3}r?\b", N)},
+    "f120": {"premier": (r"\bp[rëeéuèoi'’]{1,4}m(?!e\b)[iîyéèeoë]{1,3}r?\b", N)},
     "f124": {"d'accord": (r"\bd['’] ?as+[eaé]n\w*", r"\bd['’] ?(?:e|è|a|ai|é)['’]?[ck]+w?[oôåâaèéêuö]\S*")},
     "f125": {"reconnaître": (r"\b[aeéèo]r['’]?[ck](?![hr])\w{0,3}n+\w*", r"\br[eèéiuë]?\w?['’]?(?:c|k|qu)(?![ham])\w{0,3}['’]?n\w*")},
     "f131": {"moment": (r"\bm[ou]+m[aâä]+n\w*", r"\bm[ou]+m[iïî]n\w*"), "vent": (r"\bvant\b", r"\b(?:[lʻ]['’]|li|lu|le|lé|el|èl|èche|ech|éch|ch['’]) ?v[iïî]nt\b")},
@@ -48,6 +48,7 @@ REGLES = {
 NOTE = {"f008": "S devant T dans « était »", "f077": "première phrase seulement", "f012": "O ouvert entravé dans « fort »", "f076": "même forme que f074 : l'imparfait en -eve se maintient ou cède", "f131": "graphies « vent, moment » non comptées, calquées sur le français", "f097": "devant « manteau, paletot, etc. »", "f099": "devant « manteau, paletot, etc. »",
         "f133": "prétérit ou participe", "f080": "seulement si le récit est au prétérit"}
 EXCLUS = re.compile("français|deutsch|English|nederlands")
+RIFONDOU = re.compile("foirt|bijhe|voyaedj", re.I)       # orthographe commune du wallon : ne dit pas la prononciation du lieu, et l'étiquette « graphie » de l'atlas est parfois inversée. Trois formes au moins : une ou deux peuvent se glisser dans un texte local
 
 
 def lire():
@@ -55,7 +56,7 @@ def lire():
     for r in csv.DictReader(open(RACINE / "data/produit/atlas_points.csv", encoding="utf-8-sig")):
         try: lo, la = float(r["lon"]), float(r["lat"])
         except ValueError: continue
-        if not (46.45 < la < 51.5 and -5.5 < lo < 7.7) or r["affiche"] != "1" or r["motif"] or not r["texte"] or r["texte_identique_a"] or EXCLUS.search(r["nom"]) or r["nom"] == "Paris": continue
+        if not (46.45 < la < 51.5 and -5.5 < lo < 7.7) or r["affiche"] != "1" or r["motif"] or not r["texte"] or r["texte_identique_a"] or EXCLUS.search(r["nom"]) or r["nom"] == "Paris" or len(RIFONDOU.findall(r["texte"])) > 2: continue
         if r["dialecte_atlas"].split()[:1] in (["bre"], ["als"]): continue
         nom = re.sub(r"- ", "-", re.sub(r"\d+$", "", r["nom"])).strip()
         nom = re.sub(r"\s*\((.+)\)$", r", \1", nom)      # « Waimes (Ovifat) » : une parenthèse est ignorée en cherchant le lieu

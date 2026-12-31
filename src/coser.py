@@ -52,6 +52,16 @@ REGLES = {
     **{t: {"prétérit de 1re conjugaison": (N, PRET + "ó")} for t in ("f079", "f080", "f081")},
     "f016": {"article": ("~\\b(?:el|la|los|las) (?!su|mi|tu|que|de)\\w{3,}", N)}, "f017": {"article": ("~\\b(?:es|sa) (?=cas|dona|pare\\b)", "~\\b(?:el|la|los|las) (?!su|mi|tu|que|de)\\w{3,}")},
     "f111": {"article": (N, "~\\b(?:el|la|los|las) (?!su|mi|tu|que|de)\\w{3,}")},
+    # relevés aussi dans les textes de l'atlas (fable.py)
+    "c01a": {"une, casa": (N, "una|casa")}, "v03": {"une, casa": (N, "una|casa")}, "k05": {"une, casa": (N, "una|casa")},
+    "f071": {"dans": (N, "~\\ben (?:la|el|una|casa)\\b")}, "f072": {"dans": (N, "~\\ben (?:la|el|una|casa)\\b")}, "f094": {"avec": (N, "~\\bcon (?:la|el|los|las|un|una)\\b")}, "f095": {"avec": (N, "~\\bcon (?:la|el|los|las|un|una)\\b")},
+    "f102": {"se": ("~\\bsi (?:llama|hac|pon|iba)\\w*", "~\\bse (?:llama|hac|pon|iba)\\w*")}, "f106": {"connaître": (N, "conocer|conocía")}, "f130": {"IN- initial": ("ense[ñn]\\w+|enferm\\w+|entonces|enton", "insi?[ñn]\\w+|inferm\\w+|intonces")},
+    "f132": {"et": ("~\\by (?:el|la|los|las)\\b", "~\\be (?:el|la|los|las)\\b")},
+    "f033": {"une": (N, "una"), "lune": (N, "lunas?"), "mule": (N, "mul[oa]s?"), "mûr": (N, "madur[oa]s?"), "fumée": (N, "humo|fumo")},
+    "f051": {"feu": ("fuegos?|fueu", "fuecos?"), "vie": ("vidas?", "vitas?"), "ami": ("amig[oa]s?", "amic[oa]s?"), "savoir": ("saber|sabía", "saper|sapeba"), "tête": ("cabezas?", "capezas?"), "loup": ("lob[oa]s?", "lop[oa]s?")},
+    "r01": {"filet (LUMBU)": ("lomos?", "lombos?"), "pigeon (PALUMBU)": ("palom[oa]s?", "palomb[oa]s?")},
+    "r02": {"quand": ("cuann?o", "cuando"), "rond": ("redonn?[oa]s?", "redond[oa]s?"), "second": ("segunn?[oa]s?", "segund[oa]s?"), "vendre": ("venn?er", "vender")},
+    "r03": {"année": ("años?", "ann?os?"), "roseau": ("cañas?", "cannas?"), "drap": ("paños?", "pann?os?"), "cabane": ("cabañas?", "cabann?as?")},
     "f101": {"mon, son": ("~\\b(?:la|el|las|los) (?:su|mi|tu)s? (?!que|no|y|se|me|es|en|de)\\w{3,}", "~\\b(?:de|en|con|a|por|para|pa) (?:su|mi)s? \\w{3,}")},
     **{t: {"son": (r, "~\\bsus? (?=casa|padre|madre|marido|hij|mujer|herman|famil|tierr|puebl)\\w+")} for t, r in (("f097", "~\\bson (?=padre|marido|hij|herman)\\w+"), ("f098", "~\\bse[ou] (?=padre|marido|hij|herman)\\w+"))},
     "f137": {"son": ("~\\bsus? (?=casa|madre|mujer|hermana|marido|padre)\\w+", "~\\bs[uo]a (?=casa|madre|mujer|hermana)\\w+")},
@@ -153,7 +163,7 @@ def main():
     for col, m in localiser_etude(noms)[0].items():
         if m[0] != "ES": continue
         for (c, t), v in sortie.items():
-            if c in ajouts and (d := km(xyz(*ajouts[c][1:3]), xyz(*m[1:3]))) < 45:
+            if t in M and c in ajouts and (d := km(xyz(*ajouts[c][1:3]), xyz(*m[1:3]))) < 45:
                 if M[t][col + 9] == v[0]: ok += 1
                 else: print(f"  écart {t} {m[6]} {M[t][col + 9]} / {ajouts[c][0]} ({d:.0f} km) {v}")
     print(ok, "accords avec l'étude à moins de 45 km")

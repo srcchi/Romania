@@ -19,6 +19,7 @@ ARTICLE = {m: (r"^(?:[ae] )?i?s?s[aou]s? |^s [iɔa]|^is |^sas? ", r"^(?:a )?[lr]
 PLURIEL = {"chien": ("li .*i$|; (?:[lrʎj]?[ieə]|u) .*[iəj]$", "s[ae]?$"), "clé": ("l[ei] .*i$|; (?:[lrʎj]?[ieə]|u) .*[iəej]$", "; .*[sz]e?$|^is .*s$"), "fleur": ("li .*i$|; (?:[lrʎj]?[ieə] )?.*[iə]$", "(?:; |^|i ).*r?[eo]?is$|es$"), "feuille": ("li .*i$", "; .*a[sz]a?$")}
 # trait : {mot : (forme qui vaut 1, forme qui vaut 0)}
 REGLES = {
+    **{k: {"vache": (u, z), "poule": (u, z), "lune": (u, z), "échelle": (u, z)} for k, u, z in (("c01a", "ə$", "[aɐɑoɔeɛ]$"), ("v03", "[oɔ]$", "[aɐɑəeɛ]$"), ("k05", "[eɛ]$", "[aɐɑəoɔ]$"))},
     "f003": {"chien": ("(?:tʃ|ts|ʃ)[ãi]?", f"{K}w?[aãæɛeɔ]"), "vache": ("(?:tʃ|ts|ʃ)a?$", "(?:kk?|ʔ)[aə]?(?:sa)?$")},
     "f007": {"échelle": ("^(?:s )?i[sχ]", "a (?:[sʃ]k|χχ)")},
     "f008": {"échelle": (JAMAIS, "[sʃ]k")},
@@ -92,7 +93,7 @@ def main():
     accord = 0
     for col, m in localiser_etude(noms)[0].items():
         for (p, t), v in sortie.items():
-            if km(xyz(*place[lieu[p]]), xyz(*m[1:3])) < 6 and (e := M[t][col + 9]) in ("0", "1"):
+            if km(xyz(*place[lieu[p]]), xyz(*m[1:3])) < 6 and t in M and (e := M[t][col + 9]) in ("0", "1"):
                 if v[0] == e: accord += 1
                 else: print(f"  écart {t} {m[6]} {e} / {lieu[p]} {v}")
     print(accord, "accords avec l'étude à moins de 6 km")

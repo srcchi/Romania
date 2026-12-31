@@ -20,6 +20,7 @@ for c in cas:
     pages = ''.join(map(img, sorted((D / 'extraits/pages').glob(f"{c['rang']:02d}[a-z].jpg"))))
     if pages:
         figs += f'<details><summary>Voir les pages entières</summary>{pages}</details>'
+    if c.get('son'): figs = f'<audio controls preload="none" style="width:100%" src="{e(c["son"])}"></audio>' + figs
     cle = ''.join('<tr>' + ''.join(f'<td>{e(x)}</td>' for x in l) + '</tr>' for l in c.get('cle', []))
     if cle:
         cle = f'<table><caption>Clé de notation</caption><tr><th>Signe</th><th>Valeur API</th><th>Défini où</th></tr>{cle}</table>'

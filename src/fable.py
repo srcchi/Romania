@@ -28,6 +28,16 @@ PLUS1, PLUSC, PLUST, PLUS0 = r"pi[uùüòóo]|pì|pio|piü|pjü", r"c?chi[uùúu
 FORT = r"f(?:[oòóôöûu]|ou|oû|w[aeèéôo]|ua|oua|uo|oue|ouo|ouò)r"
 INF = r"(?:s[ou]+f+i?|souf|b[ou]+f|c?ciusci|[sʃ]c[ah][lu]|le[vb]|[gc]av|tir|ti[rř]|fa|parl|s[cg]iald|scjald|scaud|cavud)"
 AV = r"\b(?:a|à|di|d'|de|da|dë|per|pe|pi|pë|par|e) "
+FA = r"(?:n?[uü]n|t[oòuü]+[td]+|f[oòóôu][uw]?[aeoò]?(?:r[sçcz]+|[çz]+)|tr[ae]m\w+n|b[iî][szjʒ]+|capp?)"      # radical d'un féminin en -A
+DINS = r"(?:d[eéèë]?)?d[iîïe]n[ts]?z?|dans|dintre|dyê|dedeun"
+VET = r"(?:[\wàâêîôû']+ ){0,2}(?:[ld]'|s')?(?:mant|cap[aoeò]|capp|tabar|pal\w{0,2}t|sail|giacc|jaqu|chaqu)\w*"
+IMP = r"(?:[\w]{0,3}(?:put|pit|puch|sput)|s[oòu]+f+l{0,2}|b[ou]+[fh]{1,2}|sopl|sarr|assur|as+egur|abrig|litig)"
+IMP2 = r"(?:p[ouò]+[dt]|v[ou]+l|h?av|di[sczg]|fa[sczg]|hac|hab|t[ei]n|v[ei]n|quer|d[ei]v|sap|sab)"
+QD = r"(?<!\w)(?:[ckq]u?an(?:t|d|d[uo]|do|nu?|t[ue]?)?|tyaind|cuan[dt]o?|quor[ao]|coura)\b['’]?"
+AVU = r"(?:h?[aeoàãáé]n[tu]?|ont?|ani|anta|h?avian?|av[aàeiî]+nt?|ia?n|son|v[eiéëy][gdkjsi]?[aeiéèouëóò]\w*|v[iï]n?t?r?[eoaè]?n?t?|v[iu]d\w+|veg\w+|v[iî]r\w+|v[ií]ttir\w+)(?![\w'])"
+REFL = r"(?:disp\w+|desp\w+|dich\w+|lit\w+|m[ie][st]+\w*|so[nò]?t?|sun|van?|vo[lu]\w+|barall\w+|pel\w+|l[eiu]v?[auò]\w*|str[iî]n\w+|s[ae]rr\w+|tap\w+|abri\w+|avan\w+|av[iì]cin\w+|ap+\w+ch\w+|mit)(?![\w'])"
+PART1 = r"(?:r[eéi]?[sz]?ch?au[fd]\w*|r?[ei]?s?ch?au[fd]|r?i?s?cald|env\w*lou?p+|(?:s|a[ck]|in|en)?(?:c|k|qu)[oueë]*m+[eiaoué]*n[csçz]+i?|r[eëié]?n[ou]+n[csçz]+i?|calent|escalf)"
+PERS = r"(?:crist|crëst|viagg?|via[tgx]|viand|pass|[ou]?[ou]mm?[eëuio]|caminant|foras|furest|pellegr|manti?[eè]|capp|giacc)\w*"
 # trait : [(groupes, mot, forme qui vaut 1, forme qui vaut 0)] ; motifs sur le mot entier, ou sur le texte si le motif commence par « ~ »
 N = "(?!)"
 REGLES = {
@@ -38,6 +48,7 @@ REGLES = {
     "f005": [("CMOF", "était", r"esteu\w*|ét(?:ait|ot|eut|èt|ét|out|oit|at)|êtot|ètat|ètot|èsteve", r"[eèé]r[aeoiáà]|iér[ea]|ir[aeè]"), ("NSKDURTB", "était", N, r"(?:i|j)?[eéè]r[aeëi]|jer|i[eè]r")],
     "f006": [("CMOF", "chacun", r"ch[aeä]i?sc[uo]n|chac[uo]n|chaquin|chakon|châk[uo]n", r"cadun"), ("TB", "chacun", r"cadasc[úu]n?", N), ("NSK", "chacun", N, r"ogn'?[iu][dn]?\w*")],
     "f007": [("CM", "*sC initial", r"es(?:ch|c|tr|p)[aeiou]\w{3,}", r"s(?:ch|c|t|p)[aeiouré]\w{3,}"), ("TB", "*sC initial", r"es(?:c|t|p)[aeiour]\w{3,}", N), ("D", "*sC initial", r"is(?:c|t|p)\w{3,}", N), ("NSKU", "*sC initial", r"ë[sʃ](?:c|t|p)\w{3,}", r"s(?:c|t|p)(?![ei])\w{3,}")],
+    "f008": [("NSKDU", "S devant consonne", N, r"\w*(?:disp|quest|chist|bast|vist|crist|stess|trist)\w*")],
     "f010": [("CM", "fort", r"h[òo]rt", r"f\w{0,3}rt"), ("CM", "force", r"h[òo]r[sç]a", r"f\w{0,3}r[sç]\w+"), ("NKURTBOF", "fort", N, rf"{FORT}t[eëiuh]*"), ("S", "force, dehors", r"h[ou]r[zsa]\w*|husta", r"f\w{1,2}r?zz?[aë]"), ("S", "fort", r"h\w{1,2}rt\w?", r"f\w{1,2}rt\w?")],
     "f012": [("M", "fort", r"fou[aoòe]rt", r"f[oò]rt"), ("U", "fort", r"fuart", r"fort"), ("B", "fort", r"fu[eo]rtes?", r"fortes?"), ("NRTK", "fort", N, r"f[oòóôö]r?t[eëi]?|f[oô]lt[ie]|fòltis?"), ("S", "fort", N, r"f[oòóö]rt[eëi]?|fott[ie]")],
     "f013": [("SKD", "vent", r"v[iy][eëa]n[dt]\w?", r"[vb][eèéi]n[dt]\w?")],
@@ -50,7 +61,7 @@ REGLES = {
     "f025": [("MNFU", "manteau", r"mant[éèêe]i?", r"mant\w*[lu]\w{0,2}|mantèth|mant\w*ô")],
     "f026": [("F", "manteau", r"mant\w{0,3}ô", r"mant[éèêe]i?|mant\w+l\w?")],
     "f031": [("NKDTB", "quand", r"[ck]an[td]\w?", r"[qck][uw]an[tdn]\w*|quan"), ("S", "quand", N, r"c?c?[qck]uan[tdn]\w*")],
-    "f033": [("N", "un, plus", r"ün[aou]?|c?ciü|pi?ü|plü|püs\w+|v[iü]dü\w?", N), ("R", "un, plus", r"ün[ae]?|pl?ü|vidü", N), ("MO", "plus, vu", r"pl?us?|v[uû]|veg[uû]", N), ("SKD", "un, plus", N, r"unu|una|c?chi[uù]|pi[uù]|prus|c?ciù")],
+    "f033": [("N", "un, plus", r"ün[aou]?|c?ciü|pi?ü|plü|püs\w+|v[iü]dü\w?|\w*[ck]ün|\w*gnün|s[cg]?i?ü|(?:a|dë?u?e?)vüu?", N), ("R", "un, plus", r"\w*ün[ae]?|(?:da)?pl?ü|vidü|sü|st[u]?v?ü", N), ("F", "un, plus", r"\w*ün|pl?üs?", N), ("TB", "un, une", N, r"un[ao]?|nuna|ningun[oa]"), ("U", "un, une", N, r"un[ae]?"), ("MO", "plus, vu", r"pl?us?|v[uû]|veg[uû]", N), ("SKD", "un, plus", N, r"unu|una|c?chi[uù]|pi[uù]|prus|c?ciù")],
     "f034": [("D", "plus", r"prus?", r"plus?")],
     "f035": [("NSK", "plus", rf"{PLUS1}|{PLUSC}|{PLUST}", PLUS0), ("RU", "plus", N, PLUS0)],
     "f038": [("NSK", "plus", rf"{PLUS1}|{PLUSC}|{PLUST}", PLUS0), ("RU", "plus", N, PLUS0)],
@@ -63,9 +74,48 @@ REGLES = {
     "f048": [("SKD", "manteau", r"mant[ie]+[dḍ]{1,2}h?\w?", r"mant[ieèéëa]+l+[oueëi]?"), ("SKD", "celui, lui", r"[cqi][hu]?u?[ie]d+[aouië]|idd[ua]", r"[cqk]h?u?[ie]ll?[aouë]")],
     "f053": [("CMFNUR", "vent, voir, voyageur", V1, N), ("MOFNUR", "vent, voir, voyageur", N, r"v[eéièoëua]\w+|vi\w+|vyu|vu"), ("SKDB", "vent, voir, voyageur", V1, N)],
     "f056": [("O", "manteau, vent", r"mant\w+|v[ei]nt|vant", N)],
-    "f057": [("CM", "una", r"ua", r"un[ao]"), ("NSKTU", "una, tramontane", r"ũa", r"una|tr[ae]m[ou]n[td]\w*an[aeëo]")],
+    "f057": [("CM", "una", r"ua", r"un[ao]"), ("NSKTUB", "una, tramontane", r"ũa", r"una|tr[ae]m[ou]n[td]\w*an[aeëo]")],
+    # ajoutés le 31/12/2026 : A final atone, morphologie et lexique de la fable
+    **{k: [(g, "-A final", un, zero) for g, un, zero in v] for k, v in {
+        "c01a": [("M", rf"{FA}e", rf"{FA}[aoòóôàu]"), ("O", r"(?:t[oôòuû]+[td]|f[oôòûuw][aâoôeèêé]?r?[csç]h?|b[iîé]+[jsz]h?|[eè]?u?nn?)e", rf"{FA}[aoò]"), ("F", r"t[ou]+te|(?:eu|u)ne", r"tota|bij?za|una"), ("NU", N, rf"(?!t\w+[eo]){FA}[aoòåe]"), ("S", r"tr[ae]m\w+ë|\w?unë", N), ("B", N, rf"{FA}a")],
+        "v03": [("M", rf"{FA}[oòóôu]", rf"{FA}[ae]"), ("NU", rf"(?!t){FA}[oòå]", rf"(?!t\w+e){FA}[ae]"), ("F", N, r"tota|biza|una"), ("B", N, rf"{FA}a")],
+        "k05": [("M", N, rf"{FA}[aoòóôu]"), ("N", r"tramu?o?nt?an[eè]", rf"(?!t\w+o){FA}[aoòå]"), ("U", rf"{FA}e", rf"{FA}[ao]"), ("F", N, r"tota|biza|una"), ("B", N, rf"{FA}a")]}.items()},
+    "f050": [("CMNSKDUTBOF", "voyageur", r"cr[eiëé]s[ct]\w*n\w{0,2}", r"v(?:[iy][aâà]|o[iyïéèua]|w[aèâ])\w*(?:[jgxz]|dy|nd)\w*[rouûùôòöüèéiëe]")],
+    "f055": [("CMNSKDUTB", "jour", r"jorn|jou\w{0,2}rn?|[zg]i?orn\w?|gn?n?i?u?[ou]rn[ouë]|jurn[ouë]", r"dì|dí|d[ií]as?"), ("D", "jour", N, r"die")],
+    "f064": [("C", "-ATA, -UTA", r"\w{3,}(?:aa|(?<![gq])[uü]a)", r"\w{3,}[au]da"), ("M", "-ATA, -UTA", N, r"\w{3,}[au]d[ao]"), ("T", "-ATA, -UTA", N, r"\w{4,}[au]da"), ("SK", "participe", N, r"\w{4,}[aiu]t[oua]"), ("B", "participe", r"\w{4,}au", N)],
+    "f071": [("CMOFT", "dans", rf"~\b(?:hens|la?guens|ahens) {VET}", rf"~\b(?:{DINS}|en) {VET}"), ("N", "dans", rf"~(?:\bint|\bin t|'?\bnt|\bent)[aeou]?l?'? {VET}", rf"~\b(?:en|nel) {VET}"), ("S", "dans", rf"~(?:\bi|\bd[ie]|')?[nṇ][tṭ][rṛ]?[aeouë]'? {VET}", rf"~\b(?:in|nel|nella) {VET}"), ("B", "dans", N, rf"~\ben {VET}")],
+    "f072": [("CMOFT", "dans", rf"~\b(?:{DINS}) {VET}", rf"~\b(?:hens|la?guens|ahens|en) {VET}"), ("N", "dans", N, rf"~(?:\bint|\bin t|'?\bnt|\bent)[aeou]?l?'? {VET}|\b(?:en|nel) {VET}"), ("B", "dans", N, rf"~\ben {VET}")],
+    "f074": [("CM", "imparfait", rf"(?!s\w+fi[àoé]){IMP}i(?:á|à|a|é|è|e|ó|o|í|ì)(?:n|nt)?", rf"{IMP}[aàá][vb][aáàeèëoòiu]\w{{0,2}}"), ("TNSUB", "imparfait", N, rf"{IMP}i?[aàá][vb][aáàeèëoòiu]\w{{0,2}}"), ("K", "imparfait", r"suf+iaia", r"suf+iava"), ("F", "imparfait", r"s[ou]+f+l\w?ô|sarô", r"\w*(?:s[ou]+f+l[iy]?|sarr?)[âaèéeë]y?v\w*")],
+    "f075": [("CM", "imparfait", rf"{IMP2}[iìí][áàaéèeoòó](?:n|nt)?", rf"{IMP2}[eèéia]v\w{{1,3}}"), ("TBSKN", "imparfait", rf"{IMP2}[iìíeé]+a(?:n[ouië]?)?", rf"{IMP2}[eèéiìíaë]+[vb][aeiouë]\w{{0,2}}"), ("U", "imparfait", N, r"(?:p[ou]d|d[ou]v|v|vol)ev\w+"), ("O", "imparfait", r"av(?:ait|ét|èt|ot|eut|oit|aet|out)", r"av[eéè]?[uû]?v\w{1,3}")],
+    "f076": [("CM", "imparfait", rf"(?!s\w+fi[àoé]){IMP}i(?:á|à|a|é|è|e|ó|o|í|ì)(?:n|nt)?", rf"{IMP}[aàá][vb][aáàeèëoòiu]\w{{0,2}}"), ("TNSUB", "imparfait", N, rf"{IMP}i?[aàá][vb][aáàeèëoòiu]\w{{0,2}}")],
+    "f078": [("CMOFN", "quand ils ont vu", rf"~{QD} ?(?:qu?[e'] ?)?(?:ils?|ilhs?|is|i|y|a|e|é|eus|al|él|ai|o|u|et|at)(?:['’] ?| |(?<=y))(?:{AVU})", rf"~{QD} (?:que )?(?:{AVU})"), ("SBTD", "quand ils ont vu", N, rf"~{QD} (?:que )?(?:{AVU})")],
+    "f084": [("CM", "dû", r"d[ea][iuy]?g[uü]t|d[ea]u?[pvb]u[td]|dëgu|dagu", N), ("OF", "dû", r"~\b(?:a|è|é|o|ot|at|â) (?:d[uûü]|dyu|d['eèé]?v[ou]?[uoû])\b", N), ("NSKU", "dû", r"d[ouëe]vüu?|d[ou]vu[td][ou]?|dovût|d[ou]vutë", N)],
+    "f085": [("CMOFNSKUDTB", m, rf"~(?<![\w'])(?:l'|r'|gh'|al |el |s')?(?:h?an?|h?à|ha[dtn]?|o|at|ât|é|è|hè|es|ei|est|s?'?ê) {r}(?:[àáâéèêëîóôoiaeè]|at[ouëi]?|ad[ou]?|au|ào|àu|ou|ât|ié|iè|iâ|yâ|ya)?(?![\w'])", rf"~(?<!an )(?<!va )(?<!a )(?<!à )(?<!ha )\b{r}(?:è[ct]?|[eé]t|it|ó|ò|au|iau|àu|èttë?|iò|íu|iu|oj)(?![\w'])")
+             for m, r in (("commencer", r"(?:s|ac?|in|an|en|n|r)?(?:c|k|qu?)[oueë']*m+[eiaoué]*n[csçztx]+h?i?"), ("renoncer", r"[aëe]?r['eëiouaè]*n[ou]+n[csçz]+h?i?"))] + [("O", "commencer", N, r"(?:c|k|qu?)[oue]*m+[eio]*n[cç]h?a"), ("O", "renoncer", N, r"r[ie]?n[ou]+n[cç]a"), ("T", "commencer", N, r"~\bva començar|començà\b")],
+    "f087": [("CM", "voyageur", r"v\w*a[iï]r[eëi]", r"v\w*(?:ador|adour|dour|eur|eür|eûr|ur|adou)"), ("OF", "voyageur", N, r"v[owyi]\w+(?:eur|eû|eûr|eu|eus|eux|ou|eû|o|ou)"), ("NSKBU", "voyageur", N, r"v[ij]?a\w+(?:tor\w?|dor\w?|tur\w|tù|ero|dou|du)")],
+    "f094": [("CMT", "avec", r"d?amb[eéè]?|emb[eéè]?|dab|embé", r"avec|aveque"), ("OF", "avec", N, r"d?av[eèéouû]+c?q?"), ("NSKDUBR", "avec", N, r"~\b(?:cc?[ouë]n?|chë|kun) (?:t|d)[ouüû]+t\w+|\bc[ou]n\b")],
+    "f095": [("CMT", "avec", r"avec|aveque", r"d?amb[eéè]?|emb[eéè]?|dab|embé"), ("OF", "avec", r"d?av[eèéouû]+c?q?", N), ("NSKDUBR", "avec", N, r"~\b(?:cc?[ouë]n?|chë|kun) (?:t|d)[ouüû]+t\w+|\bc[ou]n\b")],
+    "f102": [("CNSKUMO", "se", rf"~\bsi {REFL}", N), ("NSKUMOTBF", "se", N, rf"~\bs[eëéè] {REFL}")],
+    "f104": [("CMNSKDUTBOFR", "manteau", r"p[aâo]r?l[eèé]?t[oóôòaåeöuû]\w{0,2}|pal'?t[oôò]t?", r"capa|cape|capot\w?|c+ap+[ou]t+\w|mant[eèéaiëoêîì]\w+|manto|tabar\w*")],
+    "f105": [("CMNSKUTBOF", "commencer", r"(?:s|a[ck]?|in|an|en|n)?(?:c|k|qu?)[oueë]*m+[eiaoué]*n[csçztx]\w+", N)],
+    "f106": [("CMFTNSKUD", "reconnaître", r"[aeëè]?r\w*[ckqg]\w*n(?!t)\w+tr\w{0,2}", r"[aeëè]?r\w*[ckqg][ouëe]+n+\w*(?:ss?|sh|sci?|x|c|sch|h)[eëéèi]\w{0,3}")],
+    "f109": [("CMTBSK", "participe", N, PART1 + r"(?:at\w?|ad[oa])"), ("O", "participe", PART1 + r"(?:é|ée|è|ë|ê|ey|ei)", PART1 + r"(?:at|â|ô)"), ("NU", "participe", PART1 + r"(?:è|é|ê)", PART1 + r"(?:à|â|aa|ât|at|ad[oau]?|àu|au|ou|ato|atu)")],
+    "f125": [("CMFNSKDUTB", "reconnaître", r"[aeèéoë]r+[ckqg][ou]*n\w{2,}", r"r[eéèëiouaê]{1,2}[ckqg]+[ouaeûë]*n\w{2,}")],
+    "f128": [("CMFNSKDUTB", "reconnaître", r"(?:[raeë]\w*)?[ckqg][ouë]+n+[aoeéèëêôöu]\w{2,}", r"[raeë]\w*[ckqg][ouëe]*(?:nh|gn|ny|ñ|gh?n)\w{2,}")],
+    "f129": [("SKDNUTB", "un voyageur", rf"~(?<![\w'])(?:'?n[uoaë]|nn[ua]) {PERS}", rf"~(?<![\w'])[uü]n[ouaë]?'? ?{PERS}")],
+    "f130": [("CMTBNSKDU", "IN- initial", r"e(?!nfin|nvec)[nm][vbpf]\w{4,}", r"i(?!nv[eèéi]+r|nvec|nfin)[nm][vbpf]\w{4,}")],
+    "f132": [("TB", "et le soleil", r"~(?<![\w'])(?:y|i) (?:el|es|lo|al|la) s\w+", N), ("NSKDUM", "et le soleil", N, r"~(?<![\w'])(?:e|è|et|ed|é|ë) (?:l[oue]|lou|ll?u|'?u|'?l|il|r[ou]|er|ul|su|i) s\w+")],
+    "f141": [("NM", "le vent, le soleil", rf"~\b(?:{SOL}|{VENT}n[td]\w?|{TRAM}\w*|bis[aeo]|ariass|aur[oa]) (?:u|ul|al|'l|el|la|i|ilh|ou|o(?= l'))(?![\w']) ?(?:[lrhs]'|'?l )?\w{{2,}}", rf"~\b(?:{SOL}|{VENT}n[td]\w?|{TRAM}\w*|bis[aeo]|aur[oa]) (?:h?à|ha|è|s'è|(?:s|in|a)?c[uo]m\w+[òèa])(?![\w'])")],
+    # Corse exclue : la graphie garde t, p, c là où la prononciation peut être sonore. Italie : pas « arrivare », [v] même en Toscane
+    "f051": [("CMT", "arriver", r"a?r+[iu]b\w{2,}|ar+[iu]v\w+", r"ar+ip\w+"), ("O", "arriver", r"ar+[iëu]v\w+", N), ("F", "arriver", r"ar+[eéioëu]+v\w+|arv[rea]\w*", N),
+             ("CMT", "participe en -ATA, -UTA", r"\w{3,}(?:a|(?<!a)u)d[aoe]", r"\w{3,}[au]ta"), ("CMTBN", "savoir, pouvoir", r"s[ao][bv][eé]r?\w{0,3}|p[ou]d[eéiíüè]\w*", r"sap[eé]r\w*"), ("CM", "sûr", r"s[ei]gur?", N),
+             ("RU", "savoir, pouvoir", r"pud[aieu]\w+|sab\w+|sav[êeé]\w*", N), ("B", "participe en -ATU, -ITU", r"\w{4,}[ai]d[oa]", r"\w{4,}[ai]t[oa]"), ("SD", "participe", r"\w{3,}[aiu]d[ou]|\w{4,}ada", r"(?!s+[uùúû]b)\w{4,}[aiu]t[oua]"),
+             ("N", "participe", r"(?!s|c[ou]st)\w{4,}[au]d[aou]", N)],
     "f058": [("OF", "chacun", N, r"(?:t?ch|k)[aâàäeéèi]+[sʃ]?(?:c|k|q|qh|qu)[uioeêéë]+n"), ("OFMNUR", "fin", r"fi|fì", r"f(?:i|é|e|ë|â|ei|éi)n"), ("SK", "fin", N, r"fin[eë]"), ("OM", "bien", r"b[éè]|bi[éè]", r"b(?:i|e|é|è|ei|ie|ié)n"), ("FNU", "bien", N, r"b(?:i|e|é|è|ei|ie|ié)n"),
              ("NSK", "chacun", N, r"ognun[ou]?"), ("M", "chacun", r"chascu", r"chascun|chacun"), ("T", "fin", r"fi", r"fin")],
+    "f059": [("CM", "fait, dit", r"(?:fa|di|fè)ch\w?|fatch|fait\w?|h[eè]it", N), ("SK", "fait, dit", N, r"(?:fa|di|ri)tt[ouië]")],
+    "f060": [("CM", "fait, dit", r"(?:fa|di|fè)ch\w?|fatch", r"fait\w?|h[eè]it"), ("SK", "fait, dit", N, r"(?:fa|di|ri)tt[ouië]")],
+    "f061": [("CM", "fait, dit", N, r"(?:fa|di|fè)ch\w?|fatch|fait\w?|h[eè]it"), ("SK", "fait, dit", r"(?:fa|di|ri)tt[ouië]", N)],
     "f082": [("CMNSKDUTB", "vu", r"[vb]ist[ouie]?u?", r"[vb](?:eg|ej|e|i|ü|io)[ü]?[dt]?[uüûù]+t?s?|vu|viodût|vedut\w")],
     "f083": [("CMNSKDUTB", "vu", r"v(?:eg|ej|e|i|ü|io)[ü]?[dt]?[uüûù]+t?s?|vu|viodût|vedut\w", r"[vb]ist[ouie]?u?")],
     "f088": [("CMNSUKDRTBO", "fort", rf"{FORT}t[ëh]?", rf"{FORT}t[eiu]"), ("NSKDTBR", "vent", rf"[vb]\w{{1,2}}n[dt]ë?", r"[vb]\w{1,2}n[dt][ouie]"), ("NSKDU", "soleil", r"s[oóòuù]u?l[ë]?|saul", r"s[oóòuù]+[lr][eiu]|solle"), ("NSKDRU", "quand", r"c?c?[qck]u?an[dt]ë?", r"c?c?[qck]u?an[dtn][ouie]")],
@@ -82,7 +132,7 @@ REGLES = {
     "f126": [("S", "de, deux", r"r[ui]?[ie]", r"d[ui]?[ie]")],
     "f143": [("D", "souffler", r"surva\w+|sruba\w+", r"sul+a\w+")],
 }
-NOTE = {"f053": "V initial ; v écrit compté 0 seulement là où la graphie le permet", "f088": "[ə] compté comme chute", "f056": "graphie à la française", "f033": "u contre ou dans la graphie, ou ü écrit", "f013": "VENTU, -U final", "f058": "n écrit : nasale prononcée ou voyelle nasale ; en Italie, -n- devant voyelle finale maintenue"}
+NOTE = {"f051": "d'après la graphie", **dict.fromkeys(("c01a", "v03", "k05", "f050", "f064", "f074", "f075", "f076", "f102", "f106", "f128", "f130", "f132"), "d'après la graphie"), "f078": "clitique après « quand »", "f085": "commencer et renoncer seulement", "f087": "seulement sur le mot voyageur", "f007": "e- d'EX- (escalfar, eschaurat) et e- prothétique confondus, à sourcer", "f053": "V initial ; v écrit compté 0 seulement là où la graphie le permet", "f088": "[ə] compté comme chute", "f056": "graphie à la française", "f033": "u contre ou dans la graphie, ou ü écrit", "f013": "VENTU, -U final", "f058": "n écrit : nasale prononcée ou voyelle nasale ; en Italie, -n- devant voyelle finale maintenue"}
 
 
 def groupe(i, la, lo, r):
@@ -158,7 +208,7 @@ def main():
     for lieu, X in T.items():
         if q := [(km(xyz(*X[0][1:3]), p), n, c) for n, p, c in ref if km(xyz(*X[0][1:3]), p) < 4]: pres[lieu] = min(q)
     for (l, t), v in sortie.items():
-        if l in pres and (e := M[t][pres[l][2] + 9]) in ("0", "1"):
+        if l in pres and t in M and (e := M[t][pres[l][2] + 9]) in ("0", "1"):
             bilan[t][v[0] == e] += 1
             if v[0] != e: print(f"  écart {t} {l} {T[l][0][5]} : étude {e}, texte {v}")
     print("accords :", sum(b[True] for b in bilan.values()), "écarts :", sum(b[False] for b in bilan.values()), "|", len(pres), "points de l'étude ; groupes", dict(Counter(X[0][5] for X in T.values())))
@@ -166,9 +216,10 @@ def main():
     lus = [(r["trait"], xyz(float(r["lat"]), float(r["lon"]))) for r in csv.DictReader(open(RACINE / "data/brut/atlas_lus.csv", encoding="utf-8-sig"))]
     neuf = []
     for (l, t), (v, un, zero) in sortie.items():
+        if (l, t) == ("Viroinval", "f058"): continue      # retiré : inaudible à l'écoute de Sami (lot 312-326)
         if l in pres or any(q == t and km(xyz(*T[l][0][1:3]), p) < 2 for q, p in lus): continue          # déjà codé sur le même texte
         neuf.append(dict(lieu=f"{l}, atlas sonore", trait=t, valeur=v, source=f"AtlR {' '.join(dict.fromkeys(x[0] for x in T[l]))}", statut=STATUT,
-                         note=" / ".join(filter(None, ("; ".join(un), "; ".join(zero)))) + (f" ; {NOTE[t]}" if t in NOTE else "") + " ; relevé dans le texte"))
+                         note=" / ".join(filter(None, ("; ".join(un), "; ".join(zero)))) + (f" ; {NOTE[t]}" if t in NOTE and (un or t != "f007") else "") + " ; relevé dans le texte"))
     print(len(neuf), "valeurs,", len({r["lieu"] for r in neuf}), "lieux")
     if "--ecrire" in sys.argv:
         lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))

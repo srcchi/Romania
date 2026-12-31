@@ -9,7 +9,20 @@ Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.
 But constant : resserrer le maillage sur toute la Romania. Règle : Claude propose, Sami confirme.
 
 **Sami**
-- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, 272-277, 278-281, `intitules`.
+- **Exports attendus**, dans `data/produit/controle/` : 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`).
+- **Lots 282-301 et 302-311 répondus et appliqués le 31/12/2026.** Contrôle au hasard : 9 accords sur 9, un cas que Sami ne peut pas trancher (305, [nɥi] à Grandpré).
+- **Lot 312-326, écoutes de « bien », appliqué le 31/12/2026.** Orale, f058 = 1 : Jalhay, Beauvechain, Grez-Doiceau, Saint-Étienne-de-Mer-Morte, Nieul-le-Dolent, Cherves, Moncoutant, Romans. Nasale sans consonne, f058 = 0, c09a = c09b = 1 : Yvetot, Tôtes, Neufchâteau, Saint-Ghislain. Viroinval, inaudible : retiré. Sivry-Rance et Aubigny : « bien » oral, « chacun » à voyelle nasale, f058 = 1/0 et c09a = 1, confirmés à l'écoute. c09b vide : consonne finale non précisée.
+- **À discuter avec Sami, rien n'est appliqué :**
+  - 283, Chabrand : tranché en discussion et codé le 31/12/2026. Laissés vides : timbre de -A final à Oulx et Fenestrelle, -r des infinitifs à Embrun et La Condamine.
+  - 284, définition de f091. Le codage actuel reste.
+  - 293, seuil du COSER : Sami coche « deux mots partout » mais préfère 10 % en remarque. Le seuil de 10 % reste.
+  - 294, COSER : Sami veut tout réintégrer et demande la raison de l'exclusion. Les exclusions restent en attendant.
+  - 305, [nɥi] et [ni] de la carte NUIT (163 points) : f060 = 0 suppose que [i] vient de [jt]. La question 298 ne les citait pas, ils restent « Claude ».
+- **Relevé de tous les traits dans les corpus au dossier (31/12/2026)** : 8054 valeurs à revoir. Choix, vides volontaires et écarts avec l'étude en fin de `codage.md`.
+- **À sourcer :** f007 là où seul un mot en EX- le montre (Sami garde 1, cas 301). [lat] « lait » : fait, voir CT latin, à valider.
+- **Demandes de Sami :** vue temporelle dans les cartes (cas 288) ; isoglosse par mot pour un même trait, *dos, tres* contre les autres mots, avec d'autres mots candidats (cas 289).
+- Le lot 282-301 remplace 107-124, 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, 272-277, 278-281 et `intitules` : inutile de les remplir. Si l'un d'eux est exporté quand même, ses réponses priment.
+- Cas de lecture relus une seconde fois par Claude : `data/brut/controle/revu_deux_fois.csv`. Statut « revu deux fois par Claude », qui n'est **pas** « confirmé par Sami » : la colonne `statut` de `etudes_zone.csv` ne change pas. Les deux lectures ont le même lecteur, une erreur systématique peut passer. Le tirage 302-311 (valeurs dans `tirage_revu.csv`) ne couvre ni Krüger, faute de scan, ni le Portugal, ni Chabrand.
 - f003 `1/0` ou 1 selon l'accent : posé dans le lot 257-263, cas 263. Trois points AIS sur 18 suivent la règle accentuelle, les 15 autres non.
 - « dataset NEG ALL withTYPES.csv », à la racine, est identique à `data/brut/negation/pescarini_2022.csv` : peut être supprimé.
 
@@ -305,15 +318,16 @@ La carte fusionnée « CT latin » donne trois aboutissements : [tt], [jt] et [t
 - Gris (259) : la source exclut [tʃ] sans permettre de choisir entre [tt] et [jt] (Papanti au nord, Suisse romande, Catalogne). Rien n'est déduit de l'aire.
 - **France, ALF 746 LAIT** (31/12/2026, lecture de Claude, à revoir, lot 272-277) : 637 points lus sur image, `data/produit/alf/0746_ct_relecture.csv`. 396 avec yod ou ce qui en vient (f059 = 1, f060 = 0), 46 avec affriquée (f060 = 1, dont 16 [ts] et 2 [tθ]), 72 indécidables en [la], [lat], [lɔ], laissés vides, 123 dérivés type *lasé, lafé*, non codés. [E] = timbre non distingué.
   - Contrôle : même aboutissement aux 37 points de l'ALF que VerbaAlpina donne en API pour ce mot, et aux 19 points de l'étude proches d'un point codé. Écarts avec les sources voisines : frontière de Menton, Drôme (mot différent), Trièves, val Pellice.
+  - [lat] (628, 713, 715, 717, 720) sourcé par ALF 427 A LA MAIN DROITE : « droite » y est [dretso], [dretsɔ]. CT y donne une affriquée, réduite en finale. f060 = 1 proposé, `0427A_ct_relecture.csv`. La même carte peut départager les points en [la].
   - Divergence de règle : pour [lE] (931, 940), `verbaalpina.py` laisse f060 vide, l'ALF met 0. Cas 272. Si Sami choisit « vide », 272 points changent.
   - Saint-Amour (918) : le gabarit le plaçait dans le Rhône, le numéro est imprimé dans le Jura, entre 927 et 928. Gabarit corrigé. La proposition de la carte 0823 à ce point date d'avant la correction.
-- **France, ALF 929 TOUTE LA NUIT** (31/12/2026, lecture de Claude, à revoir, lot 278-281) : 637 points, `data/produit/alf/0929_ct_relecture.csv`. 255 avec yod (f059 = 1, f060 = 0), 34 avec affriquée (f060 = 1), 279 avec voyelle issue du yod mais finale tombée ou réduite (f059 = 1, f060 vide), 38 indécidables, 31 dérivés ou autres mots.
+- **France, ALF 929 TOUTE LA NUIT** (31/12/2026, lecture de Claude, à revoir, lot 278-281) : 637 points, `data/produit/alf/0929_ct_relecture.csv`. 255 avec yod (f059 = 1, f060 = 0), 35 avec affriquée (f060 = 1), 278 avec voyelle issue du yod mais finale tombée ou réduite (f059 = 1, f060 vide), 38 indécidables, 31 dérivés ou autres mots.
   - f060 vide pour [nE], [nœ], [nɥE] : la voyelle est la même devant [jt] et devant [tʃ]. La carte ne départage donc pas f060 aux 72 points en [la] (un seul, 140), mais y donne f059 à 57.
   - Huit points du Languedoc ont [tʃ], [ts] ou [tθ] dans « lait » et [j] dans « nuit » : 649, 744, 753, 755, 757, 764, 777, 778. Affichés 1/0, cas 279.
   - Ensemble des deux cartes : f059 à 589 points, f060 à 453. Les 23 points de l'étude comparables s'accordent pour f059.
   - VerbaAlpina et la carte LAIT sont une seule et même source à ces 37 points : ne pas les compter deux fois.
 
-## Soumis à Sami dans le lot 257-263 (prochain rang libre : 282)
+## Soumis à Sami dans le lot 257-263, repris dans 282-301 (prochain rang libre : 327)
 
 Cas 257 à 260 ci-dessous, puis 261 (MB et ND, r01 et r02 sous f116), 262 (NN > [ɲ], r03), 263 (f003 et accent).
 

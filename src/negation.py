@@ -4,6 +4,7 @@ Usage, depuis la racine :  python src/negation.py            compte, compare à 
                            python src/negation.py --ecrire   remplace ses propres lignes encore « à revoir » dans etudes_zone.csv
 
 Lit data/brut/negation/pescarini_2022.csv (Zenodo 5820466, CC BY-NC-SA). NEG1 = marque préverbale, NEG2 = marque postverbale.
+r04 (« ne » maintenu, subordonné à f091, sans objet si f091 = 0) : phrases à marque postverbale, avec ou sans « ne ».
 f091 = 1 si la phrase a une marque postverbale, avec ou sans « ne » : c'est ainsi que l'étude code Najac, Sanary, Pomaretto ou Lugano.
 Phrases à indéfini négatif (plus, jamais, rien, personne, ni) et réponses incomplètes écartées.
 """
@@ -71,6 +72,7 @@ def main():
         V[p] = valeur(n1, n0)
         note = f"ne… pas {c['11']}, pas seul {c['01']}, ne seul {c['10']} phrases" + (" ; localité la plus proche du point, nom absent de la source" if p in proches else "")
         neuf.append(dict(lieu=nom[p], trait="f091", valeur=V[p], source=f"Neg22 {p[0]} pt {p[1]}", statut=STATUT, note=note))
+        if V[p] != "0" and (v := valeur(c["11"], c["01"])): neuf.append(neuf[-1] | dict(trait="r04", valeur=v))
     print(len(neuf), "valeurs", {a: dict(Counter(v for p, v in V.items() if p[0] == a)) for a in ("ALF", "AIS")}, len(ajouts), "lieux ajoutés")
     f = matrice_etude()["f091"]
     for col, m in localiser_etude(noms)[0].items():

@@ -35,6 +35,7 @@ REGLES = {
     "f116": {"abandonner": ("A", f"[βb][aɑɐ]n+[oɔuɵ]n", f"[βb][aɑɐ]nd[oɔuɵ]")},
     "f115": {"aguardiente": ("B", f"[ɾɹrl][ðd]j?{V}j?nd", f"[ɾɹrl][ðd]j?{V}j?n?t"), "pronto": ("R", "p[ɾɹr][oɔuɵ]nd", "p[ɾɹr][oɔuɵ]n?t")},
     "f012": {"aguardiente": ("B", f"[ɾɹrl][ðd]j[eɛə]", f"[ɾɹrl][ðd][eɛə]"), "luego": ("R", "(?:l|ʎ|ts|ʃ)w[eɛoɔ]", "(?:l|ʎ|ts|ʃ)[oɔ][ɣwʁg]")},
+    "f051": {"luego (LOCU)": ("R", "(?:l|ʎ|ts|ʃ)(?:w[eɛoɔ]|[oɔ])[ɣwʁg]", "(?:l|ʎ|ts|ʃ)(?:w[eɛoɔ]|[oɔ])k")},
     "f122": {"abandonner": ("A", "(?!)", f"{V}[nŋ]a(?=s|lt|lst)")},
     "f015": {"laver": ("Q", f"(?:ʎ|tsʰ?|ʃ)[aɐ][βv]", f"l[aɐ][βv]"), "luego": ("R", "(?:ʎ|ts|ʃ)[wuo]", "l(?:w|[oɔ][ɣwʁ])")},
     "f053": {"vaso": ("B", f"[βb]{V}s[ouʉ]", f"v{V}s[ouʉ]"), "revenir": ("R", "^[βbɡgɣɢ][oɔuɵ]l", "^v"), "vos": ("Q", f"[βb]{V}[sʃzʒ]", f"[vf]{V}[sʃzʒ]")},

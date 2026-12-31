@@ -93,6 +93,7 @@ REGLES = {
     "f008": ("està|festa|festes|aquesta|costa|fusta|gust|hasta", JAMAIS, "[szʃ]t"),
     "f012": ("temps|set|nou|foc|lloc|bona|terra|mort|porta|home|cel|deu", "j[eɛ]|w[eɛ]", "^[^jw]*[eɛəɔo]"),
     "f014": ("vella|velles|vell|aquella|aquelles|aquell|ella|ell|ells|allà|allò|cavall|castell|cabell", "[ʎj]", "l"),
+    "r02": ("segon|segons|segona|redona|rodona|rodones|redones", "n[aəeos]*[sz]?$", "nd"), "r03": ("any|anys|canya|canyes|cabanya|cabanyes|enguany", "ɲ", "n$|na"),
     "f015": ("lloc|llocs|llengua|lluna|llit|lluny|llarg|llavors|lluna|llet", "^[ʎj]", "^l"),
     "f019": ("escola|escoles|família|mala|volia|volien|català|catalana", "[ɾr][iaəɔo]", "l"),
     "f033": ("una|lluna|unes|alguna|ningú|madur", "y", "u"),

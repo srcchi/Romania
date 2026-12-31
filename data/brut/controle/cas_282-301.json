@@ -1,0 +1,1012 @@
+[
+ {
+  "rang": 282,
+  "lieu": "Chabrand : Oulx, Le Monêtier, Fenestrelle, Embrun, La Condamine",
+  "code": "f003, f008",
+  "question": "Un mot d'allure française ou italienne compte-t-il dans le 1/0 ?",
+  "aide": "Notre règle n'écarte une forme que si l'auteur la dit empruntée. Chabrand ne le dit jamais. Les formes en cause :\n\nOulx, f008 : bisca, domestiquei\nLe Monêtier, f008 : estranjié, vouostre, respoundé, contre deipensa, reiponsa, deibaoucha\nFenestrelle, f003 : caval, campagne, contre peccià, ciabrin, chouciés\nEmbrun, f003 : cadet, escarta\nLa Condamine, f003 : campagnia, cat, escauda, cabri\n\nLes écarter moi-même reviendrait à décider d'avance quelle forme est locale.\n\nMon avis : règle stricte, 1/0 aux cinq lieux, les mots suspects en note.",
+  "ou": "Chabrand et Rochas 1877, p. 152-160",
+  "choix": [
+   [
+    "avis",
+    "Règle stricte, 1/0 aux cinq lieux (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Écarter ces mots, mettre 1 aux cinq lieux"
+   ],
+   [
+    "c2",
+    "Laisser vide aux cinq lieux"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 283,
+  "lieu": "Chabrand : douze petits choix",
+  "code": "traits divers",
+  "question": "Acceptes-tu ces douze propositions ?",
+  "aide": "1. Oulx, Fenestrelle, c01a et k05 : -A final écrit -e, timbre non défini. Vide.\n2. Oulx, Fenestrelle, Le Monêtier, v02 : -S du pluriel absent des féminins, écrit à une partie des masculins. 0, masculins en note.\n3. Embrun, La Condamine, f042 : -r des infinitifs écrit partout. 0, « d'après la graphie ».\n4. Le Monêtier, f012 : couol, vouostre, muérou, contre mort seul. 1, « mort » en note.\n5. Fenestrelle, f021 : sauta, autré, contre voulp, salv. 1/0.\n6. Oulx, f025 : « vée » (VITELLU) seul mot. 1, « un seul mot » en note.\n7. La Condamine, f052 : arriva (arriba), trouvar (troubar), variantes de l'auteur. 1/0.\n8. La Condamine, c02a et c02b : petcha, toutcha, tschabret. 0 et 0 d'après la parabole, proverbes en note (zours, couzza-te).\n9. Briançon, f002 : pu aout, pu bas, contre encaro may, may de bren. 1/0, répartition en note.\n10. Briançon, v05 : uro seul, contre feno, plano, grano, farino. 0, « uro » en note.\n11. Fenestrelle, f085, prétérit : alla, manda, ana, contre sourtit, pria. 1/0. Trouvé à la relecture.\n12. La Condamine, f060 : di (ditch), variante de l'auteur, contre fa. 1/0. Trouvé à la relecture.",
+  "ou": "Chabrand et Rochas 1877, p. 150-160",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "tch, tsch",
+    "[tʃ]",
+    "Déduit, Condamine : pécha (petcha)"
+   ],
+   [
+    "ci, cc + i",
+    "[tʃ]",
+    "Déduit, graphie italienne du curé de Fenestrelle : peccià, ciabrin"
+   ],
+   [
+    "gl",
+    "[ʎ]",
+    "Note 1, p. 153 : « le g indique qu'il faut mouiller l'l »"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "aou, éou",
+    "[aw], [ew] ou [ɛw]",
+    "Déduit"
+   ],
+   [
+    "e final",
+    "[ə] ou [e]",
+    "Non précisé"
+   ],
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé"
+   ],
+   [
+    "z (proverbes p. 160)",
+    "[dz] ou [z], et [ts] ?",
+    "Non précisé"
+   ]
+  ]
+ },
+ {
+  "rang": 284,
+  "lieu": "France, Italie, Sardaigne",
+  "code": "f091",
+  "question": "f091 = 1 : une négation après le verbe, ou les deux marques à la fois ?",
+  "aide": "L'intitulé dit « ne... pas », mais l'étude met 1 à des points où l'atlas voisin n'a presque que « pas » seul.\n\nPoint de l'étude, sa valeur, puis l'atlas le plus proche (phrases avec les deux marques / avec la seule marque après le verbe / avec la seule marque avant) :\nNajac 1, ALF 733 à 8 km : 2 / 13 / 0\nSanary 1, ALF 882 à 17 km : 0 / 14 / 0\nPomaretto 1, ALF 982 à 6 km : 0 / 15 / 0\nLugano 1, AIS 71 à 8 km : 5 / 6 / 0\nMilan 1, AIS 261 sur place : 0 / 13 / 0\nParis 1, ALF 226 à 11 km : 3 / 9 / 0\nRome 0, AIS 652 sur place : 0 / 0 / 12\n\nContre-exemples, où l'étude met 0 malgré une négation après le verbe :\nCorio 0, AIS 144 sur place : 0 / 13 / 0\nTreyvaux 0, ALF 62 à 11 km : 8 / 6 / 0\nPerpignan 0, ALF 797 à 8 km : 1 / 14 / 0\n\nJ'ai codé 1041 enquêtes avec la première lecture. La seconde donnerait 0 ou 1/0 à une grande part du Midi, contre les valeurs de l'étude.\n\nMon avis : marque après le verbe, avec ou sans « ne ». C'est la lecture qui s'accorde le mieux avec l'étude.",
+  "ou": "Matrice de l'étude, trait f091 « Double negation, Ne... pas » ; Pescarini 2022, phrases négatives de l'ALF et de l'AIS",
+  "choix": [
+   [
+    "avis",
+    "Marque après le verbe, avec ou sans « ne », codage actuel (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Les deux marques à la fois seulement"
+   ],
+   [
+    "c2",
+    "Ne pas coder f091 avec cette source"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ne",
+    "marque avant le verbe : ne, non, nun...",
+    "Pescarini 2022, colonne NEG1"
+   ],
+   [
+    "pas",
+    "marque après le verbe : pas, mica, nen, nent, point, brisa...",
+    "Pescarini 2022, colonnes NEG2 et TypeNEG2"
+   ]
+  ]
+ },
+ {
+  "rang": 285,
+  "lieu": "Quatre traits à créer",
+  "code": "ne maintenu, r01, r02, r03",
+  "question": "Acceptes-tu ces quatre créations ?",
+  "aide": "1. « Ne » maintenu devant le verbe, subordonné à f091, sans objet si f091 = 0. Sépare Momas et Fursac (ne maintenu) de Najac et Sanary (ne perdu). Réserve : les phrases de l'ALF sont traduites d'un français écrit avec « ne ».\n2. r01, MB > [m] ou [mm], subordonné à f116. LUMBU > lomo en castillan, llom en catalan, lombo en portugais.\n3. r02, ND > [n] ou [nn], subordonné à f116. SECUNDU > segon en catalan, segundo en castillan.\n4. r03, NN > [ɲ], trait à part, sans parent. ANNU > año, any, contre [an] ailleurs.\n\nf116 réunit MB et ND, qui ne vont pas ensemble : le castillan réduit l'un et garde l'autre. Son 0 à Madrid ne le dit pas. f116 reste inchangé et seul compté au premier niveau.\n\nLimites : « lomo » a pu voyager comme mot de boucherie. r03 vaudrait 1 dans toute la Castille, il sert surtout en Aragon, Catalogne, Léon, Languedoc, Gascogne.\n\nMon avis : créer les quatre.",
+  "ou": "Pescarini 2022 ; COSER ; Corpus oral dialectal ; Lieutard, cours, p. 51-71",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "o final",
+    "[o] ou [ɔ]",
+    "Non précisé par Chabrand"
+   ],
+   [
+    "a final (Barcelonnette)",
+    "[a]",
+    "Déduit, opposé à -o"
+   ],
+   [
+    "ou",
+    "[u]",
+    "Déduit, graphie française"
+   ],
+   [
+    "éou, èou",
+    "[ɛw] ou [ew]",
+    "Déduit"
+   ],
+   [
+    "ch",
+    "[tʃ]",
+    "Défini p. 9 pour le Queyras, supposé ici"
+   ],
+   [
+    "m, n",
+    "[m], [n]",
+    "orthographe castillane (COSER)"
+   ],
+   [
+    "ɣ, ə",
+    "API",
+    "Corpus oral dialectal"
+   ]
+  ]
+ },
+ {
+  "rang": 286,
+  "lieu": "Points où nous contredisons l'étude",
+  "code": "f012, f014, f015, f019, f034, f042, f053, f116, f118",
+  "question": "Garder les deux valeurs, chacune avec sa source ?",
+  "aide": "La matrice de l'étude ne change pas. La carte affiche la divergence.\n\n1. Palerme, f012 : étude 0, AIS 1, [a nwɔtti], [siɛtti].\n2. Palerme, f118 : AIS 1/0, [ʃ] dans « spunta », [s] dans « scala ».\n3. Palerme et Macerata, f116 : étude 0, Papanti 1, chiancennu, quanno, vennetta.\n4. Alghero, f015, f019, f042 : étude 0, corpus oral 1, [ʎok], [skoɾa], [parla].\n5. Alghero, f034 : étude 0, corpus oral 1/0, [bɾaŋk], [kla].\n6. Corio et Pomaretto, f053 : étude 1, ALF et AIS 0, [vakɑ], [vɛnt], [vɛl].\n7. San Martín de Trevejo, f014 : 0, car LL > [l], galo. L'étude met pourtant 1 à Lisbonne, qui a aussi [l].\n\nException, 8. Nuoro, f053 : vider notre 0. Un V initial après article n'y prouve rien.\n\nMon avis : oui pour les huit.",
+  "ou": "Étude 2025 ; AIS 0342, 0287, 0872 ; Papanti 1875 ; Corpus oral dialectal ; Revista Lusitana XXVI",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "w devant voyelle",
+    "[w]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "ọ crochet sous la voyelle",
+    "voyelle ouverte",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "š",
+    "[ʃ]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "ʎ",
+    "[ʎ]",
+    "Corpus oral dialectal, critères de transcription, API"
+   ],
+   [
+    "ɾ",
+    "[ɾ]",
+    "Corpus oral dialectal, critères de transcription, API"
+   ],
+   [
+    "trait vertical avant la syllabe",
+    "accent tonique",
+    "Corpus oral dialectal, critères de transcription, API"
+   ],
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ],
+   [
+    "θ ; b, d, g fricatifs",
+    "[θ] ; [β], [ð], [ɣ]",
+    "RL26 p. 248"
+   ]
+  ]
+ },
+ {
+  "rang": 287,
+  "lieu": "San Fratello",
+  "code": "f003, c10",
+  "question": "[kç] devant A, dans « chien » et « échelle » : palatalisation ?",
+  "aide": "Je lis [u kçɛŋ] « chien », [la ʃkçɛla] « échelle », mais [vaka] « vache ».\nf003 est codé 0 d'après « vache » seul, « chien » n'est pas compté.\nTu as validé que [kj] à lui seul donne f003 = 0 et c10 = 1. [kç] me semble du même ordre, suivi d'un A passé à [ɛ].\n\nMon avis : comme [kj].",
+  "ou": "AIS, cartes 1097 « cane », 0872 « scala », 1045 « vacca », point 817",
+  "choix": [
+   [
+    "avis",
+    "Comme [kj] : f003 = 0, c10 = 1 (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Palatalisation : f003 = 1/0"
+   ],
+   [
+    "c2",
+    "Ne pas coder ces deux mots"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "š",
+    "[ʃ]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "ń, ṅ",
+    "[ɲ], [ŋ]",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ]
+  ]
+ },
+ {
+  "rang": 288,
+  "lieu": "Bas-Empordà",
+  "code": "f017",
+  "question": "Article es, sa : quel état coder là où les témoignages se contredisent ?",
+  "aide": "Alcover, 1917-1918 : on emploie es, sa à Esclanyà, Gualta, La Pera, Sant Feliu de Boada et Serra de Daró. En 2007, aucun habitant de plus de 65 ans ne s'en souvient.\nMême cas à Roses (Alcover oui, Carbó 1918 non) et à la Vall de Gallinera (1902 oui, 2007 éteint).\nPour l'instant, deux lignes, 1 et 0, chacune avec sa date.\n\nMon avis : garder les deux lignes datées, la date est l'information.",
+  "ou": "Busquet 2010, thèse, université de Barcelone, p. 26, 27 et 109",
+  "choix": [
+   [
+    "avis",
+    "Garder les deux lignes datées (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Coder l'état ancien seulement"
+   ],
+   [
+    "c2",
+    "Coder l'état récent seulement"
+   ],
+   [
+    "c3",
+    "Fusionner en 1/0"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "salar",
+    "employer es, sa, issus de IPSE",
+    "Busquet 2010, introduction"
+   ]
+  ]
+ },
+ {
+  "rang": 289,
+  "lieu": "Estrémadure, Krüger",
+  "code": "f008",
+  "question": "Comment coder -S final quand il tombe dans « deux, trois, lundi » mais reste [s] devant voyelle ?",
+  "aide": "À Montehermoso : [do], [tre], [luni], mais [mesis], [myerkulis]. J'ai compté zéro = 1, [s] = 0, et ignoré [h].\nLa variation dépend peut-être du mot suivant, donc d'un contexte régulier.\n\nMon avis : garder ce compte. Krüger ne donne pas le mot suivant, la répartition n'est donc pas vérifiable.",
+  "ou": "Krüger 1914, formes citées aux villages d'Estrémadure",
+  "choix": [
+   [
+    "avis",
+    "Garder ce compte, 1/0 quand les deux formes existent (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Mettre 1 dès que la chute existe"
+   ],
+   [
+    "c2",
+    "Laisser vide en Estrémadure"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "c barré ou à crochet",
+    "[tʃ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "l’ ",
+    "[ʎ]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "h",
+    "[h]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "x",
+    "[x]",
+    "Krüger p. 42-53"
+   ],
+   [
+    "signe rendu par ^ ou />",
+    "[θ]",
+    "Krüger p. 42-53, mal numérisé"
+   ],
+   [
+    "Q dans mes notes",
+    "[o] ou [ɔ]",
+    "Erreur de numérisation"
+   ]
+  ]
+ },
+ {
+  "rang": 290,
+  "lieu": "Portalegre, Castelo de Vide, Aldeia de Santa Margarida, Vila do Bispo",
+  "code": "f033",
+  "question": "Ce ü portugais vaut-il 1 pour f033 ?",
+  "aide": "Portalegre et Castelo de Vide : Leite note rüa, düas, üma, et parle du u « norvégien », donc [ʉ] plutôt que [y]. Même signe à Aldeia de Santa Margarida.\nVila do Bispo : Nunes dit « parecido com o u francês », donc [y].\n\nL'intitulé anglais parle d'antériorisation de U, ce qui couvre aussi [ʉ].\n\nMon avis : 1 partout, avec le timbre [ʉ] en note là où l'auteur le donne.",
+  "ou": "Revista Lusitana IV, p. 14-15 ; II, p. 241 ; VII, p. 34",
+  "choix": [
+   [
+    "avis",
+    "1 aux quatre lieux, timbre en note (avis de Claude)"
+   ],
+   [
+    "c1",
+    "1 à Vila do Bispo seulement, vide ailleurs"
+   ],
+   [
+    "c2",
+    "Trait ajouté, subordonné à f033"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 291,
+  "lieu": "Portugal et frontière : six petits choix",
+  "code": "f007, f098, f099, f108, f109, f118",
+  "question": "Acceptes-tu ces six propositions ?",
+  "aide": "1. Avis et Aldeia de Santa Margarida, á tonique > é (busquér, tirér, cruzédo) : ne rien coder. Presque toujours après i ou u, donc un contexte régulier, pas la terminaison -er du français.\n2. Cabanas de Tavira, f118 : 1/0. Leite a entendu [ʃ] chez les uns, [s] chez les autres.\n3. Chaves, f099 = 1, f098 = 0 : Leite rattache sôu à *sou.\n4. Vimioso, f118 : vider mon 0. « Caspa », avec un « s atténué », ne tranche pas.\n5. Parada do Monte, f118 : vider mon 0. « Tres chapéus, luç » est graphique, et l'ALPI a [ʃ] à Paderne, tout près.\n6. Hermisende, f007 = 0, à ajouter : star, scapar, sfolar. Oublié à la première lecture.",
+  "ou": "Revista Lusitana III, p. 60 et 65-67 ; IV, p. 217 et 325 ; VII, p. 134-143",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "ch",
+    "[tʃ]",
+    "Leite, passim : « explosiva surda », « quasi tx »"
+   ],
+   [
+    "x",
+    "[ʃ]",
+    "Leite, passim"
+   ],
+   [
+    "ü",
+    "[y], ou plus avancé que [u]",
+    "RL4 p. 14 : ü « norvégien »"
+   ],
+   [
+    "ç, c + e",
+    "[s]",
+    "RL3 p. 66"
+   ],
+   [
+    "ſ, s renversé",
+    "[s̺]",
+    "RL3 p. 66"
+   ],
+   [
+    "voyelle avec tilde",
+    "voyelle nasale",
+    "Leite, passim"
+   ]
+  ]
+ },
+ {
+  "rang": 292,
+  "lieu": "Suisse romande, Engadine, Val Pellice",
+  "code": "f012, f013",
+  "question": "Acceptes-tu ces trois lectures de diphtongues ?",
+  "aide": "1. Suisse romande, 12 lieux, f012 = 1 : [pwɔrta] « porte » et [kwɔrda] « corde », deux mots par lieu. L'étude met 0 à Treyvaux, tout près : divergence en note.\n2. Engadine (Zuoz), f013 gardé : [pyɑrtɕ] « porc » contre [vɛnt] « vent ». PORCU a un -U final, d'où une lecture métaphonique.\n3. Pomaretto, f013 vidé : [pyɑrk] peut y être spontané, comme en occitan.",
+  "ou": "TPPSR, « la porte », « la corde » ; AIS 1088, « il porco »",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "formes",
+    "en API",
+    "voir la source citée"
+   ]
+  ]
+ },
+ {
+  "rang": 293,
+  "lieu": "Espagne, COSER",
+  "code": "f042, f063, f064, f101",
+  "question": "Entretiens du COSER : à partir de quand noter « les deux », 1/0 ?",
+  "aide": "Un entretien contient des dizaines d'emplois. Notre règle générale demande deux mots différents de chaque côté. Ici j'ai compté les emplois : 1/0 si le résultat minoritaire a au moins deux emplois et 10 % du total.\n\nEXEMPLES\nHigueruela, -ATU (f064) : 54 emplois en -ao (chocao, cambiao, cuñao), 2 en -ado (cerrado, cuñado). Mon seuil donne 1, la règle des deux mots donne 1/0.\nBarrax, -ITATE (f063) : verdá 5 fois, mais verdad 20 fois, edad, necesidad. Mon seuil donne 1/0, la règle des deux mots donne 0.\nMoraleja, possessif (f101) : « los mis hijos », « los mis nietos », contre 3 emplois sans article. 1/0.\n\nEFFET\nAvec la règle des deux mots, 18 lieux changent pour f042 et 81 pour f064, presque tous vers 1/0. Pour f063, 32 lieux changent, dont 30 dans l'autre sens, de 1/0 vers 0 ou 1 : verdá y est souvent le seul mot sans -d.\n\nMon avis : garder le seuil de 10 %, pour ces quatre traits seulement. Dans un long entretien, deux formes soignées suffiraient sinon à effacer la tendance.",
+  "ou": "COSER, Fernández-Ordóñez (dir.), corpusrural.fe.uam.es, parole des témoins",
+  "choix": [
+   [
+    "avis",
+    "Garder le seuil de 10 %, pour ces quatre traits seulement (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Appliquer partout la règle des deux mots"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "á final (cantá)",
+    "-r non prononcé",
+    "notice du COSER : les sons supprimés sont transcrits"
+   ],
+   [
+    "-ao",
+    "-d- non prononcé",
+    "notice du COSER"
+   ]
+  ]
+ },
+ {
+  "rang": 294,
+  "lieu": "Nord et est de l'Espagne, COSER",
+  "code": "lieux écartés",
+  "question": "Entretiens du COSER : ces zones doivent-elles rester écartées ?",
+  "aide": "ÉCARTÉ EN ENTIER\nGalice (La Coruña, Lugo, Orense, Pontevedra), Catalogne (Barcelona, Gerona, Lérida, Tarragona), Guipúzcoa, Asturies.\n\nÉCARTÉ LIEU PAR LIEU\nHaut Aragon : Banastón, Bandaliés, Oliván. Ouest léonais : Palacios de Sil, et trois lieux de Zamora.\nLieux de langue catalane ou basque dans d'autres provinces : Busot, Morella, Cretas, Leitza, Aulesti, etc.\n\nRAISON\nLes témoins y répondent en castillan. Leur entretien ne décrit pas le parler roman local, ou bien ce parler n'est pas roman.\n\nLIMITE\nEn haut Aragon et dans l'ouest léonais, des traits locaux peuvent passer dans ce castillan. On les perd.\n\nMon avis : garder ces exclusions. Ces parlers se codent avec d'autres sources (ALPI, Corpus oral dialectal, études de zone).",
+  "ou": "COSER, Fernández-Ordóñez (dir.), corpusrural.fe.uam.es, parole des témoins",
+  "choix": [
+   [
+    "avis",
+    "Garder ces exclusions (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Réintégrer le haut Aragon et l'ouest léonais"
+   ],
+   [
+    "c2",
+    "Tout réintégrer"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "aucun signe particulier",
+    "orthographe castillane",
+    "notice du COSER"
+   ]
+  ]
+ },
+ {
+  "rang": 295,
+  "lieu": "Italie, Wallonie, Normandie, Poitou",
+  "code": "f058",
+  "question": "Chute de N final : acceptes-tu ces deux règles ?",
+  "aide": "1. ITALIE, Papanti. Dans « bene », « fine », N est suivi d'une voyelle conservée, il n'est pas final. L'étude met pourtant 0 à tous ses points d'Italie.\nProposition : garder 0, avec « voyelle finale conservée » en note aux 64 lieux concernés sur 232.\n\n2. OÏL, atlas sonore. Quinze lieux ne reposent que sur « bien », écrit bé ou bié. C'est un adverbe atone, dont la réduction peut lui être propre, et la graphie ne dit pas si é est nasal.\nProposition : les dix 1 deviennent vides. Les cinq 1/0 deviennent 0 d'après « chacun ».\nVides : Jalhay, Beauvechain, Grez-Doiceau, Viroinval, Saint-Ghislain, Saint-Étienne-de-Mer-Morte, Nieul-le-Dolent, Cherves, Moncoutant-sur-Sèvre, Romans.\n0 : Yvetot, Tôtes, Sivry-Rance, Neufchâteau, Aubigny-Les Clouzeaux.",
+  "ou": "Papanti 1875 ; atlas sonore du LISN, textes de la fable",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "n",
+    "[n]",
+    "graphie italienne de 1875"
+   ],
+   [
+    "é, è",
+    "[e], [ɛ], nasalité non précisée",
+    "graphies des auteurs, pas de clé publiée"
+   ],
+   [
+    "én, in",
+    "voyelle nasale",
+    "usage des graphies d'oïl, à confirmer par écoute"
+   ]
+  ]
+ },
+ {
+  "rang": 296,
+  "lieu": "Cavergno, Campo, Aurigeno et 15 autres points alpins",
+  "code": "f003",
+  "question": "CA latin (f003) : l'accent explique-t-il les points mixtes, notés 1/0 ?",
+  "aide": "HYPOTHÈSE\nCA serait palatalisé sous l'accent et après lui (champ, viande, vache), et resterait [k] avant l'accent (cheval, châtaigne, chaudière). Ce serait un contexte régulier, donc 1 et non 1/0.\n\nTROIS POINTS CONFORMES\nCampo : [tɕɛmp], [tɕɛrn], [vatɕa], mais [kaval], [kaʃteɲa], [kalderɑ].\nAurigeno : [tɕamp], [tɕarn], [vatɕa], mais [kaval], [kaʃteɲɑ], [kaldera].\nCavergno : champ et viande palatalisés, [kaval], [kaʃteɲa], [kalderɑ].\n\nQUINZE POINTS NON CONFORMES\nMathon : [tɕɑval] palatalisé avant l'accent, à côté de [kɑʃtɔɲɑ].\nBruzolo : [tʃawdere] palatalisé, mais [karne] non.\nPadola, Pozzale : cheval et chaudière palatalisés, viande non.\nDe même Dahn (AIS 14), Reams, Chironico, Antronapiana, Noasca, Ala di Stura, Pramollo, Giaveno, Ostana, Valdieri, Limone Piemonte.\n\nMon avis : passer à 1 les trois points conformes, avec le contexte en note, et laisser 1/0 aux quinze autres, où la répartition dépend du mot.",
+  "ou": "AIS, formes de VerbaAlpina en API, 18 points",
+  "choix": [
+   [
+    "avis",
+    "1 aux trois points conformes, 1/0 aux quinze autres (avis de Claude)"
+   ],
+   [
+    "c1",
+    "1/0 aux dix-huit points"
+   ],
+   [
+    "c2",
+    "1 aux dix-huit points"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "tɕ, tʃ, ʃ, ɲ, ɑ",
+    "API",
+    "VerbaAlpina, conversion des signes de l'AIS"
+   ]
+  ]
+ },
+ {
+  "rang": 297,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f042, f078, f081, f108",
+  "question": "Acceptes-tu ces quatre propositions ?",
+  "aide": "1. f078 = 1 dans 57 communes, d'après un paradigme avec pronom sujet (« i chante »). Réserve : un paradigme prouve que le clitique existe, pas qu'il est obligatoire.\n2. La Bresse, Ventron, Saulxures, Vagney, Ramonchamp, Rupt, f108 = 1/0 : pouta, trova, dota, contre félè, breulè.\n3. Le Tholy, f042 = 1 et f108 = 1 : potè, trevè, filè. Adam écrit « vallée de Cleurie » d'après Justine Houberdon, et sa liste de correspondants la donne pour Le Tholy.\n4. f081, prétérit en -è : 1 à Attigny, Landaville, Bulgnéville, Gelvécourt, Légéville, Pierre-la-Treiche, Art-sur-Meurthe, Landremont. 0 aux communes en -é, -o, -a, -eu. L'étude n'a aucun 1 en oïl parmi les points que j'ai vérifiés.",
+  "ou": "Adam 1881, p. XII, 158-175",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 298,
+  "lieu": "CT latin, cartes LAIT et NUIT",
+  "code": "f059, f060",
+  "question": "Acceptes-tu ces cinq règles de lecture ?",
+  "aide": "Les formes sont en API, je les ai relues sur un tirage : 70 points de LAIT, tous justes ; 40 de NUIT, une erreur, Sumène, corrigée. J'ai alors repris les 165 points exposés à la même erreur, sans en trouver d'autre.\n\n1. [lE] « lait », 272 points : f059 = 1, f060 = 0. Même règle pour [li] à Pontgibaud, [lᵅe] à Ligny-Saint-Flochel et [lœ] à Saint-Symphorien-sur-Coise.\n2. [la], [lat], [lɔ], [nU], [nA] : vides. La forme peut venir de [tʃ] comme de [jt].\n3. [lats], [latθ], 18 points : f060 = 1, comme [ts] pour CA latin.\n4. [nE], [nœ], [nɥE], 278 points : f059 = 1, f060 vide. Contrairement à « lait », la voyelle est la même devant [jt] et devant [tʃ].\n5. Dérivés ([lase], [nœjti]) et autres mots : vides.\n\nMon avis : oui aux cinq. Cette réponse vaut aussi pour l'ensemble des deux cartes.",
+  "ou": "ALF, cartes 746 LAIT et 929 TOUTE LA NUIT",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, je n'ai pas distingué le timbre"
+   ],
+   [
+    "y",
+    "[j] ; petit y : [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "l avec crochet",
+    "[ʎ]",
+    "recoupé avec VerbaAlpina aux points 786 et 792 à 796"
+   ],
+   [
+    "f après le mot",
+    "genre féminin, pas un son",
+    "carte 746"
+   ],
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, timbre non distingué"
+   ],
+   [
+    "œ",
+    "[œ] ou [ø]",
+    "noté [œ], timbre non distingué"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude, d'après [nɥi] en oïl"
+   ],
+   [
+    "n avec crochet",
+    "[ɲ], noté [n] ici",
+    "sans effet sur CT"
+   ],
+   [
+    "u",
+    "[u] ou [y], noté [U] ici",
+    "le signe de longueur peut cacher un tréma"
+   ],
+   [
+    "y, petit y",
+    "[j], [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ]
+  ]
+ },
+ {
+  "rang": 299,
+  "lieu": "8 points du Languedoc",
+  "code": "f060",
+  "question": "« Lait » a [tʃ], [ts] ou [tθ], « nuit » a [j] : noter 1/0 pour f060 ?",
+  "aide": "Les deux mots se contredisent au même point, avec le même enquêteur :\nMoissac (649) : [lats], [nEj]\nValderiès (744) : [lats], [nEjt]\nBrousse (753) : [lats], [nEjt]\nVabre (755) : [lats], [nEjt]\nLamalou-les-Bains (757) : [latʃ], [nEjt]\nAussillon (764) : [latθ], [nEjt]\nNissan-lez-Enserune (777) : [latʃ], [nEjt]\nAgde (778) : [latʃ], [nEj]\n\nCes huit formes, relues agrandies, sont nettes. Moissac et Agde ont un yod final sans [t].\nL'inverse, « lait » avec yod et « nuit » avec affriquée, n'existe nulle part.\n\nNotre règle demande deux mots de chaque côté pour 1/0 dans un texte, mais nous avons déjà noté 1/0 pour « chat » et « chanter » avec un mot de chaque côté.\n\nMon avis : 1/0.",
+  "ou": "ALF, carte 929, TOUTE LA NUIT",
+  "choix": [
+   [
+    "avis",
+    "1/0 (avis de Claude)"
+   ],
+   [
+    "c1",
+    "1, « lait » l'emporte"
+   ],
+   [
+    "c2",
+    "0, « nuit » l'emporte"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ], bref ou long",
+    "notice de l'ALF, p. 19 ; noté [E] ici, timbre non distingué"
+   ],
+   [
+    "œ",
+    "[œ] ou [ø]",
+    "noté [œ], timbre non distingué"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude, d'après [nɥi] en oïl"
+   ],
+   [
+    "n avec crochet",
+    "[ɲ], noté [n] ici",
+    "sans effet sur CT"
+   ],
+   [
+    "u",
+    "[u] ou [y], noté [U] ici",
+    "le signe de longueur peut cacher un tréma"
+   ],
+   [
+    "y, petit y",
+    "[j], [j] incomplet",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "s avec point dessous",
+    "[θ]",
+    "notice de l'ALF, p. 19"
+   ]
+  ]
+ },
+ {
+  "rang": 300,
+  "lieu": "Oïl, atlas sonore",
+  "code": "f120 et textes écartés",
+  "question": "Acceptes-tu ces deux corrections ?",
+  "aide": "1. « Preume », à Amiens, Montreuil-sur-Brêche et Sancerre, « in prème » à Bailleul-aux-Cornailles : je les avais comptés comme « premier » (*PRIMARIU). Ils viennent plutôt de PRIMU. J'ai retiré f120 = 1, et je propose f120 = 0 aux quatre lieux.\n\n2. Textes wallons en « rifondou », orthographe commune à toute la Wallonie (foirt, bijhe, voyaedjeu). Elle ne dit pas la prononciation du lieu. J'ai écarté ces textes, dont un non signalé dans l'atlas, à Saint-Georges-sur-Meuse. Les textes du même lieu en orthographe Feller restent.",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "choix": [
+   [
+    "avis",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf les numéros que je note en remarque"
+   ],
+   [
+    "non",
+    "Tout refuser"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 301,
+  "lieu": "Domaine d'oc, Catalogne, Castille, atlas sonore",
+  "code": "f007",
+  "question": "Un mot en EX- prouve-t-il la voyelle prothétique ?",
+  "aide": "f007 est la voyelle ajoutée devant S + consonne : STABAT > estaba. Je l'ai codé 1 d'après des mots comme escalfar, eschaurat, escalorit, eschandit, eschaufat, estrany, escogieron. Leur e- vient du préfixe EX-, il n'est pas ajouté.\n\nC'est la seule preuve à 43 lieux sur 55, de Thélis-la-Combe à Llucmajor. Restent valables : estropat, estaban, estaven, istringhiada, istorrare. Douteux, laissés de côté : espulló (L'Aínsa), espunyola (Peramola).\n\nL'étude met f007 = 1 à presque tous ses points d'oc : le trait y est sans doute vrai, mais ces textes ne le montrent pas.\n\nMon avis : vider ces lieux. Rien n'est encore retiré.",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "choix": [
+   [
+    "avis",
+    "Vider ces lieux (avis de Claude)"
+   ],
+   [
+    "c1",
+    "Garder 1, e- d'EX- et e- prothétique confondus"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "graphie des textes",
+    "pas de clé générale",
+    "les mots sont cités tels qu'écrits"
+   ]
+  ]
+ }
+]

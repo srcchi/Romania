@@ -47,9 +47,22 @@ Une seule page pour toutes les zones. Les fiches de zone (`croissant.md`, `limou
 
 - COSER, f042, f063, f064 et f101 : on compte les emplois, pas les mots. `1/0` si le résultat minoritaire a au moins deux emplois et 10 % du total.
 - f058 en Italie : -n- maintenu devant une voyelle finale (*bene*) = 0.
+- Textes wallons en rifondou (orthographe commune : *foirt, bijhe, voyaedjeu*) : écartés s'ils ont au moins trois de ces formes, la graphie ne dit pas la prononciation du lieu (cas 300).
+- f042 : un participe (*a soufflè*) n'est pas un infinitif, il faut une préposition et un verbe devant.
+- f007 : un mot en EX- (*escalfar, eschaurat*) garde la valeur 1, « à sourcer » en note (Sami, cas 301).
+- **Validé par Sami le 31/12/2026** (lot 282-301) : un mot d'allure française ou italienne compte dans le 1/0 comme forme endogène, sauf si l'auteur le dit emprunté (cas 282). [ʉ] vaut 1 pour f033, timbre en note (290). [kç] se code comme [kj] (287). Désaccord avec l'étude : garder les deux valeurs (286). États datés : une ligne par date (288). f003 = 1, et non 1/0, si [k] ne reste qu'avant l'accent (296). CT latin : [ts], [tθ] valent [tʃ] ; [lE] donne f060 = 0 ; [nE], [nœ] donnent f060 vide (298).
+- **Traits créés** (285) : r01 MB > [m] et r02 ND > [n], subordonnés à f116 ; r03 NN > [ɲ], à part ; r04 « ne » maintenu, subordonné à f091, sans objet si f091 = 0. Codés par `coser.py`, `cod.py` et `negation.py`.
 - f059 en catalan : *fet, llet, vuit* = 1, le [e] ou le [j] venant du yod, comme pour « lait » [lɛ] dans les Alpes.
 
 ## Où est quoi
 - `data/brut/etudes_zone.csv` : une ligne par valeur, colonnes lieu, trait, valeur, source avec page, statut, note.
 - Abréviations des sources (C76, L, Q21, etc.) : en tête de la fiche de zone et dans `bibliographie.md`.
 - ALF : lectures dans `data/produit/alf/`, non versées dans `etudes_zone.csv`.
+
+## Relevé de tous les traits dans les corpus déjà au dossier (31/12/2026)
+
+Demandé par Sami. Relevé mot par mot dans chaque texte localisé, rien n'est déduit de l'aire. Tout est « à revoir ». 8054 valeurs, surtout f033, f051, c01a / v03 / k05 et une trentaine de traits de morphologie et de lexique.
+
+- **Laissé vide exprès** : graphie classique de l'occitan pour f033 et c01a (u et -a ne prouvent pas le son), [y] dans Papanti (aucun ü dans le texte numérisé), -a final du Sud écrit -a, -a corse et catalan, f051 en Corse (t, p, c écrits, parfois sonores), prétérits f079 à f081, f070 hors COSER, f086, f093, f100.
+- **Choix à connaître** : « arrivare » ne compte pas pour f051 en Italie ; -e écrit de l'oïl compte c01a = 1, sans dire [ə] ou zéro ; « dins, dans, dedins » = f072, « hens, laguens, intu, nta » = f071 ; f085 d'après commencer et renoncer seulement ; f102 vide en graphie classique quand se est écrit.
+- **Écarts avec l'étude à regarder** : f129 à Lecce, Gizzeria (nu cristianu, étude 0) ; f071 à Najac (dins, étude 1 pour f071 et f072) ; f110 à Naples (mpellerinaggio dans Papanti, étude 0) ; f051 à Uesca (acalorato, étude 1), non codé car le point est déjà dans l'étude.

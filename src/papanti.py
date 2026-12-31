@@ -88,6 +88,10 @@ REGLES = {
              "pellegrino": ("p[ei]l+[ei]gr[iìí]", "p[ei]l+[ei]gr[iìí]n[oui]?"), "fine": ("f[ìí]", "fin[ei]?")},      # -n- devant voyelle finale maintenue : pas de chute
     "f075": {"faisait, disait": ("(?:fac|dic)(?:ìa|ían|iìa|[iì]a(?:n+[uo]|n))", "(?:fa[csz]|di[csgz])[eéiè]v\\w{1,3}"), "avait": ("av[iìí]a(?:n+[uo])?", "av[eéè]v[aeo]\\w{0,2}")},
     "f101": {"sa couronne": ("~\\b(?:l?la|ra|[dn]\\w*[li]a|al+a) s\\w{1,3}'? c[ou]?r[ouóò]+n+a", "~\\b(?:di?|de|d|per|ed) s\\w{1,3} c[ou]?r[ouóò]+n+a")},
+    "f094": {"avec": (VIDE, "con|cun")}, "f095": {"avec": (VIDE, "con|cun")},
+    "f102": {"se": ("~\\bsi (?:mis|part|fic|sfog|lagn|pens|pinz|n'and|n'er)\\w*", "~\\bs[eëé] (?:mis|part|fic|sfog|lagn|pens|pinz|n'and|n'er)\\w*")},
+    "f110": {"pèlerin, pèlerinage": ("(?:im|m|n)?[pb][eëi]?d?l+[ei]?[gr]r?[iìí]\\w+", "(?:im|m|n)?[pb][eëi]r[ei]gr[iìí]\\w+")},
+    "f129": {"une dame": ("~(?<![\\w'])n+[ua] (?:donn|fimm|femm|sign|gent|bell|gran)\\w*", "~(?<![\\w'])una (?:donn|fimm|femm|sign|zent|gent|bell|gran)\\w*")},
     "f111": {"le roi, le premier": (f"~(?:(?<![\\w'])u|\\b[adn]u|\\bô|\\bo) {ROI}", f"~{ILLE_L} {ROI}")},
     "f120": {"premier": ("pr[eiu]m+i[eéè]\\w{0,2}", "prim+[aoeiu]?|prin")},
     "f126": {"dire": ("ri(?:ss[ie]\\w{0,4}|tt[oui]|ci(?:a|t|nn)\\w*)", "di(?:ss[ie]\\w{0,4}|tt[oui]|ci(?:a|t|nn)\\w*)"), "dopo": ("rop+[ou]", "dop+[ouei]?"), "donna": ("r[ou]nn[aeu]", "d[ou]nn[aeu]")},
@@ -186,6 +190,7 @@ def main():
         if lieu in NON_ROMANS or len(S[i][3].split()) < 120: exclus.append(lieu); continue
         for t, (v, un, zero) in coder(S[i][3], classes).items():
             compte = f"{len(un)} mots contre {len(zero)} ; " if un and zero else ""
+            if t == "f058" and v == "0" and not re.search(r"n\b", " ".join(zero)): compte += "voyelle finale conservée, N non final ; "
             nouvelles.append(dict(lieu=lieu, trait=t, valeur=v, source=f"Pap75 p. {S[i][2]}", statut=STATUT,
                                   note=compte + " / ".join(", ".join(x) for x in (un, zero) if x) + f" ; {NOTE}" + (f" ; {note}" if note else "")))
     M, bilan = matrice_etude(), defaultdict(Counter)

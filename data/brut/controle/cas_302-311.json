@@ -1,0 +1,642 @@
+[
+ {
+  "rang": 302,
+  "lieu": "Serrastretta, AIS 771",
+  "code": "f008",
+  "question": "Point 771, « la scala » : le S devant K est-il tombé ?",
+  "ou": "AIS, carte 0872, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Calabre.",
+  "un": "S tombé",
+  "zero": "S conservé, quelle que soit sa prononciation",
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 303,
+  "lieu": "L'Isle-sur-le-Doubs, atlas sonore",
+  "code": "f045",
+  "question": "« Souffler » (SUFFLARE) : F est-il passé à [p] ?",
+  "ou": "Atlas sonore du LISN, texte écrit de la fable",
+  "aide": "TEXTE\nLai bise et le soureil se disputïnt, tchécun assurant qu'èl était lou pus fô, quand els ant vu ïn voiyaidgu qui s'aivançait, env'loppè dans son manté. Es sont tchu d'aiccord que c'tu qu'airriveré lou premie è faire ôtaie son manté â voiyaidgu, seré voétie c'ment lou pus fô. Alors, lai bise s'ât mis è sôffiaie de toute sai force mais pus elle sôffié pus lou voiyadgeur serré son manté alentou d' lu ; è lai fïn, lai bise é renoncè è lu faire ôtaie. Alors, lou soureil é c'mencie è braiyie et â bout d'ïn môment, le voiyadgu, rétchâffè, é ôtè son manté. Ainsi, lai bise é dû r'cognâtre que lou soureil était lou pus fort des dous.",
+  "un": "[p]",
+  "zero": "[f] conservé",
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 304,
+  "lieu": "Cagliari",
+  "code": "f048",
+  "question": "Point 985, « la gallina » : LL est-il devenu cacuminal, [ɖɖ] ?",
+  "ou": "AIS, carte 1122, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Sardaigne, tout au sud.",
+  "un": "[ɖɖ]",
+  "zero": "[ll] ou autre résultat",
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 305,
+  "lieu": "Grandpré, ALF 166",
+  "code": "f060",
+  "question": "Point 166, « toute la nuit » : CT latin aboutit-il à [tʃ] ?",
+  "ou": "ALF, carte 929, TOUTE LA NUIT",
+  "aide": "Ardennes. La forme est près du numéro 166.",
+  "un": "[tʃ] ou ce qui en vient",
+  "zero": "yod, ou ce qui en vient",
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "y",
+    "[j]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude"
+   ]
+  ]
+ },
+ {
+  "rang": 306,
+  "lieu": "Fantina (Novara di Sic.), AIS 818",
+  "code": "f011",
+  "question": "Point 818, « (quando) mio figlio » : F initial est-il tombé ?",
+  "ou": "AIS, carte 0009, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Sicile, au nord-est. Le dernier mot est « figlio ».",
+  "un": "F tombé",
+  "zero": "F conservé",
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 307,
+  "lieu": "Amiens, atlas sonore",
+  "code": "f008",
+  "question": "« Était » (STABAT, EXSTABAT) : S devant T est-il tombé ?",
+  "ou": "Atlas sonore du LISN, texte écrit de la fable",
+  "aide": "TEXTE\nEche vint d'froèdure é pis ch'solé i s'accreutchoaite, èque chatchun i promettoait qu'ch'étoait li ch'pus fort, pis à un momint vlo qu'i voèyte un voèyageu qu'i s'avinche, intorsillé dins un long mintieu. I se sont intindus qu'èchti qu'arrivroait èl preume à foaire inlver sin mantieu à ch'voèyageu, a sro chtilo qu'o diroait qu'ch'est ch'pus fort. Adonc èche vint d'froèdure il o cminché à souffler tout ch'qu'i povoait, mais à plus qu'a souffloait, à plus qu'éch voèyageu i serroait ch'mantieu autour éde li, pis à l'fin des fins, èche vint il o ernonché à li foaire inlver. A ch'momint lo ch'solé il o cminché à pérouaite pis après un momint èche voèyageu l'étoait rékeufé, pis il o inlvé sin mantieu. A foait qu'èche vint d'froèdure il o té forché d'erconnoaite qu'èche solé l'étoait ch'pu fort des deux.",
+  "un": "S tombé",
+  "zero": "S conservé",
+  "cle": [
+   [
+    "graphie du texte",
+    "pas de clé générale",
+    "Je ne code que les traits visibles malgré la graphie"
+   ],
+   [
+    "tch, tj",
+    "[tʃ]",
+    "Déduit, graphies picarde et wallonne"
+   ],
+   [
+    "k devant a, e",
+    "[k]",
+    "Déduit"
+   ],
+   [
+    "xh (wallon)",
+    "[h] ou [ʃ] selon le lieu",
+    "Orthographe Feller"
+   ]
+  ]
+ },
+ {
+  "rang": 308,
+  "lieu": "Spinazzola, AIS 727",
+  "code": "f007",
+  "question": "Point 727, « la scala » : une voyelle est-elle ajoutée devant S + consonne ?",
+  "ou": "AIS, carte 0872, lue sur NavigAIS (CNR). Enquêtes de G. Rohlfs, années 1920",
+  "aide": "Pouilles. L'article compte à part.",
+  "un": "voyelle ajoutée",
+  "zero": "pas de voyelle ajoutée",
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ],
+   [
+    "c̋, g̋ (double accent)",
+    "[c], [ɟ], occlusives palatales",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "χ sans point",
+    "[ç], palatale",
+    "Même page"
+   ],
+   [
+    "ł barré",
+    "[ʎ]",
+    "Même page"
+   ],
+   [
+    "d pointé",
+    "[ɖ]",
+    "Même page"
+   ],
+   [
+    "r pointé",
+    "[ɽ]",
+    "Même page"
+   ],
+   [
+    "δ",
+    "[ð]",
+    "Même page"
+   ],
+   [
+    "y",
+    "[j]",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 309,
+  "lieu": "Saint-Blaise-la-Roche",
+  "code": "f017",
+  "question": "L'article pluriel vient-il d'IPSE, ou d'ILLE ?",
+  "ou": "Adam 1881, p. 49-51",
+  "aide": "Page 51, section III.",
+  "un": "IPSE, article en s-",
+  "zero": "ILLE, article en l-",
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 310,
+  "lieu": "Cagliari",
+  "code": "f051",
+  "question": "Point 985, « al fuoco » : le K de FOCU est-il devenu sonore, [ɡ] ou [ɣ] ?",
+  "ou": "AIS, carte 354, lue sur NavigAIS (CNR). Enquêtes de M. L. Wagner, années 1920",
+  "aide": "Sardaigne, tout au sud.",
+  "un": "sonore, [ɡ] ou [ɣ]",
+  "zero": "sourd",
+  "cle": [
+   [
+    "ṣ",
+    "[s] à articulation rétractée",
+    "Clé de l'AIS, diacritiques (NavigAIS)"
+   ],
+   [
+    "γ",
+    "[ɣ]",
+    "Même page"
+   ],
+   [
+    "β",
+    "[β]",
+    "Même page"
+   ],
+   [
+    "χ avec point",
+    "[χ], vélaire",
+    "Même page"
+   ],
+   [
+    "ḍḍ",
+    "[ɖɖ], cacuminal",
+    "Même page"
+   ],
+   [
+    "ʕ",
+    "[ʔ], occlusive glottale, propre à Fonni",
+    "Même page, AIS p. 46"
+   ],
+   [
+    "ć",
+    "[tʃ]",
+    "Même page, articulation palatalisée"
+   ],
+   [
+    "ǵ",
+    "[dʒ]",
+    "Même page"
+   ],
+   [
+    "š, ž",
+    "[ʃ], [ʒ]",
+    "Même page"
+   ],
+   [
+    "r coiffé, à Milis",
+    "[r] intervocalique particulier, noté [r]",
+    "Même page, AIS p. 48"
+   ],
+   [
+    "r à arc souscrit ou suscrit",
+    "articulation vélaire, noté [ʀ]",
+    "Même page"
+   ],
+   [
+    "~",
+    "même forme que la précédente",
+    "Même page, ponctuation"
+   ],
+   [
+    "tilde sur voyelle",
+    "voyelle nasalisée",
+    "Même page"
+   ],
+   [
+    "voyelle à crochet",
+    "voyelle ouverte",
+    "Même page"
+   ]
+  ]
+ },
+ {
+  "rang": 311,
+  "lieu": "Axat, ALF 793",
+  "code": "f060",
+  "question": "Point 793, « lait » : CT latin aboutit-il à [tʃ] ?",
+  "ou": "ALF, carte 746, LAIT",
+  "aide": "Aude. La forme est près du numéro 793. Le f écrit après le mot signifie « féminin ».",
+  "un": "[tʃ] ou ce qui en vient",
+  "zero": "yod, ou ce qui en vient",
+  "cle": [
+   [
+    "ĕ, é, è, ē",
+    "[e] ou [ɛ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "y",
+    "[j]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "c barré (є)",
+    "[ʃ], donc t + c barré = [tʃ]",
+    "notice de l'ALF, p. 19"
+   ],
+   [
+    "w avec tréma",
+    "[ɥ]",
+    "lecture de Claude"
+   ]
+  ]
+ }
+]

@@ -22,7 +22,7 @@ URL = {"pays": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/m
 CADRE = (-10, 18.7, 36.5, 51.2)  # longitudes, latitudes
 NUM = {"0": 0, "1/0": .5, "1": 1}
 PAS, PLEIN, TIRETS, MAX = 5, 30, 90, 250  # km : maille, trait plein, tirets, au-delà pas de tracé
-CONTROLES = {"tirage_papanti.csv": "144-163", "tirage_verbaalpina.csv": "164-183"}
+CONTROLES = {"tirage_papanti.csv": "144-163", "tirage_verbaalpina.csv": "164-183", "tirage_revu.csv": "302-311"}
 ROMANS = "FRA ESP PRT ITA CHE BEL LUX AND MCO SMR VAT JEY GGY".split()     # pas de tracé ailleurs
 RAPPEL = {"f003": "CA latin. 0 = [k] ; 1 = [tʃ], [ʃ], [ts], [s], [θ] ou palatale [c]. ALF : « chanter » et « chat » ; 1/0 quand les deux mots divergent."}
 # faisceaux classiques de la dialectologie romane : présentation seulement, ni pondération ni groupes de parlers

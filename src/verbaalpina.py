@@ -110,6 +110,7 @@ REGLES = {
 }
 # S > [ʃ] partout (« sale » [ʃal]) : [ʃ] ne prouve alors ni CE > [ʃ] ni la palatalisation de S en coda
 VETO = {t: (("salare", "sel", "soleil"), "^ʃ") for t in ("f032", "f118")}
+RETIRE = {("f053", ("AIS", "937")), ("f013", ("AIS", "152"))}      # Nuoro et Pramollo, valeurs retirées par Sami (lot 282-301, cas 286 et 292)
 SUBORDONNE = {"c02a": "f003", "c02b": "f003", "f136": "f003", "c01b": "c01a"}
 EXCLU = {("f018", a) for a in ("ALF", "ALP", "ALJA", "ALD", "ASLEF")} | {("f145", a) for a in ("ALF", "ALP", "ALJA", "ALD", "ASLEF")}
 NOTE = {"f051": "vélaire, labiale ou dentale intervocalique", "f145": "d'après la longueur notée par l'AIS", "f118": "S devant consonne sourde"}
@@ -153,7 +154,7 @@ def coder(F):
     sortie, classes = {}, defaultdict(Counter)
     for p, mots in F.items():
         for trait, regles in REGLES.items():
-            if (trait, p[0]) in EXCLU: continue
+            if (trait, p[0]) in EXCLU or (trait, p) in RETIRE: continue
             un, zero = [], []
             for mot, (r1, r0) in regles.items():
                 acc = r1[0] == "@"; q1, q0 = r1.lstrip("@"), r0.lstrip("@")
