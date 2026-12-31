@@ -1,6 +1,6 @@
 # À revoir par Sami
 
-Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 47214 lignes au 31/12/2026 : 2606 confirmées, **44608 à revoir**, dont 2643 des TPPSR, 7288 de Papanti, 16864 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 2566 de l'ALPI, 2291 de l'atlas sonore (oïl), 5976 de l'atlas sonore (reste du domaine, AtlR), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
+Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.csv` contient 55087 lignes au 31/12/2026 : 2606 confirmées, **52481 à revoir**, dont 2643 des TPPSR, 7288 de Papanti, 16864 d'atlas (VerbaAlpina), 1041 de Pescarini 2022, 2566 de l'ALPI, 2291 de l'atlas sonore (oïl), 5976 de l'atlas sonore (reste du domaine, AtlR), 675 de Krüger 1914, 221 de Leite de Vasconcellos et de la Revista Lusitana (saisies à la main) et 510 lues sur l'AIS en Sardaigne ajoutées par script. Rien n'est fusionné à la matrice. Pour annuler une source, supprimer ses lignes : la colonne `source` commence par son abréviation.
 
 **Contrôle terminé** : 60 lignes au hasard relues à l'aveugle par Sami sur l'image de la source (`data/brut/controle/`), 58 valeurs conservées. Erreur estimée à 3 %, intervalle de confiance à 95 % de 0,4 à 11,5 %. Le contrôle ne mesure ni les oublis ni les extractions automatiques.
 
@@ -255,3 +255,43 @@ Demande de Sami : chercher dans les sources déjà utilisées les autres traits 
 - **ALPI, f056 et f058 non codés** : le tilde y est noté en Galice comme au Portugal, consonne nasale présente. Rien ne permet de trancher.
 - **Adam 1881, glossaire comparé** : essai abandonné, le texte numérisé mêle formes et titres. À lire sur image.
 - **Encore vides** : f053 au centre et au sud de l'Espagne ; f058 dans le domaine d'oïl et en Italie péninsulaire. Dans Papanti, le *v* écrit ne prouve pas l'absence de bétacisme.
+
+## Audit du 31/12/2026
+
+Contrôle : chaque script a été rejoué dans une copie du projet, puis comparé ligne à ligne. Les valeurs enregistrées correspondent toutes aux règles actuelles, y compris Papanti (7527) et les Tableaux romands (2891), qui ne se remplacent pas d'eux-mêmes.
+
+Corrigé :
+- `atlas_oil.py --ecrire` aurait effacé les coordonnées de 302 lieux ajoutés par `fable.py`. Rien n'a été perdu, le cas ne s'était pas produit.
+- Écriture des données regroupée dans `src/tppsr.py`, atomique, avec refus si une ligne validée manque ou change.
+- COSER, f064 : les noms en *-ado* (*ganado, mercado, soldado*) étaient écartés, mais pas leurs formes en *-ao*. Le compte penchait vers 1. Cinq lieux passent de 1 à `1/0` : Santaella, Puebla de Don Fadrique, Zufre, Alcalá de la Selva, San Mateo de Gállego.
+- Les pages de `carte.py` montraient les valeurs des lots 144-163 et 164-183, relus à l'aveugle. Elles sont masquées, comme dans l'application. Si tu as ouvert ces pages avant de répondre, dis-le dans l'export.
+- Sassari, point 922 de l'AIS, figurait sous deux noms : un seul maintenant.
+- Clés COSER, RL2 à RL26 et Atlas absentes de la bibliographie de l'application.
+
+Reste, sans correction : 61 lieux non localisés, donc absents des cartes (liste donnée par `maillage.py`) ; Waimes et Éghezée ont chacun deux textes de villages voisins placés au même endroit.
+
+## CT latin (31/12/2026)
+
+La carte fusionnée « CT latin » donne trois aboutissements : [tt], [jt] et [tʃ]. Elle passe de 546 à 1236 lieux : le COSER, sept lieux catalans (f059 ajouté au Corpus oral dialectal, *fet, llet, vuit*), et environ 500 points qui étaient codés mais non affichés.
+- « [t] simple, sans [j] » (236) : Ladin, Frioul, Grisons, type [lat]. La source ne dit pas si [t] vient de [tt].
+- Gris (259) : la source exclut [tʃ] sans permettre de choisir entre [tt] et [jt] (Papanti au nord, Suisse romande, Catalogne). Rien n'est déduit de l'aire.
+- La France hors des Alpes et du Roussillon n'a presque que les points de l'étude. La fable de l'atlas ne contient pas de mot utilisable partout. Il faudrait une carte de l'ALF, « lait », « nuit » ou « fait ».
+
+## À soumettre à Sami dans un lot HTML (prochain rang libre : 257)
+
+1. COSER, seuil : `1/0` seulement si le résultat minoritaire fait au moins deux emplois et 10 % du total (f042, f063, f064, f101). C'est une dérogation à la règle des deux mots.
+2. COSER, exclusions : Galice, Catalogne, Guipuscoa, Asturies, haut Aragon et ouest léonais, où les témoins répondent en castillan hors de leur parler.
+3. f058 en Italie : *-ne* maintenu (*bene, pellegrino*) codé 0.
+4. f058 en Wallonie et en Poitou : 1 sur un seul mot, *bé* ou *bié*. Fragile.
+
+## Adam 1881, seconde relecture, rien n'est encore codé
+
+Communes nommées seulement. Pages 81-82, 163-165, 171-172, 174-175 et 184 vérifiées sur image ; l'article (p. 49-50) ne l'est pas.
+- **Article, p. 49-50** (f016 = 1, f017 = 0, f111 = 0). *eul* : Domgermain, Vannes-le-Châtel, Allain, Lalœuf, Battigny, Autigny, Vouxey, Circourt. *le* : Port-sur-Seille, Mousson, Landremont, Manoncourt, Custines, Pierre-la-Treiche, Allain, Aboncourt, Maconcourt, Vouxey, Ménil, Trampot, Pargny, Landaville, Houécourt, Laneuveville, Bulgnéville, Lignéville, Saint-Baslemont. *lo* : Dombasle, Attigny, Hennezel, Vandeléville, Battigny, Hamonville. *lou* : Malzéville.
+- **Infinitif en -a, p. 158-162** (f042 = 1) : La Bresse, Ventron, Saulxures, Vagney, Ramonchamp, Rupt, Le Tholy. Question : f108 et f109, -é n'y apparaît qu'après palatale, donc 0 proposé, sauf au Tholy, 1.
+- **Imparfait sans consonne, p. 170-174** (f074 = 1) : La Bresse, Ventron, Saulxures, Saint-Amé, Vagney, Le Tholy, Gérardmer, Deycimont, Allain, Moyenmoutier, Raon-sur-Plaine, Vexaincourt, Les Rouges-Eaux, Rehérey, Courbessaux, Mousson, Custines, Hamonville, Gircourt, Domgermain, Lusse, Lachapelle, Thiaville, Landaville, Pierre-la-Treiche, Verdenal, Ménil, Gelvécourt, Thézey, Landremont.
+- **Passé défini, p. 174-175** (f079 = 0, f080 = 0) : finales en -é, -è, -éye, -o, -eu dans une quarantaine de communes ; -a à Bouillonville (f079 = 1). Ramonchamp se contredit, à laisser vide.
+- **Pronom sujet, p. 163-166** (f078 = 1) : Vienville, Champdray, Docelles, Ban-sur-Meurthe, Saales, Provenchères, Vexaincourt, Rehérey, Hablainville, Vallois, Anthelupt, Sommerviller, Einville, Serres, Moivrons, Landremont, Domgermain, Allain, Bulgnéville, Ménil, Marainville, Ahéville, Gelvécourt, Châtel, Mazelay, Sanchey, Sainte-Barbe, Deycimont.
+- **Possessif *so, sou*, p. 81-82** (f099 = 1, f097 = 0, f098 = 0) : Houécourt, Malzéville, Hennezel, Attigny, Gelvécourt, Légeville, Vaubexy, Ahéville, Saint-Vallier, Mazelay, Gérardmer, Le Tholy. *se, sé, es'* : ambigu, à laisser vide.
+
+Guerlin 1899 : ses mots ont tous un groupe consonne + L. Seule piste, la voyelle nasale de *gland* et *blanc* (f056), à vérifier sur image : le texte numérisé perd les tildes.

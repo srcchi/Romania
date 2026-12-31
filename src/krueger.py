@@ -11,7 +11,7 @@ import csv, re, sys
 from collections import Counter, defaultdict
 
 from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 TEXTE = RACINE / "data/brut/krueger/studienzurlautge00krge_djvu.txt"
 # numéro du village, p. 15-17. 20, « Zarza, bei Mérida », n'est pas identifié ; 5 et 7 sont deux habitants du même village
@@ -110,8 +110,7 @@ def main():
     print("ALPI à moins de 12 km :", dict(acc)); print(len(neuf), "valeurs,", len({r["lieu"] for r in neuf}), "lieux")
     if "--ecrire" in sys.argv:
         garde = [r for r in lignes if not (r["source"].startswith("Kru14 ") and r["statut"] == STATUT)]
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

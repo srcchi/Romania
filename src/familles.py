@@ -30,7 +30,7 @@ FAMILLES = {
         ("sourde conservée", "B", dict(f051="0")), ("P > [v]", "G", dict(f052="1")), ("sonore, P > [b]", "O", dict(f051="1", f052="0")), ("sonorisée, P non codé", "N", dict(f051="1"))],
         [("f051", "sourde / sonore"), ("f052", "[b] / [v]")]),
     "ct": ("Consonnes", "CT latin", "LACTE, FACTU, NOCTE", False, [
-        ("[tʃ]", "O", dict(f060="1")), ("[tt]", "G", dict(f061="1")), ("[jt]", "V", dict(f059="1", f060="0")), ("[jt] ou au-delà, non précisé", "N", dict(f059="1")), ("[t] simple", "g", dict(f059="0", f060="0", f061="0"))],
+        ("[tʃ]", "O", dict(f060="1")), ("[tt]", "G", dict(f061="1")), ("[jt], ou [t] et zéro qui en viennent", "V", dict(f059="1", f060="0")), ("[jt] ou au-delà, non précisé", "N", dict(f059="1")), ("[t] simple, sans [j]", "g", dict(f059="0", f060="0")), ("pas [tʃ], [tt] ou [jt] non précisé", "N", dict(f060="0"))],
         [("f059", "[jt]"), ("f060", "[tʃ]"), ("f061", "[tt]")]),
     "ll": ("Consonnes", "LL latin entre voyelles", "ILLA, GALLINA", False, [
         ("[dd]", "v", dict(f049="1")), ("[ɖɖ]", "V", dict(f048="1")), ("[ʎ] ou [j]", "O", dict(f014="1")), ("[l] ou [ll]", "B", dict(f014="0", f048="-")), ("[l] ou [ll]", "B", dict(f048="0"))],
@@ -99,6 +99,6 @@ def legende(famille):
 
 if __name__ == "__main__":
     for q, attendu in ((("ca", {"f003": "1", "c02a": "0", "c02b": "1"}), ["[ʃ]"]), (("ca", {"f003": "1/0", "c02a": "1", "c02b": "0"}), ["[k]", "[ts]"]), (("ca", {"f003": "1"}), ["palatalisé, détail non codé"]),
-                       (("article", {"f016": "1", "f017": "1"}), ["ILLE, avec latérale (lo, il, el)", "IPSE (su, es, so)"]), (("atone", {"c01a": "0"}), ["voyelle pleine, timbre non codé"]), (("ca", {}), [])):
+                       (("article", {"f016": "1", "f017": "1"}), ["ILLE, avec latérale (lo, il, el)", "IPSE (su, es, so)"]), (("atone", {"c01a": "0"}), ["voyelle pleine, timbre non codé"]), (("ct", {"f059": "0", "f060": "0"}), ["[t] simple, sans [j]"]), (("ct", {"f061": "1", "f060": "0"}), ["[tt]"]), (("ca", {}), [])):
         assert classer(*q) == attendu, (q, classer(*q))
     print("règles vérifiées,", len(FAMILLES), "familles,", len({t for f in FAMILLES for t in traits(f)}), "traits")

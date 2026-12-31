@@ -12,10 +12,13 @@ lieu,lat,lon,pays
 "Acquafredda (Maratea), AIS 742",40.03774167,15.67296955,IT
 "Acquapendente, AIS 603",42.7477229,11.8630202,IT
 "Acri, AIS 762",39.48868693,16.38285588,IT
+"Agallas, COSER 3624",40.41899,-6.42694,ES
 "Agolada, ALPI 128",42.79254,-8.0504,ES
 "Agonac, atlas sonore",45.292636,0.749844,FR
 "Agrigento, atlas sonore",37.30941,13.58598,IT
 "Agrons, atlas sonore",46.472073,12.864066,IT
+"Aguaviva de la Vega, COSER 3923",41.29315,-2.38183,ES
+"Aguilar de la Frontera, COSER 1503",37.50346,-4.66026,ES
 "Ahillones, ALPI 375",38.24745,-5.89255,ES
 "Aidone, AIS 865",37.4159153,14.44549649,IT
 "Aigondigné, atlas sonore",46.294585,-0.288102,FR
@@ -25,23 +28,35 @@ lieu,lat,lon,pays
 "Ajaccio, atlas sonore",41.918649,8.739902,FR
 Alandroal,38.702,-7.403,PT
 "Alandroal, ALPI 280",38.702,-7.40309,PT
+"Alanís, COSER 3809",38.02801,-5.64318,ES
+"Alaraz, COSER 3601",40.72243,-5.32294,ES
 "Alberobello, AIS 728",40.78641308,17.24093601,IT
 "Albinea, AIS 444",44.6098654,10.6067602,IT
+"Alboreca, COSER 1901",41.13333,-2.6,ES
 "Alburquerque, ALPI 368",39.23266,-6.94665,ES
 "Alcadibeche, ALPI 275",38.74206,-9.42143,PT
 "Alcains, ALPI 252",39.91665,-7.45875,PT
+"Alcalá de la Selva, COSER 4102",40.35689,-0.69776,ES
 "Alcamo, atlas sonore",37.95407,12.96658,IT
 "Aldea del Obispo, ALPI 354",40.71194,-6.79354,ES
+"Aldea del Rey, COSER 1401",38.7193,-3.86676,ES
 Aldeia de Santa Margarida,40.064,-7.276,PT
+"Algar, COSER 1102",36.65818,-5.64166,ES
 "Aliseda, ALPI 366",39.40997,-6.69086,ES
+"Almadén de la Plata, COSER 3806",37.83034,-6.03365,ES
+"Almadén, COSER 1425",38.79453,-4.74544,ES
+"Almajano, COSER 3901",41.84639,-2.33618,ES
 "Almargem, ALPI 274",38.84485,-9.27315,PT
 "Almeirim, ALPI 264",39.19049,-8.62914,PT
 "Almendral, ALPI 371",38.60901,-6.84127,ES
 "Almería, atlas sonore",36.837146,-2.463811,ES
+"Almonacid de la Cuba, COSER 4706",41.27706,-0.78654,ES
+"Almázcara, COSER 2637",42.59401,-6.50391,ES
 "Alte, ALPI 289",37.26484,-8.17077,PT
 "Amatrice, AIS 616",42.6290604,13.2733823,IT
 "Amelia, AIS 584",42.55677179,12.41463611,IT
 "Amiens, atlas sonore",49.89378,2.29672,FR
+"Anaya, COSER 3701",40.99182,-4.31235,ES
 "Andenne, atlas sonore",50.471073,4.994928,BE
 "Andorra la Vella, atlas sonore",42.504704,1.523027,AD
 "Andraut, ALF 635",44.637939,0.096903,FR
@@ -49,6 +64,7 @@ Aldeia de Santa Margarida,40.064,-7.276,PT
 "Angers, atlas sonore",47.4667,-0.55,FR
 "Anglade, atlas sonore",45.2116948418588,-0.6358329990435343,FR
 "Annonay, atlas sonore",45.24163,4.668657,FR
+"Antequera, COSER 3001",37.05489,-4.59283,ES
 "Antibes, atlas sonore",43.542653,7.121324,FR
 "Aonedis, ASLEF 79a",46.14901,12.96722,IT
 "Apúlia, ALPI 208",41.48411,-8.76414,PT
@@ -61,7 +77,10 @@ Aldeia de Santa Margarida,40.064,-7.276,PT
 "Ardez, atlas sonore",46.77539391044114,10.201751463027998,CH
 "Arenys de Mar, atlas sonore",41.579176,2.55107,ES
 "Arezzo, AIS 544",43.4632839,11.8796336,IT
+"Argamasilla de Alba, COSER 1404",39.03599,-2.99163,ES
 "Arganil, ALPI 248",40.21847,-8.04201,PT
+"Arjona, COSER 2301",37.93159,-4.05257,ES
+"Arrabal de Portillo, COSER 4401",41.47452,-4.595,ES
 "Arrancy, ALF 174",49.415558,5.659167,FR
 "Arrifes, São Miguel",37.767,-25.7,PT
 "Arsac-en-Velay, atlas sonore",44.99,3.943,FR
@@ -73,17 +92,21 @@ Aldeia de Santa Margarida,40.064,-7.276,PT
 "Ascoli Satriano, AIS 716",41.20334178,15.56274328,IT
 "Asti, AIS 157",44.9007512,8.206425697,IT
 "Astragal, ALD 143",46.3487,12.183,IT
+"Astudillo, COSER 3402",42.19304,-4.29256,ES
 Atalaia,40.6619,-7.0312,PT
 "Atouguia da Baleia, ALPI 258",39.32495,-9.31744,PT
 "Attigny, ALF 48",48.06472,6.036389,FR
 "Aubigny-Les Clouzeaux, atlas sonore",46.628723,-1.510208,FR
 "Augy, ALF 241",49.333332,3.516667,FR
 "Augé, atlas sonore",46.4333,-0.2833,FR
+"Aulago, COSER 0403",37.1605,-2.62588,ES
+"Ausejo, COSER 2501",42.35247,-2.13523,ES
 "Ausonia, AIS 710",41.35702461,13.7507436,IT
 "Avetrana, AIS 738",40.35073174,17.72664894,IT
 Avis,39.054,-7.892,PT
 "Avoine, ALF 336",48.666668,-0.1,FR
 "Azérables, atlas sonore",46.35,1.4833,FR
+"Bacares, COSER 0404",37.24702,-2.48293,ES
 "Badalucco, atlas sonore",43.91846239292489,7.845477118607955,IT
 "Bagnes, atlas sonore",46.070217035680194,7.225142119272142,CH
 "Bagnolo San Vito, AIS 289",45.07259111,10.87038069,IT
@@ -103,6 +126,7 @@ Baião,41.163,-8.035,PT
 "Barneville-Carteret, atlas sonore",49.37817,-1.785728,FR
 Barrancos,38.134,-6.976,PT
 "Barrancos, ALPI 281",38.15459,-7.07115,PT
+"Barrax, COSER 0204",39.0437,-2.21347,ES
 "Bassano I, ALD 182",45.76573,11.72728,IT
 "Bassano II, ALD 183",45.76573,11.72728,IT
 "Bastogne, ALF 184",50.000507,5.71528,FR
@@ -118,15 +142,20 @@ Beja,38.015,-7.863,PT
 "Bellengreville, ALF 268",49.907993,1.218246,FR
 "Bellino, atlas sonore",44.57225,6.9746,IT
 "Belmonte, ALPI 249",40.35009,-7.34084,PT
+"Belmonte, COSER 1603",39.58092,-2.70138,ES
 "Belpoggio, AIS 378",45.33595065,13.82786052,IT
 "Belpoggio, AIS 398",44.96116584,13.85283703,IT
 "Belvedere Marittimo, atlas sonore",39.64947,15.86426,IT
 "Belver de Gavião, ALPI 267",39.52124,-7.92817,PT
 "Benestare, AIS 794",38.18245034,16.13466134,IT
 Benfica,38.751,-9.203,PT
+"Benijófar, COSER 0302",38.08134,-0.74477,ES
+"Beratón, COSER 3924",41.71885,-1.81891,ES
 "Bereguardo, AIS 273",45.25816268,9.027922316,IT
 "Berga, atlas sonore",42.101139,1.843537,ES
 "Bergamo, AIS 246",45.69826419,9.677269797,IT
+"Berganzo, COSER 0102",42.64991,-2.78185,ES
+"Berlanga, COSER 0709",38.28353,-5.86967,ES
 "Bernex, ALF 936",46.36075,6.67543,FR
 "Bertrix, atlas sonore",49.854645,5.253239,BE
 "Besse, atlas sonore",45.071264,6.167623,FR
@@ -163,34 +192,41 @@ Bragança,41.807,-6.759,PT
 "Brion, ALF 926",46.171391,5.553761,FR
 "Brisighella, AIS 476",44.22180692,11.76904568,IT
 "Brito, ALPI 209",41.45604,-8.36247,PT
+"Bronchales, COSER 4108",40.52853,-1.55935,ES
 "Bronte, AIS 837",37.78834975,14.83066057,IT
 "Brugelette, atlas sonore",50.59911,3.853957,BE
 "Bruxelles, atlas sonore",50.841954,4.351724,BE
 "Bueu, ALPI 134",42.32723,-8.803,ES
 "Bueu, atlas sonore",42.325676,-8.786253,ES
+"Burgohondo, COSER 0604",40.38784,-4.78088,ES
 "Busmente, ALPI 304",43.4259,-6.69433,ES
 "Bussy, ALF 253",49.624916,2.981376,FR
 "Bustantegua, ALPI 408",43.21475,-3.75645,ES
 "Bué, ALF 103",47.310657,2.793472,FR
 "Bélis, atlas sonore",44.0667,-0.45,FR
 Cabanas de Tavira,37.134,-7.6,PT
+"Cabra del Santo Cristo, COSER 2303",37.69564,-3.22911,ES
 "Calascibetta, AIS 845",37.58952239,14.27052079,IT
+"Caleruela, COSER 4206",39.86875,-5.25762,ES
 "Calmont, ALF 735",44.249134,2.513123,FR
 "Calzada de los Molinos, ALPI 415",42.31839,-4.65879,ES
 "Calzada del Coto, ALPI 336",42.38015,-5.07488,ES
 "Camaiore, AIS 520",43.94214026,10.2969083,IT
 "Campanario, ALPI 370",38.86956,-5.6391,ES
 "Campertogno, atlas sonore",45.79813,8.03237,IT
+"Campo Lugar, COSER 1023",39.16761,-5.75336,ES
 "Campo Maior, ALPI 271",39.01774,-7.06497,PT
 "Campo San Martino, AIS 364",45.5473124,11.8096515,IT
 "Campo de Peñaranda, ALPI 351",40.98491,-5.25799,ES
 "Campo, AIS 50",46.28333,8.48334,IT
 "Campomolle, atlas sonore",45.84636,13.04052,IT
 "Campori (Castiglione), AIS 511",44.1383555,10.41963899,IT
+"Campos del Río, COSER 3104",38.06205,-1.36849,ES
 "Canal S. Bovo, ALD 109",46.15498,11.73301,IT
 "Canepina, atlas sonore",42.38219420261945,12.233332471026952,IT
 "Canicattì, atlas sonore",37.35817,13.85066,IT
 "Canosa di Puglia, AIS 717",41.2224319,16.0660707,IT
+"Canredondo, COSER 1902",40.80819,-2.51771,ES
 "Capanne di Marcarolo di Bosio, atlas sonore",44.5511,8.77325,IT
 "Capestrano, AIS 637",42.2674591,13.76774823,IT
 "Capo d'Orlando, atlas sonore",38.15852,14.74269,IT
@@ -198,6 +234,8 @@ Cabanas de Tavira,37.134,-7.6,PT
 "Caraman, atlas sonore",43.5311,1.7583,FR
 "Carballo, ALPI 107",43.21677,-8.6919,ES
 "Cardaño de Abajo, ALPI 412",42.92102,-4.76404,ES
+"Cardenete, COSER 1607",39.80778,-1.70244,ES
+"Cardeña, COSER 1505",38.27128,-4.36118,ES
 "Caromb, atlas sonore",44.1167,5.1,FR
 "Carovigno, AIS 729",40.70225221,17.6615783,IT
 "Carpaneto, AIS 412",44.91372135,9.788065631,IT
@@ -205,6 +243,9 @@ Carragosa,41.866,-6.8,PT
 "Carrazedo de Montenegro, ALPI 218",41.56691,-7.42438,PT
 "Cartaxo, ALPI 263",39.16022,-8.78741,PT
 "Casamazzagno, ALD 130",46.58979,12.51186,IT
+"Casariche, COSER 3801",37.3037,-4.75817,ES
+"Casas de Sotos, COSER 4308",39.33333,-1.06667,ES
+"Casasola de Arión, COSER 4403",41.58348,-5.24948,ES
 "Casnigo, atlas sonore",45.81424223008762,9.867249041853626,IT
 "Castagneto Carducci, AIS 550",43.15972939,10.61171251,IT
 "Castelfranco, ALD 186",45.67169,11.92824,IT
@@ -221,6 +262,7 @@ Castelo de Vide,39.416,-7.457,PT
 "Castiglione del Lago, atlas sonore",43.12645,12.04784,IT
 "Castillon, ALF 790",42.92101,1.03168,FR
 "Castions di Strada, atlas sonore",45.89551,13.192,IT
+"Castrillo de Valdelomar, COSER 1205",42.79616,-4.12524,ES
 Castro de Avelãs,41.799,-6.806,PT
 "Castrobarto, ALPI 419",43.04092,-3.38739,ES
 "Castroquilame, ALPI 333",42.423,-6.74348,ES
@@ -233,8 +275,10 @@ Castro de Avelãs,41.799,-6.806,PT
 "Cavarzere, AIS 385",45.13054417,12.08062107,IT
 "Cavolano, ASLEF 139a",45.95405,12.50896,IT
 "Cazzago di Pianiga, atlas sonore",45.4386,12.07772,IT
+"Cañete de las Torres, COSER 1517",37.85801,-4.33036,ES
 "Ceaux-en-Loudun, atlas sonore",47.025,0.24,FR
 "Ceclavín, ALPI 364",39.83254,-6.7322,ES
+"Celada de la Torre, COSER 0913",42.42979,-3.63819,ES
 "Celle di San Vito, atlas sonore",41.326147,15.181069,IT
 "Cencenighe, AIS 325",46.344,11.9744,IT
 "Cencenighe, ALD 141",46.3538,11.966,IT
@@ -244,6 +288,7 @@ Castro de Avelãs,41.799,-6.806,PT
 "Cerdedo, ALPI 133",42.53339,-8.38929,ES
 "Cerea, AIS 381",45.1931241,11.210085,IT
 "Ceresetto, ASLEF 100a",46.10194,13.1533,IT
+"Cerezo de Abajo, COSER 3703",41.21695,-3.57747,ES
 "Ceriana, atlas sonore",43.88143354196962,7.774385381572099,IT
 "Cerveteri, AIS 640",41.99670043,12.09739987,IT
 "Cesenatico, AIS 479",44.20084699,12.4052023,IT
@@ -255,10 +300,12 @@ Castro de Avelãs,41.799,-6.806,PT
 "Chassy, ALF 907",46.587418,4.11541,FR
 "Chaux-lès-Passavant, atlas sonore",47.236667,6.359167,FR
 Chaves,41.74,-7.469,PT
+"Chercos, COSER 0408",37.26296,-2.26719,ES
 "Cherves, atlas sonore",46.7167,0.0167,FR
 "Chiavaretto (Subbiano), AIS 545",43.57255676,11.8675678,IT
 "Chieri, atlas sonore",45.00889,7.82756,IT
 "Chiusdino, AIS 551",43.15429246,11.08734703,IT
+"Chucena, COSER 2106",37.35826,-6.39004,ES
 "Châble, ALF 977",46.08014,7.21048,FR
 "Châtain, atlas sonore",46.07212344388411,0.4327774445285095,FR
 "Châteaufort, ALF 877",44.266666,6.016667,FR
@@ -266,6 +313,8 @@ Chaves,41.74,-7.469,PT
 "Châtelet, atlas sonore",50.404871,4.522536,BE
 "Châtenois, ALF 140",48.299999,5.833333,FR
 "Châtillon-St-Vincent, ALF 986",45.74902,7.64297,FR
+"Cifuentes de Rueda, COSER 2606",42.60575,-5.25916,ES
+"Cigales, COSER 4407",41.77631,-4.71526,ES
 "Cimalavilla, ALPI 317",43.3,-5.71667,ES
 "Cimiano, ALPI 322",43.32474,-4.5752,ES
 "Civaux, atlas sonore",46.4431983432413,0.6652840829326081,FR
@@ -292,16 +341,21 @@ Chaves,41.74,-7.469,PT
 "Como, AIS 242",45.8080597,9.085176496,IT
 "Comps, ALP 122",43.70913,6.50991,FR
 "Concordia, AIS 415",44.9138663,10.9858856,IT
+"Condemios de Abajo, COSER 1905",41.21146,-3.10252,ES
 "Condéon, atlas sonore",45.4,-0.1333,FR
 "Conidoni (Briatico), AIS 780",38.7043667,16.0368326,IT
+"Conil de la Frontera, COSER 1104",36.28257,-6.08746,ES
 "Conlela, ALPI 238",40.78515,-8.25096,PT
+"Constantina, COSER 3814",37.84958,-5.60296,ES
 "Corcubión, ALPI 108",42.9278,-9.19733,ES
 "Corigliano d'Otranto, AIS 748",40.16116325,18.25659995,IT
 "Corneliano d'Alba, AIS 165",44.7359583,7.958443203,IT
 "Corsano, atlas sonore",39.88273,18.38607,IT
+"Cortelazor, COSER 2107",37.94306,-6.61572,ES
 "Cortona, AIS 554",43.27506332,11.98511958,IT
 "Coruche, ALPI 265",38.93712,-8.50104,PT
 "Cospeito, ALPI 119",43.21331,-7.52422,ES
+"Cotanes del Monte, COSER 4602",41.81246,-5.31007,ES
 "Courcelles, atlas sonore",50.463465,4.375191,BE
 "Courtavon, atlas sonore",47.46093,7.20691,FR
 "Courçon, atlas sonore",46.24352248141799,-0.8139063913783128,FR
@@ -315,6 +369,9 @@ Chaves,41.74,-7.469,PT
 "Crozant, atlas sonore",46.391346,1.621337,FR
 "Crécy-en-Ponthieu, atlas sonore",50.252053,1.882016,FR
 "Cuantas, ALPI 323",43.03322,-6.8742,ES
+"Cubel, COSER 4707",41.09864,-1.62142,ES
+"Cubilla, COSER 3905",41.73474,-2.94077,ES
+"Cubillejo del Sitio, COSER 1907",40.89079,-1.80385,ES
 "Cubo de Benavente, ALPI 339",42.13052,-6.15836,ES
 "Cuneo, AIS 173",44.3844766,7.542671106,IT
 "Cuntis, ALPI 130",42.62869,-8.55599,ES
@@ -339,20 +396,30 @@ Chaves,41.74,-7.469,PT
 "Dompierre, ALF 347",48.616669,-0.55,FR
 "Dompierre-les-Églises, atlas sonore",46.226,1.254,FR
 "Dozza, AIS 467",44.35876757,11.62574022,IT
+"Doña Inés, COSER 3106",37.61909,-1.7023,ES
 "Droue, ALF 219",48.601059,1.702615,FR
 "Drouville, atlas sonore",48.6667,6.4,FR
 "Duas Igrejas, ALPI 225",41.4817,-6.34263,PT
 "Durbuy, atlas sonore",50.363929,5.491151,BE
+"El Barco de Ávila, COSER 0607",40.3571,-5.52365,ES
+"El Mojón, COSER 0306",37.85,-0.76667,ES
 "El Payo, ALPI 358",40.28681,-6.72701,ES
 "El Pego, ALPI 348",41.334,-5.46711,ES
+"El Álamo, COSER 2917",40.23066,-3.99447,ES
+"Elburgo, COSER 0103",42.86505,-2.5472,ES
 "Eljas, ALPI 362",40.22148,-6.83367,ES
 "Ellezelles, atlas sonore",50.733789,3.680538,BE
+"Embid de Ariza, COSER 4709",41.38439,-1.95363,ES
 "Ems-Domat, AIS 5",46.83333,9.45,IT
+"Enguera, COSER 4310",38.98558,-0.84804,ES
 "Entrimo, ALPI 150",41.94281,-8.13322,ES
 "Esneux, atlas sonore",50.533661,5.565485,BE
+"Espejo, COSER 1507",37.67341,-4.54914,ES
+"Espera, COSER 1107",36.87267,-5.79435,ES
 "Espinama, ALPI 404",43.1279,-4.7864,ES
 "Espite, ALPI 259",39.76602,-8.63734,PT
 "Etivaz, ALF 969",46.42344,7.14655,FR
+"Etxauri, COSER 3209",42.79701,-1.79854,ES
 "Exilles, atlas sonore",45.11788,6.92378,IT
 "Faeto, AIS 715",41.3233969,15.16268602,IT
 "Fafe, ALPI 210",41.44698,-8.17333,PT
@@ -375,6 +442,7 @@ Chaves,41.74,-7.469,PT
 "Flumet, atlas sonore",45.819325,6.515707,FR
 "Foix, atlas sonore",42.9664,1.6078,FR
 "Folledo, ALPI 329",42.89657,-5.72279,ES
+"Fonelas, COSER 1815",37.41695,-3.16061,ES
 "Fontan, ALF 990",44.00272,7.55413,FR
 "Fontcouverte, ALJA 60",45.24683,6.30198,FR
 "Fontenais, atlas sonore",47.40337319554314,7.08007580480721,CH
@@ -388,15 +456,19 @@ Chaves,41.74,-7.469,PT
 "Fratta Polesine, AIS 393",45.028773,11.63609628,IT
 "Freal, ALPI 302",43.54568,-6.68102,ES
 "Fromelennes, atlas sonore",50.121643,4.858691,FR
+"Fuenlabrada de los Montes, COSER 0702",39.12211,-4.89463,ES
 "Fuente del Maestre, ALPI 372",38.55433,-6.4539,ES
+"Fuente del Pino, COSER 3107",38.54215,-1.2916,ES
 "Fuenteguinaldo, ALPI 357",40.42017,-6.67417,ES
+"Fuentes Claras, COSER 4117",40.86426,-1.32551,ES
 "Fully, atlas sonore",46.139531150037826,7.119714613720245,CH
 "Fuseta, ALPI 292",37.04892,-7.74599,PT
 "Fusignano, AIS 458",44.46693003,11.96395563,IT
 "Galliate, AIS 139",45.4858725,8.715163,IT
 "Gallipoli, atlas sonore",40.05586,17.99251,IT
-"Gallo, AIS 712",41.4655,14.2259,IT
+"Gallo, AIS 712",41.46483522,14.22397841,IT
 "Gap, atlas sonore",44.559444,6.078611,FR
+"Garde, COSER 3211",42.78023,-0.8896,ES
 "Garessio, atlas sonore",44.20764502721476,8.016293841893603,IT
 "Gavi Ligure, AIS 169",44.6880915,8.803747201,IT
 "Gavorrano, AIS 571",42.92506814,10.90781649,IT
@@ -411,11 +483,13 @@ Chaves,41.74,-7.469,PT
 "Ghorio (Roghudi), AIS 792",38.0555651,15.9255599,IT
 "Giaglione, ALJA 84",45.14151,7.01524,FR
 "Giarratana, AIS 896",37.0485436,14.7933956,IT
+"Gil Márquez, COSER 2114",37.84915,-6.84583,ES
 "Gimat, atlas sonore",43.85,0.9333,FR
 "Gioia Tauro, atlas sonore",38.42623,15.89887,IT
 "Giry, atlas sonore",47.2166667,3.366667,FR
 "Godiasco, AIS 290",44.89593274,9.056368245,IT
 "Gondar, ALPI 215",41.25243,-8.02125,PT
+"Gordexola, COSER 4506",43.18333,-3.06667,ES
 "Gournay-Loizé, atlas sonore",46.162459,-0.056631,FR
 "Gouvy (Sterpigny), atlas sonore",50.183914,5.882048,BE
 "Gradisca di Sedegliano, atlas sonore",46.0017,12.96445,IT
@@ -445,12 +519,18 @@ Hermisende,41.969,-6.896,ES
 "Hermisende, ALPI 341",41.9831,-6.91311,ES
 "Hernansancho, ALPI 449",40.85967,-4.72938,ES
 "Hersin-Coupigny, atlas sonore",50.449005779718554,2.6502027869431823,FR
+"Higueruela, COSER 0211",38.96084,-1.40114,ES
 "Hinojosa del Duero, ALPI 352",40.99757,-6.79665,ES
+"Hita, COSER 1924",40.84792,-3.02675,ES
 "Hontomín, ALPI 422",42.57154,-3.63802,ES
+"Horcajo de Santiago, COSER 1615",39.84245,-3.02066,ES
 "Hornachos, ALPI 373",38.558,-6.06463,ES
 "Houffalize, atlas sonore",50.133474,5.793944,BE
 "Houyet, atlas sonore",50.184209,5.010579,BE
+"Humada, COSER 0922",42.65547,-4.08366,ES
+"Humanes de Madrid, COSER 2907",40.24896,-3.82236,ES
 "Humes, ALF 28",47.904106,5.30092,FR
+"Huércanos, COSER 2506",42.43204,-2.66753,ES
 "Igney, ALF 180",48.633052,6.81062,FR
 "Illonse, ALP 82",44.03153,7.10089,FR
 "Incisa, AIS 534",43.65501879,11.44925506,IT
@@ -460,30 +540,38 @@ Hermisende,41.969,-6.896,ES
 "Istrana, AIS 365",45.67855255,12.09955117,IT
 "Ittre, atlas sonore",50.645209,4.257456,BE
 "Jalhay, atlas sonore",50.556976,5.966221,BE
+"Jarandilla de la Vera, COSER 1012",40.09347,-5.62446,ES
 "Jarandilla, ALPI 363",40.12915,-5.66079,ES
 "Javron, ALF 338",48.416588,-0.335024,FR
 "Jemeppe, atlas sonore",50.46362,4.671731,BE
 "Jodoigne, atlas sonore",50.723755,4.866612,BE
 "Jouillat, atlas sonore",46.257633,1.934887,FR
+"Jubrique, COSER 3009",36.56849,-5.21867,ES
 "Junqueira, Vimioso",41.48,-6.6433,PT
 Juromenha,38.74,-7.24,PT
+"Jérica, COSER 1307",39.89985,-0.58597,ES
 "L'Aínsa, atlas sonore",42.415038,0.139517,ES
 "L'Isle-sur-le-Doubs, atlas sonore",47.4486,6.5869,FR
 "L'Épine, atlas sonore",46.9833,-2.2667,FR
 "L'Île de Serk, ALF 398",49.430737,-2.360516,FR
+"La Atalaya, COSER 3002",37.18107,-4.40953,ES
 "La Bazoche-Gouet, atlas sonore",48.140383411444354,0.9789544171341416,FR
 "La Brigue, atlas sonore",44.062878,7.615865,FR
 "La Bruyère, atlas sonore",47.8333,6.4833,FR
+"La Calahorra, COSER 1823",37.18333,-3.06667,ES
 "La Celle-Dunoise, atlas sonore",46.31007,1.770392,FR
 "La Chaize-le-Vicomte, atlas sonore",46.672778,-1.291111,FR
 "La Châtre-Langlin, atlas sonore",46.409497,1.389471,FR
 "La Costana, ALPI 410",43.0162,-4.00105,ES
 "La Croix-de-Bléré, ALF 406",47.333332,0.983333,FR
+"La Garrovilla, COSER 0716",38.91961,-6.47747,ES
 "La Hague, atlas sonore",49.712234,-1.931414,FR
 "La Horcajada, ALPI 451",40.43674,-5.46615,ES
+"La Horra, COSER 0924",41.74139,-3.8756,ES
 "La Loupe, atlas sonore",48.47474093211542,1.0192812827712627,FR
 "La Louvière, atlas sonore",50.475186,4.185178,BE
 "La Mata, ALPI 310",43.38333,-6.05,ES
+"La Nava de Ricomalillo, COSER 4214",39.64961,-4.99113,ES
 "La Pli, ALD 81",46.63775,12.03398,IT
 "La Rivière, ALF 31",46.8675,6.214444,FR
 "La Roche-en-Ardenne, atlas sonore",50.181335,5.576409,BE
@@ -520,10 +608,13 @@ Lagos,37.102,-8.674,PT
 "Le Rivier d'A., ALJA 80",44.73165,5.30018,FR
 "Le Rœulx, atlas sonore",50.488819,4.154627,BE
 "Le Val-d'Ajol, atlas sonore",47.9258,6.4836,FR
+"Ledantes, COSER 1212",43.07003,-4.69157,ES
+"Ledaña, COSER 1639",39.35608,-1.71254,ES
 "Lemuy, atlas sonore",46.8958,5.9764,FR
 "Lens, ALF 979",46.266766,7.433281,FR
 "Leonessa, AIS 615",42.6048664,12.9410352,IT
 "Les Étilleux, atlas sonore",48.2329231366377,0.8217948748449386,FR
+"Leza, COSER 0106",42.56622,-2.6332,ES
 "Lezay, atlas sonore",46.2667,-0.0084,FR
 "Libin, atlas sonore",49.981507,5.256905,BE
 "Libramont-Chevigny, atlas sonore",49.918495,5.374618,BE
@@ -537,32 +628,44 @@ Ligares,41.088,-6.968,PT
 "Limone, AIS 248",45.82239789,10.7966037,FR
 "Linares de Riofrio, ALPI 356",40.58386,-5.91713,ES
 "Lipari, atlas sonore",38.49366,14.9272,IT
+"Liétor, COSER 0214",38.51133,-1.94306,ES
 "Llantones, ALPI 313",43.4746,-5.68771,ES
 "Lleida, atlas sonore",41.617582,0.621431,ES
 "Llucmajor, atlas sonore",39.483518,2.897426,ES
+"Lo Ferro, COSER 3109",37.79891,-0.99392,ES
 Lobios,41.902,-8.086,ES
 "Loiano, AIS 466",44.2719327,11.31755319,IT
 "Longueville, ALF 210",48.515285,3.246602,FR
 "Lorenzago, ALD 132",46.47945,12.45996,IT
+"Lorenzana, COSER 2614",42.66877,-5.633,ES
 "Loreto (Gubbio), AIS 556",43.35131676,12.5753144,IT
 "Loreto, AIS 556",43.3554,12.5734,IT
 "Los Carriles, ALPI 321",43.414,-4.92958,ES
+"Los Navalmorales, COSER 4218",39.72526,-4.64227,ES
+"Los Pascuales, COSER 2314",38.35293,-2.73956,ES
+"Los Tablones, COSER 1834",36.8843,-3.39912,ES
 "Losacio de Alba, ALPI 346",41.7189,-6.03816,ES
 "Lousame, atlas sonore",42.771743,-8.846807,ES
+"Lucainena de las Torres, COSER 0418",37.04937,-2.14245,ES
 "Lucera, AIS 707",41.50548059,15.33852821,IT
 "Lucillo, ALPI 334",42.39212,-6.37314,ES
+"Lucillo, COSER 2644",42.39212,-6.37314,ES
 "Ludiano, atlas sonore",46.41901,8.970795,CH
 "Ludária, ASLEF 10a",46.55213,12.8519,IT
 "Lumbrein, atlas sonore",46.68389,9.136701,CH
 "Lumezzane-Sant'Apollonio, AIS 258",45.6488,10.2659,IT
+"Luzuriaga, COSER 0107",42.8854,-2.39365,ES
 "Léglise, atlas sonore",49.799834,5.539229,BE
 "Maceda, ALPI 144",42.25449,-7.59617,ES
 Macedo de Cavaleiros,41.538,-6.961,PT
 "Madrid, atlas sonore",40.412326,-3.711344,ES
+"Madrigal de las Altas Torres, COSER 0609",41.10574,-5.0194,ES
 "Madroñera, ALPI 367",39.45911,-5.73904,ES
+"Magaz de Cepeda, COSER 2645",42.56284,-6.10614,ES
 "Magnac-Laval, atlas sonore",46.214937758777076,1.1654005795193745,FR
 "Mahide, ALPI 343",41.89298,-6.35559,ES
 "Maillane, atlas sonore",43.833,4.7833,FR
+"Malagón, COSER 1414",39.21392,-4.00053,ES
 "Malicorne-sur-Sarthe, atlas sonore",47.8167,-0.0833,FR
 "Malmedy, ALF 191",50.433334,5.916667,FR
 "Malmedy, atlas sonore",50.424996,6.029721,BE
@@ -570,6 +673,7 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Mangone, AIS 761",39.2019002,16.33330304,IT
 "Mantova, AIS 288",45.15641671,10.79137455,IT
 "Mantova, atlas sonore",45.158215,10.791359,IT
+"Manzanares el Real, COSER 2910",40.74064,-3.90053,ES
 "Manzanedo, ALPI 418",42.89887,-3.69177,ES
 "Marche-en-Famenne, atlas sonore",50.226763,5.343352,BE
 "Marchin, atlas sonore",50.479241,5.226198,BE
@@ -584,6 +688,7 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Marseille, atlas sonore",43.2964,5.37,FR
 "Martigny, ALF 179",49.866669,4.133333,FR
 "Martinengo, AIS 254",45.56669645,9.758092497,IT
+"Mas de los Mudos, COSER 4301",40.13961,-1.31516,ES
 "Mascalucia, AIS 859",37.58412249,15.0382076,IT
 "Matela, Vimioso",41.51,-6.63,PT
 "Matera, AIS 736",40.666379,16.6043199,IT
@@ -593,6 +698,7 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Maurrin, atlas sonore",43.82431578565594,-0.3726374767764724,FR
 "Mayet, atlas sonore",47.76028,0.273385,FR
 "Meaño, ALPI 132",42.46286,-8.79586,ES
+"Mediana de Voltoya, COSER 0610",40.70942,-4.55666,ES
 "Meilly-sur-Rouvres, atlas sonore",47.206,4.562,FR
 "Meixente, ALPI 123",42.78333,-7.46667,ES
 "Meldola, AIS 478",44.12703339,12.06077824,IT
@@ -600,12 +706,15 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Melissa, AIS 765",39.31753645,17.0421324,IT
 "Melle, atlas sonore",46.223646,-0.139882,FR
 "Mellé, ALF 359",48.489,-1.188,FR
+"Membrilla, COSER 1415",38.90309,-3.32848,ES
+"Menagarai, COSER 0109",43.09697,-3.07068,ES
 "Mendiga, ALPI 257",39.49797,-8.8498,PT
 "Menton, atlas sonore",43.779912,7.507997,FR
 "Merdrignac, atlas sonore",48.19167,-2.41402,FR
 "Merlano (Savigno), AIS 455",44.38999764,11.07466097,IT
 "Mesagne, atlas sonore",40.55772,17.81018,IT
 "Mesocco, atlas sonore",46.394101566146524,9.229449624905866,CH
+"Mesones de Isuela, COSER 4714",41.58099,-1.53559,ES
 "Messac, ALF 453",47.824821,-1.806856,FR
 "Messey-sur-Grosne, atlas sonore",46.643,4.7447,FR
 "Meux, atlas sonore",50.551522,4.800224,BE
@@ -615,6 +724,7 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Milano, AIS 261",45.46420349,9.189982003,IT
 "Minerbio, AIS 446",44.63213233,11.50751821,IT
 "Mirabel-et-Blacons, atlas sonore",44.708602,5.106318,FR
+"Miranda de Arga, COSER 3222",42.48425,-1.83125,ES
 "Miranda do Douro, atlas sonore",41.495349,-6.274104,PT
 "Miño, ALPI 102",43.35152,-8.1767,ES
 "Modica, atlas sonore",36.84884,14.75082,IT
@@ -653,25 +763,38 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Montù Beccaria, AIS 282",45.03790164,9.313268876,IT
 "Monza, AIS 252",45.5845001,9.274448499,IT
 "Monêtier-les-Bains, ALF 971",44.97625,6.50784,FR
+"Moraleja de Cuéllar, COSER 3706",41.41217,-4.19551,ES
+"Moraleja, COSER 1014",40.01622,-6.6977,ES
+"Morcuera, COSER 3911",41.54814,-3.2284,ES
 "Morrone del Sannio, AIS 668",41.7099307,14.7835395,IT
 "Mortroux, atlas sonore",46.396909,1.913987,FR
+"Morón de la Frontera, COSER 3818",37.10375,-5.40797,ES
 "Moura, ALPI 282",38.1401,-7.44856,PT
 "Muras, ALPI 115",43.50338,-7.68758,ES
 "Muros, ALPI 112.1",42.77537,-9.05934,ES
+"Murua, COSER 0110",42.97552,-2.73585,ES
 "Mussidan, atlas sonore",45.03496800982276,0.36562271737682966,FR
+"Muñeca, COSER 3412",42.79221,-4.80198,ES
+"Muñico, COSER 0613",40.71326,-5.03538,ES
+"Muñoveros, COSER 3707",41.18329,-3.94852,ES
 "Málaga, atlas sonore",36.721491,-4.425216,ES
+"Mélida, COSER 3228",42.35346,-1.53089,ES
 "Móggio, ASLEF 20*",46.4085,13.1982,IT
 "Müstair, atlas sonore",46.625,10.44,CH
 "Namur, atlas sonore",50.466354,4.865196,BE
 "Nant, ALF 748",44.016666,3.3,FR
 "Napoli, AIS 721",40.85179585,14.26811046,IT
 "Naro, AIS 873",37.29482935,13.79512737,IT
+"Narros del Puerto, COSER 0614",40.54012,-4.99212,ES
 "Nassogne, atlas sonore",50.128745,5.341295,BE
+"Navalmoral de la Mata, COSER 1015",39.93694,-5.56202,ES
+"Navas de Jorquera, COSER 0218",39.27947,-1.72045,ES
 "Navelgas, ALPI 305",43.40505,-6.55196,ES
 "Naves, atlas sonore",46.1758,3.11,FR
 "Navia de Suarna, ALPI 122",42.9849,-6.96833,ES
 "Neau, ALF 339",48.150002,-0.466667,FR
 "Nemi, AIS 662",41.7196755,12.7167242,IT
+"Nestares, COSER 2512",42.28622,-2.60525,ES
 "Neufchâteau, atlas sonore",49.840745,5.43362,BE
 "Neuilly-en-Dun, atlas sonore",46.8,2.7833,FR
 "Nice, atlas sonore",43.7,7.25,FR
@@ -690,14 +813,19 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Novara, AIS 138",45.44693048,8.622160032,IT
 "O Bolo, ALPI 146",42.30702,-7.09897,ES
 "O Rosal, ALPI 140",41.93517,-8.83597,ES
+"Obregón, COSER 1217",43.34552,-3.86132,ES
 "Odeleite, ALPI 288",37.33086,-7.53671,PT
 "Oleiros, ALPI 253",39.91893,-7.9137,PT
 "Olivone, atlas sonore",46.529159857009354,8.94287670571942,CH
+"Olmos de Ojeda, COSER 3414",42.73359,-4.46637,ES
+"Olías del Rey, COSER 4225",39.95242,-3.98408,ES
 "Omañón, ALPI 327",42.80537,-6.09807,ES
 "Omignano, AIS 740",40.24887401,15.08782867,IT
+"Onsares, COSER 2322",38.45723,-2.60681,ES
 "Opi, atlas sonore",41.779617,13.829974,IT
 "Ordes, ALPI 110",43.08797,-8.39737,ES
 "Ordona, atlas sonore",41.31442,15.62664,IT
+"Orellana de la Sierra, COSER 0723",39.0189,-5.50519,ES
 "Oriolo, AIS 745",40.05183807,16.44842497,IT
 "Orthez, atlas sonore",43.493012,-0.780029,FR
 "Orvieto, AIS 583",42.7185068,12.1107446,IT
@@ -713,8 +841,10 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Paderne, ALPI 200",42.08476,-8.27494,PT
 "Padornelo, ALPI 340",42.03301,-6.83612,ES
 "Pailharès, atlas sonore",45.077764,4.566552,FR
+"Palacios Blancos, COSER 3111",38.0985,-1.25256,ES
 "Palagiano, AIS 737",40.57908847,17.03591051,IT
 "Palas de Rei, ALPI 121",42.86918,-7.90138,ES
+"Palencia de Negrilla, COSER 3610",41.1081,-5.61685,ES
 "Palermo, AIS 803",38.11569049,13.36150718,IT
 "Paliseul, atlas sonore",49.903694,5.135206,BE
 "Palma, atlas sonore",37.19293,13.76195,IT
@@ -733,8 +863,14 @@ Parada do Monte,42.044,-8.266,PT
 "Pavie, atlas sonore",43.6167,0.6,FR
 "Pedrafita do Cebreiro, ALPI 124",42.69472,-7.08248,ES
 "Pedrajas de San Esteban, ALPI 438",41.36117,-4.58811,ES
+"Pedralba, COSER 4318",39.59469,-0.7205,ES
+"Pedruzo, COSER 0934",42.71435,-2.6932,ES
+"Pegalajar, COSER 2318",37.7248,-3.61274,ES
+"Pejanda, COSER 1234",43.09226,-4.43257,ES
 "Pejo, AIS 320",46.354,10.6931,IT
 "Penìa, AIS 313",46.4768,11.7725,IT
+"Peralejos de Abajo, COSER 3611",41.01047,-6.36005,ES
+"Perales de Alfambra, COSER 4128",40.63383,-1.00181,ES
 "Peramola, atlas sonore",42.062363,1.273256,ES
 "Peredo, ALPI 226",41.42799,-6.85393,PT
 "Perugia, AIS 565",43.11071672,12.39082763,IT
@@ -778,7 +914,10 @@ Pont de Suert,42.40815,0.74171,ES
 "Ponts, ALF 368",48.702,-1.345868,FR
 Portalegre,39.294,-7.431,PT
 "Porto Santo Stefano, AIS 590",42.43749409,11.11495158,IT
+"Portugalete, COSER 4512",43.31696,-3.02364,ES
+"Porzuna, COSER 1417",39.1914,-4.22107,ES
 "Poschiavo, atlas sonore",46.325070609636825,10.053667304950869,CH
+"Povedilla, COSER 0222",38.71007,-2.62143,ES
 "Poviglio, AIS 424",44.8427519,10.54106831,IT
 "Povos, ALPI 273",38.97271,-8.98321,PT
 "Prads, ALP 64",44.21348,6.45999,FR
@@ -791,6 +930,11 @@ Portalegre,39.294,-7.431,PT
 "Prissé, ALF 512",46.150002,-0.5,FR
 "Prunetta (Piteglio), AIS 513",44.00725522,10.80441528,IT
 "Préaux, atlas sonore",45.14158,4.663243,FR
+"Puebla de Arenoso, COSER 1310",40.10569,-0.57173,ES
+"Puebla de Don Fadrique, COSER 1832",37.94391,-2.41046,ES
+"Puebla de Yeltes, COSER 3614",40.6142,-6.18589,ES
+"Puerto Real, COSER 1113",36.53221,-6.14715,ES
+"Pulgar, COSER 4227",39.67708,-4.15859,ES
 "Puntraschigna, atlas sonore",46.49403690002621,9.903015460067273,CH
 "Puygouzon, atlas sonore",43.896826,2.177496,FR
 "Puyméras, atlas sonore",44.27061998012863,5.129430132510197,FR
@@ -798,6 +942,8 @@ Portalegre,39.294,-7.431,PT
 "Pío, ALPI 332",43.124,-5.04897,ES
 "Quincampoix, ALF 257",49.746326,1.770502,FR
 "Quinta Nova, ALPI 230",40.80012,-7.05643,PT
+"Quintana de los Prados, COSER 0939",43.07585,-3.51502,ES
+"Quintanarraya, COSER 0962",41.78702,-3.33855,ES
 "Rabius, atlas sonore",46.733957,8.960634,CH
 "Radda in Chianti, AIS 543",43.48510618,11.37113238,IT
 "Ragusa, atlas sonore",36.92693,14.72551,IT
@@ -817,6 +963,7 @@ Portalegre,39.294,-7.431,PT
 "Rio Maior, ALPI 262",39.33492,-8.93598,PT
 Rio de Onor,41.941,-6.615,PT
 "Rio de Onor, ALPI 221",41.94091,-6.61531,PT
+"Riogordo, COSER 3023",36.9213,-4.28597,ES
 "Ripa Teatina, atlas sonore",42.35627,14.23101,IT
 "Ripacandida, AIS 726",40.91203776,15.72127862,IT
 "Ripoll, atlas sonore",42.199768,2.190281,ES
@@ -846,6 +993,7 @@ Rio de Onor,41.941,-6.615,PT
 "Rusio, atlas sonore",42.36208529041593,9.26032961183451,FR
 "Ruvo di Puglia, AIS 718",41.11729406,16.48371108,IT
 "Ruvo di Puglia, atlas sonore",41.11729,16.48373,IT
+"Rábano, COSER 4417",41.53408,-4.05187,ES
 "S. Bernardo di Rabbi, ALD 53",46.40124,10.84532,IT
 "S. Ciascian, ALD 91",46.57007,11.93606,IT
 "S. Donà di Piave, ALD 191",45.63318,12.56543,IT
@@ -882,7 +1030,7 @@ Rio de Onor,41.941,-6.615,PT
 "Saint-Martin-de-Ribérac, atlas sonore",45.23004615756923,0.3586307376232796,FR
 "Saint-Maurice, ALF 968",46.217,7.0,FR
 "Saint-Maurice-des-Lions, atlas sonore",45.964883,0.702099,FR
-"Saint-Maximin, ALF 884",43.4524,5.8628,FR
+"Saint-Maximin, ALF 884",43.452473,5.863279,FR
 "Saint-Mélaine-sur-Vilaine, ALF 451",48.116669,-1.383333,FR
 "Saint-Ouen, ALF 316",47.809799,1.081787,FR
 "Saint-Peter-Port, ALF 399",49.448627,-2.553337,FR
@@ -909,9 +1057,12 @@ Rio de Onor,41.941,-6.615,PT
 "Sainte-Livrade-sur-Lot, atlas sonore",44.398428,0.588919,FR
 "Sainte-Marie, ALF 533",46.150002,-1.3,FR
 "Sainte-Sigolène, atlas sonore",45.2333,4.25,FR
+"Sajazarra, COSER 2515",42.59533,-2.94306,ES
 "Salamonde, ALPI 205",41.67922,-8.08854,PT
 "Salgueiras, ALPI 300",43.31871,-7.02478,ES
 "Saligny, ALF 448",46.805443,-1.424826,FR
+"Salinas, COSER 0310",38.51838,-0.90658,ES
+"Salorino, COSER 1026",39.48259,-6.99028,ES
 "Saludecio, AIS 499",43.8743736,12.6683909,IT
 "Salve, AIS 749",39.85894083,18.29720292,IT
 "Sambreville, atlas sonore",50.445255,4.634784,BE
@@ -923,16 +1074,21 @@ Rio de Onor,41.941,-6.615,PT
 "San Chirico Raparo, AIS 744",40.19210359,16.07680928,IT
 "San Clodio, ALPI 127",42.46611,-7.289,ES
 "San Donato, AIS 701",41.39231759,12.99969329,IT
+"San Felices de los Gallegos, COSER 3634",40.83246,-6.70024,ES
+"San Francisco de Olivenza, COSER 0726",38.68316,-7.103,ES
 "San Fratello, atlas sonore",38.01283,14.59746,IT
 "San Giovanni Rotondo, AIS 708",41.70658837,15.72917562,IT
+"San José de Malcocinado, COSER 1116",36.39688,-5.8675,ES
 "San Martín de Castañeda, ALPI 338",42.13645,-6.72187,ES
 "San Martín de Podes, ALPI 312",43.61667,-5.88333,ES
 San Martín de Trevejo,40.212,-6.795,ES
+"San Mateo de Gállego, COSER 4719",41.85779,-0.71946,ES
 "San Michele di Ganzaria, AIS 875",37.28014537,14.42669595,IT
 "San Odorico, ASLEF 112a",46.04782,12.93459,IT
 "San Pancrazio Salentino, atlas sonore",40.41853,17.84028,IT
 "San Pantaleone, AIS 791",37.99204611,15.83922559,IT
 "San Rocco, ALD 23",46.1737,10.0658,IT
+"San Román de la Cuba, COSER 3421",42.26743,-4.85112,ES
 "San Secondo, AIS 413",44.92275716,10.22865448,IT
 "San Stino di Livenza, AIS 356",45.72971581,12.68137459,IT
 "San Valentino in Abruzzo Citeriore, atlas sonore",42.234219,13.986818,IT
@@ -945,15 +1101,20 @@ San Martín de Trevejo,40.212,-6.795,ES
 "Sant'Omobono, AIS 244",45.8093,9.5373,IT
 "Sant'Oreste, AIS 633",42.23591393,12.51771221,IT
 "Santa Cecilia del Alcor, ALPI 416",41.92892,-4.65906,ES
+"Santa Colomba de Curueño, COSER 2627",42.75821,-5.40905,ES
 "Santa Comba, ALPI 109",43.0198,-8.82493,ES
 "Santa Cruz del Valle, ALPI 452",40.21518,-4.99381,ES
 "Santa Francesca (Veroli), AIS 664",41.69601798,13.41289167,IT
 "Santa Justa, ALPI 287",37.42811,-7.71808,PT
 "Santa Maria, AIS 29",46.60194,10.425,IT
 "Santa María de Oleiros, ALPI 103",43.37259,-8.33733,ES
+"Santaella, COSER 1514",37.55982,-4.84978,ES
 "Santana, ALPI 277",38.46142,-9.10318,PT
+"Santervás de la Vega, COSER 3423",42.50301,-4.83777,ES
 "Santiago del Monte, ALPI 311",43.54956,-6.02721,ES
+"Santiuste de San Juan Bautista, COSER 3712",41.16266,-4.56244,ES
 "Santo Tirso, ALPI 213",41.34257,-8.47746,PT
+"Santo Tomé, COSER 2321",38.01813,-2.99694,ES
 "Saorge, atlas sonore",43.987636,7.552259,FR
 "Saracena, AIS 752",39.77920925,16.15703749,IT
 "Sarcus, atlas sonore",49.681579,1.867276,FR
@@ -985,6 +1146,8 @@ Serpa,37.946,-7.598,PT
 "Sesto al Reghena, atlas sonore",45.848373,12.815396,IT
 "Sestola, AIS 464",44.2300851,10.770168,IT
 "Siena, AIS 552",43.3188061,11.33075312,IT
+"Sieteiglesias, COSER 2914",40.91254,-3.58583,ES
+"Silió, COSER 1228",43.14813,-4.01728,ES
 "Sinalunga, AIS 553",43.2123117,11.73649801,IT
 "Sinnai, atlas sonore",39.30288,9.19801,IT
 "Siracusa, atlas sonore",37.07547,15.28659,IT
@@ -1002,6 +1165,7 @@ Serpa,37.946,-7.598,PT
 "Solferino, AIS 278",45.37247568,10.5667522,IT
 "Sologno (Villa Minozzo), AIS 453",44.36470452,10.46580676,IT
 "Sologno, AIS 453",44.366,10.467,IT
+"Solórzano, COSER 1219",43.36109,-3.59412,ES
 "Sombreffe, atlas sonore",50.512721,4.566359,BE
 "Sonnino, AIS 682",41.4160958,13.24622439,IT
 "Sornay, atlas sonore",46.6333,5.1833,FR
@@ -1031,15 +1195,19 @@ Serpa,37.946,-7.598,PT
 "Súria, atlas sonore",41.83217,1.752414,ES
 "Tagliacozzo, AIS 645",42.06864012,13.25177802,IT
 "Talavera la Real, ALPI 369",38.85722,-6.72675,ES
+"Talaván, COSER 1020",39.68266,-6.27047,ES
 "Talencieux, atlas sonore",45.221829,4.77643,FR
 "Tamente, ALPI 204",41.81611,-8.32489,PT
+"Tarancueña, COSER 3916",41.33807,-3.05918,ES
 "Taranto, atlas sonore",40.46436,17.24703,IT
 "Tarquinia, AIS 630",42.2541846,11.7575684,IT
 "Teano, atlas sonore",41.24928,14.06824,IT
 "Teggiano, AIS 731",40.37849883,15.53942784,IT
 "Tellin, atlas sonore",50.08494305701628,5.220159128566898,BE
+"Tembleque, COSER 4230",39.67546,-3.52643,ES
 "Tempio, AIS 916",40.8984,9.1045,IT
 "Teolo, AIS 374",45.34891818,11.6724522,IT
+"Terque, COSER 0425",36.92013,-2.65134,ES
 "Tezze, ALD 117",46.0169,11.6379,IT
 "Thiers, atlas sonore",45.85,3.5667,FR
 "Thirimont, ALF 290",50.388519,6.095309,FR
@@ -1054,13 +1222,17 @@ Serpa,37.946,-7.598,PT
 "Torino, AIS 155",45.07033931,7.686863995,IT
 "Torino, atlas sonore",45.07814,7.68546,IT
 "Torre de Dona Chama, ALPI 223",41.64505,-7.13526,PT
+"Torre de Juan Abad, COSER 1424",38.58034,-3.24846,ES
 "Torrebarrio, ALPI 328",43.00615,-5.99502,ES
+"Torrecampo, COSER 1518",38.46893,-4.64566,ES
+"Torrecera, COSER 1121",36.69687,-6.13277,ES
 "Toscolano, AIS 259",45.6354,10.6094,IT
 "Toscolano, ALD 43",45.63665,10.60846,IT
 "Toulouse, atlas sonore",43.60426,1.44367,FR
 "Tournai, atlas sonore",50.607808,3.390396,BE
 "Tours, atlas sonore",47.394481,0.685712,FR
 "Tours-en-Savoie, atlas sonore",45.65,6.4333,FR
+"Tramaced, COSER 2229",41.97259,-0.30145,ES
 "Tramesaygues, ALF 698",42.81945,0.27673,FR
 Trancoso,40.783,-7.35,PT
 "Transinne, atlas sonore",50.000545,5.203543,BE
@@ -1082,21 +1254,28 @@ Trancoso,40.783,-7.35,PT
 "Tudanca, ALPI 406",43.17157,-4.36045,ES
 "Tui, ALPI 139",42.06937,-8.64095,ES
 "Tôtes, atlas sonore",49.681,1.047,FR
+"Uceda, COSER 1919",40.81983,-3.45128,ES
 "Udine, AIS 339",46.0710668,13.2345794,IT
 "Ulà Tirso, atlas sonore",40.04517,8.90199,IT
+"Urrea de Gaén, COSER 4154",41.16639,-0.48629,ES
+"Urriés, COSER 4720",42.54966,-1.09781,ES
 "Vaglio, atlas sonore",46.060965,8.957195,CH
 "Val-d'Oire-et-Gartempe, atlas sonore",46.2364,0.9056,FR
 "Valdefuentes de Sangusín, ALPI 359",40.46971,-5.82232,ES
+"Valdilecha, COSER 2915",40.29475,-3.29717,ES
 "Valdoviño, ALPI 101",43.60936,-8.11152,ES
 "Vale de Açor, ALPI 268",39.24274,-7.91144,PT
 "Valencia de Mombuey, ALPI 376",38.2478,-7.10416,ES
+"Valencia del Ventoso, COSER 0728",38.27422,-6.48785,ES
 "Valenciennes, atlas sonore",50.35,3.5333,FR
+"Valeria, COSER 1634",39.78333,-2.15,ES
 "Valgrana, atlas sonore",44.412681,7.380552,IT
 "Valico Rabuiese, AIS 397",45.08116606,13.63870529,IT
 "Valladolid, atlas sonore",41.655912,-4.725864,ES
 "Vallarta de Bureba, ALPI 423",42.59103,-3.19897,ES
 "Valle Agordina, ALD 145",46.2893,12.10034,IT
 "Valle de Cabuérniga, ALPI 400",43.22572,-4.30039,ES
+"Valle de Cerrato, COSER 3426",41.90157,-4.35287,ES
 "Valle de Santa Ana, ALPI 374",38.36692,-6.78251,ES
 "Valle di Saviore, ALD 28",46.06909,10.43093,IT
 "Valpelline, atlas sonore",45.82577,7.32675,IT
@@ -1109,10 +1288,13 @@ Trancoso,40.783,-7.35,PT
 "Vazzano, atlas sonore",38.63275,16.24438,IT
 "Vega de Liébana, ALPI 405",43.07684,-4.67018,ES
 "Vega de Pas, ALPI 407",43.15569,-3.77911,ES
+"Vega de Pas, COSER 1232",43.15569,-3.77911,ES
+"Velascálvaro, COSER 4419",41.23876,-4.96319,ES
 "Velila de Cinca, atlas sonore",41.586346,0.259749,ES
 "Vendays-Montalivet, atlas sonore",45.35,-1.0667,FR
 "Venezia, AIS 376",45.44084739,12.3155151,IT
 "Venteuges, atlas sonore",44.98469,3.498063,FR
+"Ventorros de San José, COSER 1838",37.24755,-4.15137,ES
 "Verdelais, atlas sonore",44.5833,-0.25,FR
 "Verel, ALJA 54",45.83702,6.23231,FR
 "Vernole, AIS 739",40.28656402,18.3008333,IT
@@ -1142,14 +1324,21 @@ Vila do Bispo,37.082,-8.912,PT
 "Vilar Formoso, ALPI 232",40.61382,-6.83493,PT
 "Vilarinho das Azenhas, ALPI 227",41.38033,-7.21371,PT
 "Vilarinho de Samardã, ALPI 219",41.38226,-7.70289,PT
+"Villablanca, COSER 2120",37.30642,-7.33015,ES
 "Villaconancio, ALPI 417",41.86837,-4.21349,ES
+"Villaconejos de Trabaque, COSER 1636",40.39956,-2.3319,ES
 "Villafalletto, AIS 172",44.55008057,7.533350026,IT
 "Villafáfila, ALPI 344",41.84063,-5.59626,ES
+"Villalba de la Loma, COSER 4421",42.17663,-5.19173,ES
 "Villalba de la Losa, ALPI 420",42.93525,-3.08812,ES
+"Villamor de los Escuderos, COSER 4613",41.25368,-5.56686,ES
+"Villamuriel de Campos, COSER 4422",41.94651,-5.19978,ES
 "Villanueva de Gumiel, ALPI 427",41.74321,-3.6293,ES
 "Villarino de los Aires, ALPI 349",41.23321,-6.44425,ES
 "Villarino tras la Sierra, ALPI 345",41.67531,-6.49001,ES
 "Villars-de-Lans, ALP 4",45.07,5.55083,FR
+"Villaverde de Íscar, COSER 3719",41.2962,-4.5614,ES
+"Villaverde-Mogina, COSER 0959",42.15121,-4.05022,ES
 "Villavicencio de los Caballeros, ALPI 435",42.04911,-5.22862,ES
 "Ville-de-Pont, ALJA 1",47.003,6.47733,FR
 "Villers-la-Ville, ALF 55",47.549999,6.462778,FR
@@ -1169,10 +1358,13 @@ Vimioso,41.585,-6.528,PT
 "Waimes, atlas sonore",50.46643,6.106427,BE
 "Walcourt, atlas sonore",50.266401,4.4344631,BE
 "Wellin, atlas sonore",50.08029091,5.1151594616,BE
+"Yebra, COSER 1921",40.35136,-2.95558,ES
 "Yermo, ALPI 401",43.30729,-4.08293,ES
 "Yvetot, atlas sonore",49.6167,0.7667,FR
 "Zafferana Etnea, atlas sonore",37.71038,15.06743,IT
 "Zoagli, AIS 187",44.347279,9.273014601,IT
+"Zufre, COSER 2122",37.82744,-6.38344,ES
+"Álora, COSER 3004",36.83668,-4.70378,ES
 "Écaussinnes, atlas sonore",50.560393,4.171318,BE
 "Écija, atlas sonore",37.541032713888505,-5.081947620077269,ES
 "Éghezée (Hanret), atlas sonore",50.581315,4.948344,BE

@@ -11,8 +11,7 @@ import csv, re, sys
 from collections import Counter, defaultdict
 
 from maillage import RACINE, charger_geonames, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
-from verbaalpina import AJOUTS
+from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
 
 G = r"(?<![\w])"       # début de mot
 MANT, PAL = r"m[aäåo]n?(?:in)?t", r"(?:mant|pal|cab|cas|cap|pard|pèl|saur|cot|frak)"
@@ -105,12 +104,9 @@ def main():
     if "--ecrire" in sys.argv:
         lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))
         garde = [r for r in lignes if not (r["source"].startswith("AtlS ") and r["statut"] == STATUT)]
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
-        A = [r for r in csv.DictReader(open(AJOUTS, encoding="utf-8"))]; ici = {r["lieu"] for r in neuf}
-        A = [r for r in A if not r["lieu"].endswith(", atlas sonore")] + [dict(lieu=f"{l}, atlas sonore", lat=X[0][1], lon=X[0][2], pays=X[0][3]) for l, X in T.items() if f"{l}, atlas sonore" in ici]
-        with open(AJOUTS, "w", encoding="utf-8", newline="") as g:
-            w = csv.DictWriter(g, ["lieu", "lat", "lon", "pays"], lineterminator="\n"); w.writeheader(); w.writerows(A)
+        ecrire_zone(garde + neuf)
+        ici = {r["lieu"] for r in neuf}      # ceux de fable.py ont le même suffixe, on les garde
+        ecrire_ajouts(lire_ajouts() | {n: X[0][1:4] for l, X in T.items() if (n := f"{l}, atlas sonore") in ici})
 
 
 if __name__ == "__main__":

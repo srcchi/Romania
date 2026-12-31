@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 
 from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 TEXTE = RACINE / "data/brut/papanti/papanti.txt"
 URL = "https://archive.org/download/iparlariitalian00unkngoog/iparlariitalian00unkngoog_djvu.txt"
@@ -84,6 +84,8 @@ REGLES = {
     "f031": {"quando": ("[ck]an[dt][ou]?", "(?:qu|cu|k[uw])an[dtn]\\w{0,2}")},
     "f047": {"tutto": ("tutt?[aeiou]?", "tott?[aeou]?s?")},
     "f057": {"una": (VIDE, "un+a"), "corona": ("c[ou]r[ouóò]+a", "c[ou]?r[ouóò]+n+a"), "persona": (VIDE, "p[ei]rs[ouóò]+n+[aei]")},
+    "f058": {"alcuno, nessuno": ("(?:n[ei]s+|alc|verg|ogn|quac\\w*d)[uüùöò]", "(?:n[ei]s+|n[ei]sci|alc|verg|ogn|quac\\w*d)[iu]?[uüùoöó]n[oui]?"), "bene": (VIDE, "b[eéèi]n[ei]?"),
+             "pellegrino": ("p[ei]l+[ei]gr[iìí]", "p[ei]l+[ei]gr[iìí]n[oui]?"), "fine": ("f[ìí]", "fin[ei]?")},      # -n- devant voyelle finale maintenue : pas de chute
     "f075": {"faisait, disait": ("(?:fac|dic)(?:ìa|ían|iìa|[iì]a(?:n+[uo]|n))", "(?:fa[csz]|di[csgz])[eéiè]v\\w{1,3}"), "avait": ("av[iìí]a(?:n+[uo])?", "av[eéè]v[aeo]\\w{0,2}")},
     "f101": {"sa couronne": ("~\\b(?:l?la|ra|[dn]\\w*[li]a|al+a) s\\w{1,3}'? c[ou]?r[ouóò]+n+a", "~\\b(?:di?|de|d|per|ed) s\\w{1,3} c[ou]?r[ouóò]+n+a")},
     "f111": {"le roi, le premier": (f"~(?:(?<![\\w'])u|\\b[adn]u|\\bô|\\bo) {ROI}", f"~{ILLE_L} {ROI}")},
@@ -205,8 +207,7 @@ def main():
     for t in REGLES: print(t, dict(Counter(r["valeur"] for r in nouvelles if r["trait"] == t)), "étude", dict(bilan[t]))
     print(len(nouvelles), "valeurs nouvelles")
     if "--ecrire" in sys.argv:
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as f:
-            w = csv.DictWriter(f, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(lignes + nouvelles)
+        ecrire_zone(lignes + nouvelles)
 
 
 if __name__ == "__main__":

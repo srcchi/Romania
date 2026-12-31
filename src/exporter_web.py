@@ -19,7 +19,6 @@ from carte import CADRE, FAISCEAUX, FONDS, LIGNES, NUM, PLEIN, RAPPEL, ROMANS, T
 from maillage import RACINE, charger_geonames, localiser_etude
 
 SORTIE = RACINE / "web/public/data"
-CONTROLES = {"tirage_papanti.csv": "144-163", "tirage_verbaalpina.csv": "164-183"}
 A_REVOIR = ("à revoir", "ALF proposé", "texte")      # points pilotes : codés par règles, non relus
 TYPES = {"RSC": "Changement phonétique régulier", "ISC": "Changement phonétique irrégulier", "Morph": "Morphologie",
          "Lex": "Lexique", "Synt": "Syntaxe", "Phras/Phon": "Phonétique de phrase"}
@@ -32,13 +31,6 @@ def lire(chemin):
 def lonlat(x, y):
     """Inverse de carte.xy."""
     return round(x / (111.2 * math.cos(math.radians(44))) + CADRE[0], 4), round(CADRE[3] - y / 111.2, 4)
-
-
-def aveugle():
-    """Lignes tirées pour un contrôle dont l'export de Sami n'est pas encore arrivé."""
-    return {(r["lieu"], r["trait"], r["source"]) for f, lot in CONTROLES.items()
-            if not any((RACINE / d / f"relecture_{lot}.csv").exists() for d in ("data/brut/controle", "data/produit/controle"))
-            for r in lire(f"data/brut/controle/{f}")}
 
 
 def terre():
@@ -98,9 +90,6 @@ def source(p):
 def exporter(cle):
     trait, _, mot = cle.partition("_")
     pts, manque = carte.points(trait, NOMS, ETUDE, mot)
-    for p in pts:
-        if any(p["lieu"] == l and trait == t and p["detail"].split(" ; ")[0] == s for l, t, s in AVEUGLE):
-            p.update(v="?", detail=p["detail"].split(" ; ")[0] + " ; relecture à l'aveugle en cours, valeur masquée")
     pts.sort(key=lambda p: carte.cle(p["lieu"]))
     sures = [p for p in pts if p["v"] in NUM]
     if sures:
@@ -121,9 +110,9 @@ def exporter(cle):
 
 
 def preparer():
-    global NOMS, ETUDE, MASQUE, AVEUGLE
+    global NOMS, ETUDE, MASQUE
     NOMS, _ = charger_geonames()
-    ETUDE, MASQUE, AVEUGLE = localiser_etude(NOMS)[0], terre(), aveugle()
+    ETUDE, MASQUE = localiser_etude(NOMS)[0], terre()
 
 
 def fusionner(famille, faits):

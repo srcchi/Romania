@@ -516,3 +516,16 @@ Article salat hors des Baléares (Busquet 2010) : f017 = 1 à Tàrbena ; état d
 | Corpus oral dialectal | `src/cod.py` | f010, f011, f031, f047, f056, f058, f115, f116 | 152 |
 
 Les accords entre sources ne sont pas indépendants de la règle : ils montrent que la règle suit l'usage de l'étude, pas que chaque valeur est juste.
+
+## Centre, sud et nord de l'Espagne, COSER (31/12/2026, à revoir)
+
+`src/coser.py` lit la parole des témoins dans les entretiens du *Corpus Oral y Sonoro del Español Rural* : 194 localités retenues, 192 placées, 7383 valeurs. Azcona et Villalba de Lampreana n'ont pas de place sûre.
+
+- La plupart des traits, morphologie et lexique, sont constants en castillan. Varient vraiment : f042 (*cantá*), f063 (*verdá*), f064 (*comprao*) et f101 (*la mi madre*, sept lieux à `1/0`).
+- La notice dit que les changements de timbre ne sont pas transcrits. Ne sont donc pas codés : f053 (bétacisme), S affaibli, [h], [x], voyelles nasales, yeísmo, seseo.
+- f058 = 0 seulement avec au moins cinq mots en -n et moins de 10 % de formes sans -n. Ailleurs, vide : *tambié* peut cacher une voyelle nasale.
+- 249 accords avec l'étude à moins de 45 km. Écarts autour de Huesca, où l'étude prend l'aragonais, et de Madrid pour f063 et f064.
+
+## N final, f058, complété (31/12/2026, à revoir)
+
+244 valeurs d'après la fable de l'atlas (`fable.py`), 239 d'après Papanti (`papanti.py`). Écarts avec l'étude : Labaroche et Alghero. En Italie, *-ne* maintenu vaut 0. En Wallonie et en Poitou, le 1 repose souvent sur un seul mot.

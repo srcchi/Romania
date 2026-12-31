@@ -11,8 +11,7 @@ import csv, html, re, sys, unicodedata, zipfile
 from collections import Counter, defaultdict
 
 from maillage import RACINE, charger_geonames, choisir, cle, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
-from verbaalpina import AJOUTS
+from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
 
 DOSSIER = RACINE / "data/brut/alpi"
 # province : préfixe du code GeoNames
@@ -133,11 +132,8 @@ def main():
                  note=" / ".join(", ".join(x) for x in (un, zero) if x) + (f" ; {NOTE[t]}" if t in NOTE else "")) for (p, t), (v, un, zero) in sortie.items()]
     print(len(neuf), "valeurs")
     if "--ecrire" in sys.argv:
-        anciens = {r["lieu"]: (r["lat"], r["lon"], r["pays"]) for r in csv.DictReader(open(AJOUTS, encoding="utf-8")) if ", ALPI " not in r["lieu"]}
-        with open(AJOUTS, "w", encoding="utf-8", newline="") as g:
-            w = csv.writer(g, lineterminator="\n"); w.writerow(["lieu", "lat", "lon", "pays"]); w.writerows([k, *v] for k, v in sorted((anciens | ajouts).items()))
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
+        ecrire_ajouts({l: v for l, v in lire_ajouts().items() if ", ALPI " not in l} | ajouts)
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

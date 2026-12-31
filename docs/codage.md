@@ -43,6 +43,12 @@ Une seule page pour toutes les zones. Les fiches de zone (`croissant.md`, `limou
 4. **Variation selon le mot dans un groupe de contextes** : valeur majoritaire, détail en note, sauf si la règle « les deux » s'applique (f038 dans 19 communes du Calvados, `1/0`).
 5. **p01** : -V- intervocalique seulement, B et P latins devenus [v] compris ; V- initial non compté. Validé par Sami avec Gilliéron.
 
+## Ajouté par Claude le 31/12/2026, à valider
+
+- COSER, f042, f063, f064 et f101 : on compte les emplois, pas les mots. `1/0` si le résultat minoritaire a au moins deux emplois et 10 % du total.
+- f058 en Italie : -n- maintenu devant une voyelle finale (*bene*) = 0.
+- f059 en catalan : *fet, llet, vuit* = 1, le [e] ou le [j] venant du yod, comme pour « lait » [lɛ] dans les Alpes.
+
 ## Où est quoi
 - `data/brut/etudes_zone.csv` : une ligne par valeur, colonnes lieu, trait, valeur, source avec page, statut, note.
 - Abréviations des sources (C76, L, Q21, etc.) : en tête de la fiche de zone et dans `bibliographie.md`.

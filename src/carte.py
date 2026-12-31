@@ -28,6 +28,7 @@ NUM = {"0": 0, "1/0": .5, "1": 1}
 COULEUR = {"0": "#257de0", "1/0": "#00b894", "1": "#f47230"}
 PAS, PLEIN, TIRETS, MAX = 5, 30, 90, 250  # km : maille, trait plein, tirets, au-delà pas de tracé
 GRIS = "#8a8a8a"
+CONTROLES = {"tirage_papanti.csv": "144-163", "tirage_verbaalpina.csv": "164-183"}
 ROMANS = "FRA ESP PRT ITA CHE BEL LUX AND MCO SMR VAT JEY GGY".split()     # pas de tracé ailleurs
 RAPPEL = {"f003": "CA latin. 0 = [k] ; 1 = [tʃ], [ʃ], [ts], [s], [θ] ou palatale [c]. ALF : « chanter » et « chat » ; 1/0 quand les deux mots divergent."}
 # faisceaux classiques de la dialectologie romane : présentation seulement, ni pondération ni groupes de parlers
@@ -38,7 +39,6 @@ FAISCEAUX = [
     ("Gascogne, Pyrénées et péninsule Ibérique", {"f010": "F latin > [h]", "f053": "Bétacisme, V > [b]", "f057": "Chute de N intervocalique", "f058": "Chute de N final"}),
 ]
 LIGNES = ["#2a78d6", "#eb6834", "#1baf7a", "#4a3aa7"]
-LISBONNE = 38.72, -9.13     # le Portugal n'est pas dans les fichiers GeoNames du projet
 ORIGINES = {"confirmé": "● confirmé", "à revoir": "○ à revoir", "étude": "■ étude", "texte": "■ pilote", "ALF": "▲ ALF, trié ou validé par Sami", "ALF proposé": "△ ALF, proposé", "atlas": "◆ atlas sonore"}
 VILLES = {"Bordeaux": (44.84, -.58), "Toulouse": (43.6, 1.44), "Limoges": (45.83, 1.26), "Lyon": (45.76, 4.84),
           "Marseille": (43.3, 5.37), "Genève": (46.2, 6.15), "Paris": (48.86, 2.35), "Nancy": (48.69, 6.18), "Lille": (50.63, 3.06),
@@ -67,9 +67,16 @@ def fond(nom, garde=None):
     return "".join(d)
 
 
+def aveugle():
+    """Lignes tirées pour un contrôle dont l'export de Sami n'est pas encore arrivé."""
+    return {(r["lieu"], r["trait"], r["source"]) for f, lot in CONTROLES.items()
+            if not any((RACINE / d / f"relecture_{lot}.csv").exists() for d in ("data/brut/controle", "data/produit/controle"))
+            for r in csv.DictReader(open(RACINE / "data/brut/controle" / f, encoding="utf-8-sig"))}
+
+
 def points(trait, noms, etude, carte=""):
     """Points localisés {lieu, valeur, x, y, texte...} et lieux non localisés. carte : un seul mot de l'ALF, sans autre source."""
-    pts, manque = [], []
+    pts, manque, masques = [], [], aveugle()
     def ajoute(lieu, v, lat, lon, origine, detail):
         x, y = xy(lat, lon)
         pts.append(dict(lieu=lieu, v=v, x=x, y=y, origine=origine, detail=detail))
@@ -78,6 +85,9 @@ def points(trait, noms, etude, carte=""):
         cand = [c for c in noms[cle(r["lieu"])] if dans_emprise(c, re.match(r"\w+", r["source"])[0])]
         if not cand: manque.append(f"{r['lieu']} ({r['valeur']})"); continue
         m, homonyme = choisir(cand)
+        if (r["lieu"], trait, r["source"]) in masques:
+            ajoute(r["lieu"], "?", m[1], m[2], "à revoir", r["source"] + " ; relecture à l'aveugle en cours, valeur masquée"); pts[-1]["gris"] = 1
+            continue
         ajoute(r["lieu"], r["valeur"], m[1], m[2], "confirmé" if "confirmé par Sami" in r["statut"] else "à revoir",
                " ; ".join(filter(None, (r["source"], r["note"], "homonyme possible, place à vérifier" if homonyme else ""))))
     L = list(csv.reader(open(RACINE / "data/produit/matrice_enrichie.csv", encoding="utf-8-sig")))
@@ -86,7 +96,6 @@ def points(trait, noms, etude, carte=""):
         if v not in NUM: continue
         dialecte, nom, lon, lat = (l[i + 3] for l in (L[2], L[1], L[3], L[4]))
         if i in etude: ajoute(nom, v, *etude[i][1:3], "étude", f"Boula de Mareüil et al. 2025, {dialecte}")
-        elif nom == "Lisbon": ajoute(nom, v, *LISBONNE, "étude", f"Boula de Mareüil et al. 2025, {dialecte}")
         elif lat: ajoute(nom, v, float(lat), float(lon), "texte", f"point pilote codé sur la fable, {dialecte}")
         else: manque.append(f"{nom} ({v})")
     alf = {str(p["spIdentifier"]): p for p in json.loads((RACINE / "data/brut/alf/points.json").read_text(encoding="utf-8"))}

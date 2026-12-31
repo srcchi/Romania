@@ -12,10 +12,9 @@ import csv, re, sys, unicodedata
 from collections import Counter, defaultdict
 
 from maillage import EMPRISES, RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
+from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
 
 DOSSIER = RACINE / "data/brut/verbaalpina"
-AJOUTS = RACINE / "data/brut/lieux_ajoutes.csv"     # lieux que GeoNames ne donne pas, ou pas sans ambiguïté
 ATLAS = {"AIS": "AIS", "ALF": "ALF", "ALD-I": "ALD", "ALD-II": "ALD", "ASLEF": "ASLEF", "ALJA": "ALJA", "ALP": "ALP"}
 
 # mot : cartes. « * » après une carte : seulement la question au pluriel, « ! » : seulement au singulier
@@ -197,7 +196,6 @@ def main():
     for t in REGLES: print(t, dict(Counter(v[0] for (_, tt), v in sortie.items() if tt == t)), end=" ; ")
     # comparaison avec les points de l'étude à moins de 6 km
     L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
-    M = {r[1] if r[1][:1] == "f" else r[0]: r for r in L[4:]}
     M = {next(x for x in r if re.fullmatch(r"f\d{3}", x)): r for r in L[4:] if any(re.fullmatch(r"f\d{3}", x) for x in r)}
     accord, ecarts = 0, []
     for col, m in localiser_etude(noms)[0].items():
@@ -217,11 +215,8 @@ def main():
                          note=compte + " / ".join(", ".join(x) for x in (un, zero) if x) + (f" ; {NOTE[t]}" if t in NOTE else "") + " ; VerbaAlpina"))
     print(len(neuf), "valeurs,", len({r["lieu"] for r in neuf}), "lieux, dont", len({r["lieu"] for r in neuf} - {r["lieu"] for r in garde}), "nouveaux ;", len(ajouts), "lieux ajoutés hors GeoNames")
     if "--ecrire" in sys.argv:
-        ajouts = {r["lieu"]: (r["lat"], r["lon"], r["pays"]) for r in csv.DictReader(open(AJOUTS, encoding="utf-8"))} | ajouts     # garde ceux de negation.py
-        with open(AJOUTS, "w", encoding="utf-8", newline="") as f:
-            w = csv.writer(f, lineterminator="\n"); w.writerow(["lieu", "lat", "lon", "pays"]); w.writerows([k, *v] for k, v in sorted(ajouts.items()))
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as f:
-            w = csv.DictWriter(f, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
+        ecrire_ajouts(lire_ajouts() | ajouts)
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

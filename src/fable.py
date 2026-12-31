@@ -13,8 +13,7 @@ from collections import Counter, defaultdict
 
 import atlas_oil
 from maillage import RACINE, charger_geonames, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
-from verbaalpina import AJOUTS
+from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
 
 # groupes de graphies : C oc classique, M oc mistralienne ou à la française, O oïl, F francoprovençal, T catalan, B ibérique, N Italie du Nord et Ligurie, U frioulan,
 #                       R romanche et ladin, S Italie du Centre et du Sud, K corse, gallurais et sassarais, D sarde
@@ -66,6 +65,8 @@ REGLES = {
     "f053": [("CMFNUR", "vent, voir, voyageur", V1, N), ("MOFNUR", "vent, voir, voyageur", N, r"v[eéièoëua]\w+|vi\w+|vyu|vu"), ("SKDB", "vent, voir, voyageur", V1, N)],
     "f056": [("O", "manteau, vent", r"mant\w+|v[ei]nt|vant", N)],
     "f057": [("CM", "una", r"ua", r"un[ao]"), ("NSKTU", "una, tramontane", r"ũa", r"una|tr[ae]m[ou]n[td]\w*an[aeëo]")],
+    "f058": [("OF", "chacun", N, r"(?:t?ch|k)[aâàäeéèi]+[sʃ]?(?:c|k|q|qh|qu)[uioeêéë]+n"), ("OFMNUR", "fin", r"fi|fì", r"f(?:i|é|e|ë|â|ei|éi)n"), ("SK", "fin", N, r"fin[eë]"), ("OM", "bien", r"b[éè]|bi[éè]", r"b(?:i|e|é|è|ei|ie|ié)n"), ("FNU", "bien", N, r"b(?:i|e|é|è|ei|ie|ié)n"),
+             ("NSK", "chacun", N, r"ognun[ou]?"), ("M", "chacun", r"chascu", r"chascun|chacun"), ("T", "fin", r"fi", r"fin")],
     "f082": [("CMNSKDUTB", "vu", r"[vb]ist[ouie]?u?", r"[vb](?:eg|ej|e|i|ü|io)[ü]?[dt]?[uüûù]+t?s?|vu|viodût|vedut\w")],
     "f083": [("CMNSKDUTB", "vu", r"v(?:eg|ej|e|i|ü|io)[ü]?[dt]?[uüûù]+t?s?|vu|viodût|vedut\w", r"[vb]ist[ouie]?u?")],
     "f088": [("CMNSUKDRTBO", "fort", rf"{FORT}t[ëh]?", rf"{FORT}t[eiu]"), ("NSKDTBR", "vent", rf"[vb]\w{{1,2}}n[dt]ë?", r"[vb]\w{1,2}n[dt][ouie]"), ("NSKDU", "soleil", r"s[oóòuù]u?l[ë]?|saul", r"s[oóòuù]+[lr][eiu]|solle"), ("NSKDRU", "quand", r"c?c?[qck]u?an[dt]ë?", r"c?c?[qck]u?an[dtn][ouie]")],
@@ -82,7 +83,7 @@ REGLES = {
     "f126": [("S", "de, deux", r"r[ui]?[ie]", r"d[ui]?[ie]")],
     "f143": [("D", "souffler", r"surva\w+|sruba\w+", r"sul+a\w+")],
 }
-NOTE = {"f053": "V initial ; v écrit compté 0 seulement là où la graphie le permet", "f088": "[ə] compté comme chute", "f056": "graphie à la française", "f033": "u contre ou dans la graphie, ou ü écrit", "f013": "VENTU, -U final"}
+NOTE = {"f053": "V initial ; v écrit compté 0 seulement là où la graphie le permet", "f088": "[ə] compté comme chute", "f056": "graphie à la française", "f033": "u contre ou dans la graphie, ou ü écrit", "f013": "VENTU, -U final", "f058": "n écrit : nasale prononcée ou voyelle nasale ; en Italie, -n- devant voyelle finale maintenue"}
 
 
 def groupe(i, la, lo, r):
@@ -174,12 +175,9 @@ def main():
     if "--ecrire" in sys.argv:
         lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))
         garde = [r for r in lignes if not (r["source"].startswith("AtlR ") and r["statut"] == STATUT)]
-        A = list(csv.DictReader(open(AJOUTS, encoding="utf-8"))); connus = {r["lieu"] for r in A}
-        A += [dict(lieu=f"{l}, atlas sonore", lat=X[0][1], lon=X[0][2], pays=X[0][3]) for l, X in T.items() if f"{l}, atlas sonore" in {r["lieu"] for r in neuf} - connus]
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
-        with open(AJOUTS, "w", encoding="utf-8", newline="") as g:
-            w = csv.DictWriter(g, ["lieu", "lat", "lon", "pays"], lineterminator="\n"); w.writeheader(); w.writerows(A)
+        ici = {r["lieu"] for r in neuf}
+        ecrire_ajouts({n: X[0][1:4] for l, X in T.items() if (n := f"{l}, atlas sonore") in ici} | lire_ajouts())
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

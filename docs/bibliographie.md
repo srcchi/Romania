@@ -100,3 +100,10 @@ Téléchargées, sondées, pas exploitées : Bruneau, *Étude phonétique des pa
 
 - Corpus Oral Dialectal (université de Barcelone, https://diposit.ub.edu) : exploité (`src/cod.py`), 35 localités, CC BY-NC-ND.
 - Busquet 2010, *El parlar salat* : exploité pour f017. Barnils, « De fonètica balear » : exploité à Sineu et Es Migjorn Gran ; numérisation trop bruitée pour les timbres vocaliques.
+
+### Espagne, état au 31/12/2026
+
+- COSER, [corpusrural.es](https://www.corpusrural.es/) : transcriptions en ligne, codées par `src/coser.py`.
+- ALIAA, accents d'Andalousie : données annoncées ouvertes après la fin du projet en décembre 2026, pas encore en ligne. À revoir pour S affaibli, seseo et yeísmo.
+- alpi.csic.es, westernlinguistics.ca et dip-badajoz.es ne répondent pas. digital.csic.es refuse les programmes : à ouvrir dans un navigateur.
+- Bétacisme au centre et au sud de l'Espagne : toujours aucune source.

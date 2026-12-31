@@ -13,6 +13,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 ZONE = RACINE / "data/brut/etudes_zone.csv"
+AJOUTS = RACINE / "data/brut/lieux_ajoutes.csv"     # lieux que GeoNames ne donne pas, ou pas sans ambiguïté
 STATUT = "attesté au point, proposé par Claude, à revoir"
 T = "\u0303"                                # tilde : voyelle nasale
 V = "[aeiouyøœɔɛɪʊʏʉæɑɒəɐɞʌ]"
@@ -91,6 +92,30 @@ def valeur(n1, n0):
     return "1" if n1 > n0 else "0"
 
 
+def ecrire(chemin, lignes, **format):
+    """Écrit à côté puis remplace : une interruption laisse l'ancien fichier entier."""
+    tmp = chemin.with_suffix(".part")
+    with open(tmp, "w", newline="", encoding=format["encoding"]) as f:
+        w = csv.DictWriter(f, list(lignes[0]), lineterminator=format["fin"]); w.writeheader(); w.writerows(lignes)
+    tmp.replace(chemin)
+
+
+def ecrire_zone(lignes):
+    """Réécrit etudes_zone.csv, sauf si une ligne validée par Sami manque ou a changé."""
+    with open(ZONE, encoding="utf-8-sig", newline="") as f: validees = {tuple(r.values()) for r in csv.DictReader(f) if r["statut"] != STATUT}
+    if perdues := validees - {tuple(r.values()) for r in lignes}: raise SystemExit(f"Rien n'est écrit : {len(perdues)} lignes validées seraient perdues, dont {sorted(perdues)[0]}")
+    ecrire(ZONE, lignes, encoding="utf-8-sig", fin="\r\n")
+
+
+def lire_ajouts():
+    with open(AJOUTS, encoding="utf-8") as f: return {r["lieu"]: (r["lat"], r["lon"], r["pays"]) for r in csv.DictReader(f)}
+
+
+def ecrire_ajouts(ajouts):
+    """{lieu: (lat, lon, pays)}, liste complète"""
+    ecrire(AJOUTS, [dict(lieu=l, lat=a, lon=o, pays=p) for l, (a, o, p) in sorted(ajouts.items())], encoding="utf-8", fin="\n")
+
+
 def lire():
     formes = defaultdict(list)      # (lieu, numéro) -> [(mot, notation, API du dernier mot)]
     for r in csv.DictReader(open(RACINE / "data/brut/tppsr/formes.csv", encoding="utf-8")):
@@ -140,9 +165,7 @@ def main():
                               note=compte + detail + (f" ; {NOTE[t]}" if t in NOTE else "")))
     print(len(nouvelles), "valeurs nouvelles,", len({r["lieu"] for r in nouvelles}), "lieux")
     if "--ecrire" in sys.argv:
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as f:
-            w = csv.DictWriter(f, list(lignes[0]), lineterminator="\r\n")
-            w.writeheader(); w.writerows(lignes + nouvelles)
+        ecrire_zone(lignes + nouvelles)
 
 
 if __name__ == "__main__":

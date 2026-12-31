@@ -91,7 +91,13 @@ Formes tirées de Krefeld, Thomas et Stephan Lücke (dir.), *VerbaAlpina*, versi
 | ALPI | García Mouton, Pilar (coord.) et al. (2016), *ALPI-CSIC*, édition numérique de Tomás Navarro Tomás (dir.), *Atlas Lingüístico de la Península Ibérica*, d'après les extraits de Francisco Dubert-García, CC BY 4.0, Zenodo [13898138](https://doi.org/10.5281/zenodo.13898138) et [22707751](https://doi.org/10.5281/zenodo.22707751) |
 | Kru14 | Krüger, Fritz (1914), *Studien zur Lautgeschichte westspanischer Mundarten*, Hambourg. [Archive.org](https://archive.org/details/studienzurlautge00krge). Suivi du numéro du village, p. 15-17 |
 | Leite1901 | Leite de Vasconcellos, José (1901), *Esquisse d'une dialectologie portugaise*, Paris. [Archive.org](https://archive.org/details/esquissedunedia00vascgoog). Suivi des pages |
-| RL2, RL3, etc. | *Revista Lusitana*, volumes 2, 3, 4, 5, 7, 11 et 26, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL2 | *Revista Lusitana*, volume 2, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL3 | *Revista Lusitana*, volume 3, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL4 | *Revista Lusitana*, volume 4, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL5 | *Revista Lusitana*, volume 5, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL7 | *Revista Lusitana*, volume 7, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL11 | *Revista Lusitana*, volume 11, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
+| RL26 | *Revista Lusitana*, volume 26, articles de dialectologie, surtout de José Leite de Vasconcellos. [Archive.org](https://archive.org/details/RevistaLusitana2). Suivi des pages |
 
 ### Domaine d'oïl, atlas sonore
 
@@ -99,6 +105,8 @@ Formes tirées de Krefeld, Thomas et Stephan Lücke (dir.), *VerbaAlpina*, versi
 |---|---|
 | AtlS | *Atlas sonore des langues régionales de France* et ses extensions, LISN, CNRS, textes de la fable, CC BY-NC-SA 4.0. Suivi de l'identifiant de l'entrée |
 | AtlR | Même corpus que AtlS, lieux hors du domaine d'oïl, relus par `src/fable.py`. Suivi de l'identifiant de l'entrée |
+| Atlas | Même corpus que AtlS, une entrée relevée à la main (Llucmajor) |
+| COSER | Fernández-Ordóñez, Inés (dir.) (2005-), *Corpus Oral y Sonoro del Español Rural*, Universidad Autónoma de Madrid, CC BY-NC-ND. [corpusrural.es](https://www.corpusrural.es/). Suivi du numéro de l'enquête et de l'année |
 
 ### Sardaigne, sud de l'Italie, Sicile
 

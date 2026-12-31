@@ -11,8 +11,8 @@ import csv, io, json, re, sys
 from collections import Counter, defaultdict
 
 from maillage import ALF_CORRIGES, EMPRISES, RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
-from verbaalpina import AJOUTS, nommer
+from tppsr import STATUT, ZONE, ecrire_ajouts, ecrire_zone, lire_ajouts, valeur
+from verbaalpina import nommer
 
 FICHIER = RACINE / "data/brut/negation/pescarini_2022.csv"
 
@@ -79,11 +79,8 @@ def main():
         if d < 25: print(f"  {'ok   ' if V[p] == f[col + 9] else 'ÉCART'} {m[6]} {f[col + 9]} / {p[0]} {p[1]} ({d:.0f} km) {V[p]} {dict(N[p])}")
     if "--ecrire" in sys.argv:
         caducs = {r["lieu"] for r in lignes} - {r["lieu"] for r in garde + neuf}      # renommés depuis le dernier passage
-        anciens = {r["lieu"]: (r["lat"], r["lon"], r["pays"]) for r in csv.DictReader(open(AJOUTS, encoding="utf-8")) if r["lieu"] not in caducs}
-        with open(AJOUTS, "w", encoding="utf-8", newline="") as g:
-            w = csv.writer(g, lineterminator="\n"); w.writerow(["lieu", "lat", "lon", "pays"]); w.writerows([k, *v] for k, v in sorted((anciens | ajouts).items()))
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
+        ecrire_ajouts({l: v for l, v in lire_ajouts().items() if l not in caducs} | ajouts)
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

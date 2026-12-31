@@ -10,8 +10,7 @@ import csv, re, sys
 from collections import Counter, defaultdict
 
 from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
-from verbaalpina import AJOUTS
+from tppsr import STATUT, ZONE, ecrire_zone, lire_ajouts, valeur
 
 V = "[aeiouɛɔãõũ]"
 JAMAIS = "(?!)"
@@ -86,7 +85,7 @@ def main():
     lignes = list(csv.DictReader(open(ZONE, encoding="utf-8-sig", newline="")))
     lieu = {r["point"]: r["localite"] for r in csv.DictReader(open(RACINE / "data/brut/negation/ais_localites.csv", encoding="utf-8-sig"))}
     lieu |= {r["source"].split()[3]: r["lieu"] for r in lignes if r["source"].startswith("Neg22 AIS pt ")}       # même nom que pour f091
-    place = {r["lieu"]: (float(r["lat"]), float(r["lon"])) for r in csv.DictReader(open(AJOUTS, encoding="utf-8"))}
+    place = {l: (float(v[0]), float(v[1])) for l, v in lire_ajouts().items()}
     for n in {lieu[p] for p, _ in sortie} - set(place):       # nom simple, donné par GeoNames
         place[n] = choisir([r for r in noms[cle(n)] if dans_emprise(r, "AISn")])[0][1:3]
     L = list(csv.reader(open(RACINE / "data/brut/matrice_etude.csv", encoding="utf-8-sig")))
@@ -104,8 +103,7 @@ def main():
             for (p, t), (v, un, zero) in sortie.items()]
     print(len(neuf), "valeurs,", len({r["lieu"] for r in neuf}), "lieux")
     if "--ecrire" in sys.argv:
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

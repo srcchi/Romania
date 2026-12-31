@@ -15,7 +15,7 @@ from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 
 from maillage import RACINE, charger_geonames, choisir, cle, dans_emprise, km, localiser_etude, xyz
-from tppsr import STATUT, ZONE, valeur
+from tppsr import STATUT, ZONE, ecrire_zone, valeur
 
 TEXTES = RACINE / "data/brut/cod"
 API = "https://diposit.ub.edu/server/api"
@@ -103,6 +103,7 @@ REGLES = {
     "f051": ("vida|vegada|vegades|poder|podien|saber|amiga|amics|cada|anada|passada|seguit", "[ðɣβvdɡb]", JAMAIS),
     "f053": ("va|vaig|van|vull|vui|vol|veure|venir|vénen|vi|vida|vist|vint|vegada|vegades|volia|viu", "^[bβ]", "^v"),
     "f057": ("una|dona|bona|setmana|persona|lluna|semana", JAMAIS, "n"),
+    "f059": ("fet|fets|llet|vuit", "[eɛ]ts?$|[uw][jiɪ]t$", JAMAIS),
     "f060": ("fet|nit|vuit|dit|llet|fets", "tʃ", "[td]$|[td]s$"),
     "f088": ("tot|molt|set|vuit|nit|fet|dit|mort|temps", "[^aeɛiouəɔ]$", "[aeɛiouəɔ]$"),
     "f096": ("coses|cases|dies|festes|vegades|persones|dones|altres|moltes|totes|dos|tots", JAMAIS, "[szʃʒ]$"),
@@ -121,7 +122,7 @@ NOTE = {"f046": "O prétonique, mots à I tonique écartés (harmonie régulièr
 # Formentera : le fichier « orthographique » en ligne est aussi la phonétique, donc rien à aligner ; formes relevées à la lecture
 FORMENTERA = {t: ("1", m, []) for t, m in {
     "f017": ["sə pəstəɾaðə", "sə ʎet", "səs kaβɾəz"], "f007": ["əsta", "əspəsialz"], "f014": ["əkɛʎəs (aquelles)", "kəstəʎa"], "f015": ["ʎet", "ʎimo (llimó)"],
-    "f042": ["mənʒa", "kubɾa", "puza"], "f046": ["kumənsam", "mument", "kubɾa"], "f051": ["pəstəɾaðə", "kaðə"], "f088": ["tot", "tems", "fet"], "c01a": ["unə", "bɔnə", "kaβɾə"]}.items()} | {
+    "f042": ["mənʒa", "kubɾa", "puza"], "f046": ["kumənsam", "mument", "kubɾa"], "f051": ["pəstəɾaðə", "kaðə"], "f059": ["ʎet", "fet"], "f088": ["tot", "tems", "fet"], "c01a": ["unə", "bɔnə", "kaβɾə"]}.items()} | {
     t: ("0", [], m) for t, m in {
     "f003": ["kap", "kaβɾə", "kaðə"], "c10": ["kap", "kaβɾə", "kaðə"], "f008": ["əsta", "kɔstə"], "f012": ["bɔnə", "tɛrə", "tems"], "f033": ["unə", "sukɾə"], "f034": ["blaŋ", "plɔw", "blat"],
     "f035": ["blaŋ", "plɔw", "blat"], "f053": ["ve", "vaɾjus", "vəɾðuɾə"], "f057": ["unə", "bɔnə"], "f060": ["ʎet", "fet"], "f096": ["kaβɾəz", "fuəz"]}.items()}
@@ -199,8 +200,7 @@ def main():
             for (l, t), (v, un, zero) in sortie.items()]
     print(len(neuf), "valeurs,", len(mots), "lieux")
     if "--ecrire" in sys.argv:
-        with open(ZONE, "w", encoding="utf-8-sig", newline="") as g:
-            w = csv.DictWriter(g, list(lignes[0]), lineterminator="\r\n"); w.writeheader(); w.writerows(garde + neuf)
+        ecrire_zone(garde + neuf)
 
 
 if __name__ == "__main__":

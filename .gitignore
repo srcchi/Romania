@@ -30,5 +30,8 @@ web/public/data/
 # Corpus oral dialectal, CC BY-NC-ND : textes à ne pas redistribuer (src/cod.py --telecharger)
 data/brut/cod/
 
+# COSER, CC BY-NC-ND : transcriptions à ne pas redistribuer (src/coser.py --telecharger)
+data/brut/coser/
+
 # Krüger 1914, texte numérisé (archive.org)
 data/brut/krueger/

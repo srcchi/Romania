@@ -11,7 +11,7 @@ const liste = [(s) => s.split(',').filter(Boolean), (c) => c.join()]
 export default function VueFamilles({ index, ouvrir }) {
   const [id, setId] = useAdresse('famille', index.familles[0].id, parmi(index.familles.map((f) => f.id)))
   const [seuls, setSeuls] = useAdresse('seuls', AUCUN, ...liste)       // rangs des aboutissements isolés, aucun = tous
-  const [lignes, setLignes] = useAdresse('lignes', ['0'], ...liste)
+  const [lignes, setLignes] = useAdresse('lignes', ['0'], liste[0], (c) => c.join() || 'aucune')
   const [vue, setVue] = useVue()
   const famille = index.familles.find((f) => f.id === id)
   const donnees = useDonnees([`familles/${id}`])?.[0]
