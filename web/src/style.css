@@ -99,10 +99,16 @@ td button:hover { text-decoration: underline; }
 .maplibregl-popup-close-button { font-size: 20px; padding: 2px 8px; text-align: center; }
 .fiche + .fiche { border-top: 1px solid var(--filet); margin-top: 8px; padding-top: 8px; }
 .fiche h4 { font: 700 16px/1.2 var(--serif); color: var(--encre); margin: 0 18px 3px 0; }
-.fiche-valeur i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
-.fiche-origine, .fiche-ref, .aide { color: var(--gris); font-size: 13px; }
-.fiche .api { margin-top: 4px; white-space: pre-line; overflow-wrap: anywhere; }
-.fiche-ref, .aide { margin-top: 6px; }
+.fiche h4 i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 7px; }
+.fiche .api { overflow-wrap: anywhere; }
+.fiche-trait { font-weight: 600; }
+.fiche-trait small { display: block; font-weight: 400; }
+.fiche-source { margin-top: 7px; }
+.fiche-source + .fiche-source { border-top: 1px dotted var(--filet); padding-top: 7px; }
+.fiche-formes { list-style: none; margin: 0; padding: 0; }
+.fiche-ref, .fiche-vide, .aide { color: var(--gris); font-size: 13px; }
+.fiche-ref { margin-top: 3px; }
+.aide { margin-top: 6px; }
 
 .bilan { flex: 1; min-height: 0; overflow-y: auto; padding: 20px max(20px, calc(50% - 480px)); display: grid; gap: 10px; align-content: start; }
 .bilan > p { max-width: 75ch; }

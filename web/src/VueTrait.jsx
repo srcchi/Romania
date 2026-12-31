@@ -2,7 +2,7 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { ensemble, entre, oui, parmi, useAdresse, useVue } from './adresse.js'
 import Carte from './Carte.jsx'
 import { comparer, compter, NUM } from './comparer.js'
-import { FORMES, GROUPES, groupeDe, JEUX, nb, ORDRE, ORIGINES, pastille, sansAccent, useDonnees, VALEURS } from './donnees.js'
+import { FORMES, GROUPES, groupeDe, JEUX, lieuComplet, nb, nomSource, ORDRE, ORIGINES, pastille, sansAccent, useDonnees, VALEURS } from './donnees.js'
 
 const MODES = { superpose: 'Superposés', cote: 'Côte à côte', etude: 'Étude seule', corpus: 'Corpus seul' }
 const VIDE = new Set()
@@ -81,7 +81,7 @@ function Comparaison({ resultat, rayon, setRayon, aller }) {
         <p className="note">Divergents, cerclés sur la carte :</p>
         <ul className="divergents">
           {divergents.map(({ p, voisins }) => (
-            <li key={p.lieu + p.detail}><button onClick={() => aller(p)}><b>{p.lieu}</b> étude {p.v}, corpus{' '}
+            <li key={p.lieu + p.source + p.ref}><button onClick={() => aller(p)}><b>{p.lieu}</b> étude {p.v}, corpus{' '}
               {['1', '1/0', '0'].map((v) => [v, voisins.filter((x) => x.q.v === v).length]).filter(([, k]) => k).map(([v, k]) => `${v} (${k})`).join(', ')}
               <small>le plus proche : {voisins[0].q.lieu}, {Math.round(voisins[0].d)} km</small></button></li>
           ))}
@@ -90,13 +90,13 @@ function Comparaison({ resultat, rayon, setRayon, aller }) {
   )
 }
 
-function Tableau({ points, aller }) {
+function Tableau({ points, aller, biblio }) {
   return (
     <div className="tableau">
       <table>
-        <thead><tr><th>Lieu</th><th>Valeur</th><th>Origine</th><th>Source et note</th></tr></thead>
+        <thead><tr><th>Lieu</th><th>Valeur</th><th>Origine</th><th>Formes relevées</th><th>Source</th><th>Remarque</th></tr></thead>
         <tbody>{points.map((p, i) => (
-          <tr key={i}><td><button onClick={() => aller(p)}>{p.lieu}</button></td><td>{p.v}</td><td>{ORIGINES[p.origine]}{groupeDe[p.origine] === 'revoir' && ', à revoir'}</td><td className="api">{p.detail}</td></tr>
+          <tr key={i}><td><button onClick={() => aller(p)}>{lieuComplet(p)}</button></td><td>{p.v}</td><td>{ORIGINES[p.origine]}{groupeDe[p.origine] === 'revoir' && ', à revoir'}</td><td className="api">{p.formes.join(' ; ')}</td><td>{nomSource(p, biblio)}</td><td className="api">{p.note}</td></tr>
         ))}</tbody>
       </table>
     </div>
@@ -182,7 +182,7 @@ export default function VueTrait({ index, trait, setTrait }) {
   // longues listes, à ne pas recalculer à chaque image pendant un déplacement de la carte
   const liste = useMemo(() => <ListeTraits traits={index.traits} trait={trait} setTrait={choisir} />, [index, trait])
   const options = useMemo(() => <datalist id="lieux">{lieux.map((l) => <option key={l} value={l} />)}</datalist>, [lieux])
-  const lignes = useMemo(() => tableau && <Tableau points={visibles} aller={aller} />, [tableau, visibles])
+  const lignes = useMemo(() => tableau && <Tableau points={visibles} aller={aller} biblio={index.biblio} />, [tableau, visibles])
 
   return (
     <main className="vue-trait">
@@ -212,9 +212,9 @@ export default function VueTrait({ index, trait, setTrait }) {
         </div>
         <div className={`cartes n${cartes.length}`}>
           {cartes.map((k, i) => (
-            <Carte key={i} titre={JEUX[k]?.[0]} points={jeux.points[k]} couverts={jeux.couverts[k]} isos={isos(k === 'superpose' ? tracees : [k])}
+            <Carte key={i} titre={JEUX[k]?.[0]} trait={t.nom} points={jeux.points[k]} couverts={jeux.couverts[k]} isos={isos(k === 'superpose' ? tracees : [k])}
               cernes={mode === 'superpose' || mode === 'cote' ? cernes : AUCUN} villes={index.villes} biblio={index.biblio} vue={vue} setVue={setVue}
-              cible={cible && jeux.points[k].some((p) => p.lieu === cible.lieu && p.detail === cible.detail) ? cible : null}>
+              cible={cible && jeux.points[k].some((p) => p.lieu === cible.lieu && p.v === cible.v && p.source === cible.source && p.ref === cible.ref) ? cible : null}>
               {i === 0 && d && <Legende key={cartes.length} ouverte={cartes.length === 1} {...{ groupes, valeurs, confirmesSeuls, partiel }} isos={tracees} cernes={cernes.length > 0 && mode !== 'etude' && mode !== 'corpus'} />}
             </Carte>
           ))}

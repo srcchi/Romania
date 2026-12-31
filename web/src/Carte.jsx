@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Layer, Map, Marker, NavigationControl, Popup, ScaleControl, Source } from 'react-map-gl/maplibre'
 import { VUE, vueInitiale } from './adresse.js'
-import { FORMES, GROUPES, groupeDe, ORIGINES, pastille, useDonnees, VALEURS } from './donnees.js'
+import { FORMES, GROUPES, groupeDe, lieuComplet, nomSource, pastille, useDonnees, VALEURS } from './donnees.js'
 
 const FOND = import.meta.env.BASE_URL
 const STYLE = {
@@ -109,23 +109,31 @@ function Isoglosse({ id, iso, couleur }) {
   )
 }
 
-function Fiche({ groupe, biblio, complet, valeurs }) {
-  return groupe.map((p, i) => {
-    const ref = complet && biblio?.[p.source]
-    return (
-      <article className="fiche" key={i}>
-        <h4>{p.lieu}</h4>
-        <p className="fiche-valeur"><i style={pastille(p.v, valeurs)} />{valeurs === VALEURS && <b>{p.v}</b>} {valeurs[p.v][2]}</p>
-        <p className="fiche-origine">{ORIGINES[p.origine]}{p.origine !== 'étude' && (groupeDe[p.origine] === 'confirme' ? ', valeur confirmée' : ', valeur à revoir')}{p.contraire ? ', contraire à son voisinage' : ''}</p>
-        <p className="api">{p.detail}</p>
-        {ref && <p className="fiche-ref">{ref.ref}{ref.lien && <> <a href={ref.lien} target="_blank" rel="noreferrer">Ouvrir la source</a></>}</p>}
-      </article>
-    )
-  })
+const aRevoir = (origine) => groupeDe[origine] === 'revoir'
+
+function Fiche({ groupe, trait, biblio, complet, valeurs }) {
+  return groupe.map((p, i) => (
+    <article className="fiche" key={i}>
+      <h4><i style={pastille(p.v, valeurs)} />{lieuComplet(p)}</h4>
+      <p className="fiche-trait api">{trait}<small>{valeurs === VALEURS && `${p.v}, `}{valeurs[p.v][2]}{p.contraire ? ', contraire à son voisinage' : ''}</small></p>
+      {(p.sources ?? [p]).map((s, n) => {
+        const ref = complet && biblio?.[s.source]
+        return (
+          <div className="fiche-source" key={n}>
+            {s.formes.length ? <ul className="fiche-formes api">{s.formes.map((f) => <li key={f}>{f}</li>)}</ul> : <p className="fiche-vide">Aucune forme notée</p>}
+            <p className="fiche-ref">{nomSource(s, biblio)}{s.origine !== 'étude' && (aRevoir(s.origine) ? ' (à revoir)' : ' (confirmé)')}</p>
+            {complet && s.note && <p className="fiche-ref api">Remarque : {s.note}</p>}
+            {ref && <p className="fiche-ref">{ref.ref}{ref.lien && <> <a href={ref.lien} target="_blank" rel="noreferrer">Ouvrir la source</a></>}</p>}
+          </div>
+        )
+      })}
+      {complet && p.codes && <p className="fiche-ref">Codage : {p.codes}</p>}
+    </article>
+  ))
 }
 
 /** Carte : points et isoglosses. `vue` et `setVue` viennent du parent, pour synchroniser deux cartes. */
-export default function Carte({ titre, points = [], isos, villes, biblio, vue, setVue, cible, cernes, couverts, valeurs = VALEURS, children }) {
+export default function Carte({ titre, trait, points = [], isos, villes, biblio, vue, setVue, cible, cernes, couverts, valeurs = VALEURS, children }) {
   const [pret, setPret] = useState(false)
   const [survol, setSurvol] = useState(null)
   const [fixe, setFixe] = useState(null)
@@ -181,8 +189,8 @@ export default function Carte({ titre, points = [], isos, villes, biblio, vue, s
         {bulle && (
           <Popup longitude={bulle[0].lon} latitude={bulle[0].lat} offset={12} maxWidth="340px" closeOnClick={false}
             closeButton={!!fixe} onClose={() => setFixe(null)} className={fixe ? 'fixe' : 'survol'} focusAfterOpen={false}>
-            <Fiche groupe={bulle} biblio={biblio} complet={!!fixe} valeurs={valeurs} />
-            {!fixe && <p className="aide">Cliquer pour garder la fiche et voir la référence</p>}
+            <Fiche groupe={bulle} trait={trait} biblio={biblio} complet={!!fixe} valeurs={valeurs} />
+            {!fixe && <p className="aide">Cliquer pour garder la fiche, voir les remarques et la référence</p>}
           </Popup>
         )}
       </Map>

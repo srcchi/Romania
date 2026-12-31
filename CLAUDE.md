@@ -49,6 +49,7 @@ python src/atlas_oil.py      # domaine d'oïl, textes de l'atlas sonore, 23 trai
 python src/krueger.py        # Estrémadure et ouest de Zamora, Krüger 1914, 20 traits (--formes, --ecrire)
 python src/papanti.py        # Italie, conte de 1875, 35 traits (--formes, --ecrire)
 python src/fable.py          # textes de l'atlas sonore hors oïl, source AtlR (--formes, --ecrire)
+python src/fiches.py         # infobulles des cartes : ville, département, formes, source ; vérifie le découpage des notes
 python src/familles.py       # familles de traits des cartes fusionnées : vérifie les règles
 python src/alf.py 0233       # page de tri d'une carte de l'ALF
 python src/maillage.py       # écart entre points, couverture, homonymes confondus (30 s)
@@ -59,7 +60,7 @@ python src/romania.py        # data/produit/cartes/romania.html, 16 grandes isog
 cd web; npm run dev          # application web : cartes, filtres, comparaison étude / corpus (première fois : npm install)
 ```
 
-Python 3 et numpy, utilisé par presque tous les scripts. En plus : Pillow pour `alf.py`, `pdftotext` pour `cod.py --telecharger`. `coder_traits.py` valide le codeur sur 7 points de l'étude, puis régénère `data/produit/`. Résultat actuel : 117/122, 25 indécidables. Relancer après toute modification des règles et expliquer chaque nouvel écart. `maillage.py` cherche chaque lieu dans l'emprise de sa source : ajouter toute nouvelle source à `EMPRISES`. Index GeoNames en cache (`data/brut/geonames/index_*.pickle`), à supprimer si les .zip changent.
+Python 3 et numpy, utilisé par presque tous les scripts. En plus : Pillow pour `alf.py`, `pdftotext` pour `cod.py --telecharger`. `coder_traits.py` valide le codeur sur 7 points de l'étude, puis régénère `data/produit/`. Résultat actuel : 117/122, 25 indécidables. Relancer après toute modification des règles et expliquer chaque nouvel écart. `maillage.py` cherche chaque lieu dans l'emprise de sa source : ajouter toute nouvelle source à `EMPRISES`. Index GeoNames en cache (`data/brut/geonames/index_*.pickle` et `regions_*.pickle`), à supprimer si les .zip changent.
 
 ## Fichiers
 

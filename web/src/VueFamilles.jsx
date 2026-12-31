@@ -25,7 +25,7 @@ export default function VueFamilles({ index, ouvrir }) {
       const [g, d = g] = p.v.map((a) => A[rang[a]])
       const v = `${id}:${p.v.map((a) => rang[a]).join('+')}`
       valeurs[v] ??= Object.assign([g.couleur, d.couleur, p.v.join(' et ')], { suite: [g.suite, d.suite] })
-      return { ...p, v, detail: `${Object.entries(p.traits).map(([t, x]) => `${t} = ${x}`).join(', ')}\n${p.detail}` }
+      return { ...p, v, codes: Object.entries(p.traits).map(([t, x]) => `${t} = ${x}`).join(', ') }
     })
     return [points, valeurs]
   }, [donnees, seuls, A, rang, id])
@@ -60,7 +60,7 @@ export default function VueFamilles({ index, ouvrir }) {
           ))}
         </div>
       </div>
-      <div className="cartes n1"><Carte points={points} valeurs={valeurs} isos={isos} villes={index.villes} biblio={index.biblio} couverts={donnees?.points} vue={vue} setVue={setVue} /></div>
+      <div className="cartes n1"><Carte trait={famille.titre} points={points} valeurs={valeurs} isos={isos} villes={index.villes} biblio={index.biblio} couverts={donnees?.points} vue={vue} setVue={setVue} /></div>
       <p className="legende">Faits classés d’après les repères du cours d’Hervé Lieutard, « Initiation à la linguistique romane ». Cliquer sur un aboutissement pour l’isoler. Symbole coupé en deux : les deux résultats au même lieu. Symbole creux : valeur à revoir. Bleu : état latin conservé. Point central : étape suivante de la même série. Gris : détail non codé. Zone grisée : aucun point à moins de 90 km. Les isoglosses sont interpolées entre les points, elles ne viennent d’aucun atlas.</p>
     </main>
   )

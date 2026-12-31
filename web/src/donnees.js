@@ -47,3 +47,7 @@ export const JEUX = { etude: ['Étude 2025', '#4a3aa7'], corpus: ['Corpus', '#19
 
 export const sansAccent = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
 export const nb = (n) => n.toLocaleString('fr-FR')
+
+export const lieuComplet = ({ ville, dep }) => (dep && dep !== ville ? `${ville}, ${dep}` : ville)
+/** « ALP, point 38 », « Quint et al. 2023, p. 130 » */
+export const nomSource = ({ source, ref }, biblio) => [biblio?.[source]?.court ?? source, ref].filter(Boolean).join(', ')

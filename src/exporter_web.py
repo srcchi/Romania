@@ -15,6 +15,7 @@ import numpy as np
 
 import carte
 import familles
+import fiches
 from carte import CADRE, FAISCEAUX, FONDS, LIGNES, NUM, PLEIN, RAPPEL, ROMANS, TIRETS, VILLES, lire, xy
 from maillage import RACINE, charger_geonames, localiser_etude
 
@@ -97,8 +98,9 @@ def exporter(cle):
     points = []
     for p in pts:
         lon, lat = lonlat(p["x"], p["y"])
-        points.append(dict(lieu=p["lieu"], v=p["v"], lon=lon, lat=lat, origine=p["origine"], source=source(p),
-                           detail=p["detail"], contraire=int(p.get("contraire", 0))))
+        ref, formes, note = fiches.fiche(p["origine"], p["detail"])
+        points.append(dict(lieu=p["lieu"], ville=fiches.ville(p["lieu"]), dep=fiches.departement(lat, lon), v=p["v"], lon=lon, lat=lat, origine=p["origine"],
+                           source=source(p), ref=ref, formes=formes, note=note, contraire=int(p.get("contraire", 0))))
     iso = {k: trace(j, MASQUE) for k, j in jeux.items()}
     (SORTIE / "traits" / f"{cle}.json").write_text(json.dumps(dict(
         id=cle, points=points, iso=iso, manque=manque), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -123,9 +125,14 @@ def fusionner(famille, faits):
         v = {t: P[0]["v"] if len({p["v"] for p in P}) == 1 else "1/0" for t, P in T.items()}
         if not (a := familles.classer(famille, v)): continue
         P = [p for ps in T.values() for p in ps]
-        notes = dict.fromkeys(p["detail"] for p in P)       # le même mot sert souvent à plusieurs traits
-        points.append(dict(lieu=P[0]["lieu"], lon=lon, lat=lat, v=a, source=P[0]["source"], traits=v,
-                           origine=next((o for o in ("étude", "confirmé", "ALF", "atlas") if any(p["origine"] == o for p in P)), P[0]["origine"]), detail="\n".join(list(notes)[:4])))
+        sources = {}      # source : ses formes et remarques, le même mot sert souvent à plusieurs traits
+        for p in P:
+            s = sources.setdefault((p["source"], p["ref"]), dict(source=p["source"], ref=p["ref"], origine=p["origine"], formes=[], note=[]))
+            s["formes"] += [f for f in p["formes"] if f not in s["formes"]]; s["note"] += [n for n in [p["note"]] if n and n not in s["note"]]
+            if p["origine"] in A_REVOIR: s["origine"] = p["origine"]      # une valeur à revoir suffit à le dire
+        points.append(dict(lieu=P[0]["lieu"], ville=P[0]["ville"], dep=P[0]["dep"], lon=lon, lat=lat, v=a, traits=v,
+                           origine=next((o for o in ("étude", "confirmé", "ALF", "atlas") if any(p["origine"] == o for p in P)), P[0]["origine"]),
+                           sources=[s | dict(note=" ; ".join(s["note"])) for s in sources.values()]))
     (SORTIE / "familles" / f"{famille}.json").write_text(json.dumps(dict(points=points, isos=[dict(id=t, nom=n, iso=faits[t][1]) for t, n in isos if t in faits]),
                                                                     ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     compte = Counter(a for p in points for a in p["v"])
@@ -154,7 +161,7 @@ def bibliographie():
     for abr, ref in re.findall(r"^\| (\w+) \| (.+) \|$", (RACINE / "BIBLIOGRAPHIE.md").read_text(encoding="utf-8"), re.M):
         if abr == "Abréviation": continue
         lien = re.search(r"\]\((https?://[^)]+)\)", ref)
-        B[abr] = dict(ref=re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", ref).replace("*", "").removesuffix(". Points des Alpes et de leurs marges seulement"), lien=lien and lien[1])
+        B[abr] = dict(court=fiches.court(abr, ref.replace("*", "")), ref=re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", ref).replace("*", "").removesuffix(". Points des Alpes et de leurs marges seulement"), lien=lien and lien[1])
     return B
 
 

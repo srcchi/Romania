@@ -21,6 +21,18 @@ But constant : resserrer le maillage sur toute la Romania. Règle : Claude propo
 - **Relevé de tous les traits dans les corpus au dossier (31/12/2026)** : 8054 valeurs à revoir. Choix, vides volontaires et écarts avec l'étude en fin de `codage.md`.
 - **À sourcer :** f007 là où seul un mot en EX- le montre (Sami garde 1, cas 301). [lat] « lait » : fait, voir CT latin, à valider.
 - **Demandes de Sami :** vue temporelle dans les cartes (cas 288) ; isoglosse par mot pour un même trait, *dos, tres* contre les autres mots, avec d'autres mots candidats (cas 289).
+- **F- > [h] > zéro au Val d'Aran (Sami, 31/12/2026), à traiter.** Sami : l'aranais a le degré zéro, la carte ne le montre pas. État du dossier, rien n'est changé :
+  - Un seul point aranais, Vielha, et il vient de l'étude : f010 = 1, f011 = 0. La carte « F latin à l'initiale » l'affiche donc [h]. La matrice de l'étude ne se modifie pas : une valeur divergente s'ajoute à côté, avec sa source.
+  - Le texte de l'atlas sonore à Vielha ne tranche pas : à l'initiale, seulement *fòrt* et *fòrça*, avec [f] ; aucun mot en h-. Il n'a pas été relevé pour ce trait.
+  - Bagnères-de-Luchon, juste au nord, est codé f010 = 0 d'après le seul *fòrt*. *fòrt* et *fòrça* peuvent garder [f] là où *hèr*, *hilh*, *hònt* ont [h] ou zéro : reprendre les points gascons codés sur ces seuls mots (Luchon, Bordeaux, Casteljaloux, Gimat, Verdelais), et Artiguemy, `1/0`, que la carte fusionnée affiche [f].
+  - À chercher : une source localisée village par village, avec la date. De mémoire et à vérifier, [h] se maintiendrait à Bausen et Canejan et serait tombé ailleurs. Pistes : Coromines, *El parlar de la Vall d'Aran* ; ALF ; atlas de la Gascogne (ALG) ; atlas catalans.
+- **Méthode de calcul des isoglosses, à choisir avec Sami (31/12/2026).** Aujourd'hui (`src/carte.py`, `surface` et `isoglosse`) : moyenne des valeurs 0, ½, 1 pondérée par l'inverse de la distance puissance 4, lissée sur 8 km, maille de 5 km, ligne à 0,5 ; pleine à moins de 30 km des deux camps, tirets jusqu'à 90, tirets fins jusqu'à 250. À discuter :
+  - tous les points pèsent autant, quels que soient la source, la date, le nombre de mots et le statut (étude, confirmé, à revoir) ;
+  - un point isolé crée un îlot, une zone dense l'emporte sur une zone clairsemée ;
+  - `1/0` vaut ½, donc attire la ligne au lieu de marquer une zone de transition ;
+  - le relief et les frontières ne comptent pas ;
+  - les changements à étapes ([f], [h], zéro) sont tracés trait par trait ;
+  - une isoglosse par mot, déjà demandée (cas 289), changerait aussi le calcul.
 - Le lot 282-301 remplace 107-124, 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, 272-277, 278-281 et `intitules` : inutile de les remplir. Si l'un d'eux est exporté quand même, ses réponses priment.
 - Cas de lecture relus une seconde fois par Claude : `data/brut/controle/revu_deux_fois.csv`. Statut « revu deux fois par Claude », qui n'est **pas** « confirmé par Sami » : la colonne `statut` de `etudes_zone.csv` ne change pas. Les deux lectures ont le même lecteur, une erreur systématique peut passer. Le tirage 302-311 (valeurs dans `tirage_revu.csv`) ne couvre ni Krüger, faute de scan, ni le Portugal, ni Chabrand.
 - f003 `1/0` ou 1 selon l'accent : posé dans le lot 257-263, cas 263. Trois points AIS sur 18 suivent la règle accentuelle, les 15 autres non.

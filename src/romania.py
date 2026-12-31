@@ -7,11 +7,13 @@ from multiprocessing import Pool
 import numpy as np
 
 from carte import CADRE, FAISCEAUX, FONDS, LIGNES, MAX, NUM, PLEIN, RAPPEL, ROMANS, TIRETS, VILLES, isoglosse, points, surface, xy
-from exporter_web import terre
+import fiches
+from exporter_web import A_REVOIR, bibliographie, lonlat, source, terre
 from maillage import RACINE, charger_geonames, cle, localiser_etude
 
 COULEUR = {"0": "#257de0", "1/0": "#00b894", "1": "#f47230"}
 GRIS = "#8a8a8a"
+BIBLIO = bibliographie()
 ORIGINES = {"confirmé": "● confirmé", "à revoir": "○ à revoir", "étude": "■ étude", "texte": "■ pilote", "ALF": "▲ ALF, trié ou validé par Sami", "ALF proposé": "△ ALF, proposé", "atlas": "◆ atlas sonore"}
 
 
@@ -57,7 +59,11 @@ def page(trait):
         c = COULEUR.get(p["v"], GRIS)
         return forme.get(p["origine"], '<circle r="4"') + (f' fill="#fff" stroke="{c}" stroke-width="2"/>' if p["origine"] in ("à revoir", "ALF proposé") else f' fill="{c}" stroke="#fff" stroke-width=".7"/>')
     ordre = sorted(tous, key=lambda p: (not p["origine"].startswith("ALF"), p["origine"] in ("étude", "texte"), p["v"] == "1/0", p["v"] not in NUM))
-    marques = "".join(f'<g class="m" data-x="{p["x"]:.1f}" data-y="{p["y"]:.1f}" data-t="{e(p["lieu"])} : {p["v"]} ({p["origine"]})&#10;{e(p["detail"])}">{marque(p)}</g>' for p in ordre)
+    titre = next(T[trait] for _, T in FAISCEAUX if trait in T)
+    def bulle(p):
+        ref, formes, _ = fiches.fiche(p["origine"], p["detail"]); d = fiches.departement(*lonlat(p["x"], p["y"])[::-1]); v = fiches.ville(p["lieu"]); s = source(p)
+        return "\n".join((f"{v}, {d}" if d and d != v else v, f"{titre} : {p['v']}", *(formes or ["Aucune forme notée"]), ", ".join(filter(None, (BIBLIO.get(s, {}).get("court", s), ref))) + (" (à revoir)" if p["origine"] in A_REVOIR else "")))
+    marques = "".join(f'<g class="m" data-x="{p["x"]:.1f}" data-y="{p["y"]:.1f}" data-c="{COULEUR.get(p["v"], GRIS)}" data-t="{e(bulle(p))}">{marque(p)}</g>' for p in ordre)
     villes = "".join('<g class="v" data-x="%.1f" data-y="%.1f"><circle r="1.5"/><text x="4" y="3">%s</text></g>' % (*xy(*c), n) for n, c in VILLES.items())
     T = {r["id"]: r for r in csv.DictReader(open(RACINE / "data/produit/traits.csv", encoding="utf-8-sig"))}
     nom = T[trait]["innovation"] if trait in T else "trait ajouté, défini dans docs/"
@@ -72,7 +78,7 @@ def page(trait):
 body{{margin:0 auto;padding:12px 16px;max-width:1300px;font:15px/1.45 system-ui,sans-serif;color:#191919;background:#fff}}h1{{font-size:20px;margin:0}}
 .cle{{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0;color:#444}}#c{{width:100%;height:78vh;background:#eaf0f4;touch-action:none;cursor:grab;border:1px solid #ccc}}
 .v text{{font-size:10px;fill:#666}}.v circle{{fill:#666}}.v{{pointer-events:none}}path{{vector-effect:non-scaling-stroke}}
-#b{{position:fixed;display:none;max-width:340px;white-space:pre-line;background:#fff;border:1px solid #888;padding:6px 8px;font-size:13px;pointer-events:none}}
+#b{{position:fixed;display:none;max-width:340px;white-space:pre-line;background:#fff;border:1px solid #888;padding:6px 8px;font-size:13px;pointer-events:none}}#b i{{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px}}
 td,th{{text-align:left;padding:2px 10px 2px 0;vertical-align:top;border-top:1px solid #ddd}}</style>
 <h1>{trait} : {e(nom)}</h1><p style="margin:4px 0">{RAPPEL.get(trait, "")}</p><div class="cle">{cle_}
 {origines}
@@ -93,7 +99,7 @@ function km(e){{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(c.getS
 c.onwheel=e=>{{e.preventDefault();const[x,y]=km(e),f=Math.min(W/v[2],Math.max(20/v[2],e.deltaY<0?.8:1.25));v=[x-(x-v[0])*f,y-(y-v[1])*f,v[2]*f,v[3]*f];trace()}};
 c.onpointerdown=e=>{{g=[e.clientX,e.clientY,v[0],v[1]];c.setPointerCapture(e.pointerId)}};c.onpointerup=()=>g=null;
 c.onpointermove=e=>{{if(g){{const k=ech();v[0]=g[2]-(e.clientX-g[0])*k;v[1]=g[3]-(e.clientY-g[1])*k;trace();return}}
-const m=e.target.closest('.m');b.style.display=m?'block':'none';if(m){{b.textContent=m.dataset.t;b.style.left=Math.min(e.clientX+12,innerWidth-360)+'px';b.style.top=e.clientY+12+'px'}}}};
+const m=e.target.closest('.m');b.style.display=m?'block':'none';if(m){{const[l,...r]=m.dataset.t.split('\\n'),i=document.createElement('i'),h=document.createElement('b');i.style.background=m.dataset.c;h.append(i,l);b.replaceChildren(h,'\\n'+r.join('\\n'));b.style.left=Math.min(e.clientX+12,innerWidth-360)+'px';b.style.top=e.clientY+12+'px'}}}};
 c.onpointerleave=()=>b.style.display='none';onresize=trace;trace()
 </script></html>""", encoding="utf-8")
     print(f"{trait} : {len(tous)} points, {dict(n)}, {len(gris)} en gris, {dict(o)}, {len(contre)} contraires au voisinage, {len(divergents)} divergents, {len(manque)} non localisés -> {sortie.relative_to(RACINE)}")
