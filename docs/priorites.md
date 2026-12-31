@@ -20,7 +20,7 @@ Ce classement règle seulement le menu des cartes fusionnées (`ORDRE` dans `src
 | | Voyelles finales autres que A | 14, 20, 41 | 1554 |
 | | S en fin de syllabe | 67, 72 | 950 |
 | | N final et voyelle nasale | 15, 22, 68 | 1328 |
-| | Pronom sujet | 30-31, 43 | 72 |
+| | Pronom sujet | 30-31, 43 | 129 |
 | | A final atone | 20-21, 38, 43 | 428 |
 | Péninsule ibérique, Pyrénées, Gascogne | F initial | 60, 62 | 1530 |
 | | V et B | 40, 50, 70 | 1316 |
@@ -36,7 +36,7 @@ Les huit autres cartes (C devant E et I, article, -ELLU, infinitif, possessif, �
 
 ## Ce que le cours met en avant et que le corpus couvre mal
 
-1. **Pronom sujet** : 72 lieux, dont 11 valeurs seulement hors étude. Adam 1881, p. 163-166, donne déjà une liste de communes lorraines (`a_revoir.md`).
+1. **Pronom sujet** : 129 lieux, dont 57 en Lorraine (Adam 1881, à revoir). Presque rien ailleurs hors étude.
 2. **Pluriel** : en France, seulement les points de l'étude ; au Portugal, presque rien. En Espagne, le COSER écrit le *s* sans distinguer [s], [h] et zéro : la carte dit « -s, ou ce qui en reste ».
 3. **CT en France** : hors des Alpes et du Roussillon, presque rien que l'étude. Il faut une carte de l'ALF, « lait », « nuit » ou « fait ».
 4. **Géminées** : 332 lieux.

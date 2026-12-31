@@ -78,9 +78,9 @@ def charger_geonames():
                 for n in {cle(f[1]), *map(cle, f[3].split(","))}: noms[n].append(r)
                 if p == "FR" and f[7] == "ADM4": communes.append(r)
         index.write_bytes(pickle.dumps((noms, communes), -1))
-    # points d'atlas que GeoNames ne donne pas sans ambiguïté : nom unique « localité, atlas n° », coordonnées de VerbaAlpina
+    # lieux que GeoNames ne donne pas sans ambiguïté : nom unique « localité, atlas n° », coordonnées de VerbaAlpina, ou commune à homonymes, nommée en entier par sa source
     if (ajouts := RACINE / "data/brut/lieux_ajoutes.csv").exists():
-        for r in csv.DictReader(open(ajouts, encoding="utf-8")): noms[cle(r["lieu"])].append((r["pays"], float(r["lat"]), float(r["lon"]), "A", 0, "", r["lieu"]))
+        for r in csv.DictReader(open(ajouts, encoding="utf-8")): noms[cle(r["lieu"])].append((r["pays"], float(r["lat"]), float(r["lon"]), "A", FIXE, "", r["lieu"]))
     return noms, communes
 
 
@@ -93,8 +93,12 @@ def km(a, b):
     return 12742 * math.asin(min(1, math.dist(a, b) / 2))
 
 
+FIXE = -1      # à la place de la population : coordonnées données par lieux_ajoutes.csv
+
+
 def choisir(cand):
-    """Commune plutôt que hameau, puis la plus peuplée. Dit aussi si un homonyme est à plus de 8 km."""
+    """Place de lieux_ajoutes.csv s'il y en a une, sinon commune plutôt que hameau, puis la plus peuplée. Dit aussi si un homonyme est à plus de 8 km."""
+    if fixes := [r for r in cand if r[4] == FIXE]: return fixes[0], False
     cand = [r for r in cand if r[3] == "A"] or cand
     m = max(cand, key=lambda r: r[4])
     return m, any(km(xyz(*r[1:3]), xyz(*m[1:3])) > 8 for r in cand)

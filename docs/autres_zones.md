@@ -255,6 +255,7 @@ Sources : **Gue99** Guerlin de Guer 1899, Calvados, groupes consonne + L ; **Ad8
 
 Calvados : listes de communes extraites automatiquement du texte. f038 donne la valeur majoritaire entre les cinq groupes, le détail est en note. f003 repose sur *cloche* et f032 sur *glace*, un seul mot chacun.
 Lorraine : trois aires pour CL et GL, [kj] à l'est, mélange au centre, [tj] à l'ouest. La palatalisation secondaire de /k/ (c10) touche le Saintois et le Lunévillois, donc pas seulement le picard.
+Morphologie, Adam 1881 (31/12/2026, à revoir) : 387 valeurs, 104 lieux, article, pronom sujet, infinitif, imparfait, passé défini, possessif. Détail dans `a_revoir.md`.
 Bruneau (Ardennes, 93 villages) est sondé, pas exploité.
 
 ### Atlas sonore, tout le domaine d'oïl (30/12/2026, à revoir)

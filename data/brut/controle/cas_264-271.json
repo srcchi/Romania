@@ -1,0 +1,326 @@
+[
+ {
+  "rang": 264,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f016, f017, f111",
+  "question": "L'article défini : ces valeurs te conviennent-elles ?",
+  "ou": "Adam 1881, p. 49-51",
+  "aide": "L'article vient de ILLE et garde son L partout où une forme est donnée. Seules les communes nommées sont codées, pas « les autres communes ».\n\nf016 = 1 (50) : Aboncourt, Allain, Attigny, Autigny, Battigny, Bouillonville, Brechainville, Bulgnéville, Celles, Circourt-sur-Mouzon, Custines, Dombasle, Domgermain, Hamonville, Hennezel, Houécourt, Lalœuf, Landaville, Landremont, Laneuveville, Le Longuet, Les Voivres (Grand-Bois), Lignéville, Lusse, Luvigny, Maconcourt, Malzéville, Mandray, Manoncourt, Mousson, Moyenmoutier, Ménil, Pargny, Pexonne, Pierre-la-Treiche, Port-sur-Seille, Provenchères, Raon-sur-Plaine, Roville, Saales, Saint-Baslemont, Saint-Blaise-la-Roche, Toul, Trampot, Vagney, Vandeléville, Vannes-le-Châtel, Ventron, Vexaincourt, Vouxey\n\nMêmes lieux : f017 = 0 et f111 = 0.",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf ce que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 265,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f078",
+  "question": "Le pronom sujet : un paradigme de grammaire suffit-il à coder 1 ?",
+  "ou": "Adam 1881, p. 163-166, puis 170-175",
+  "aide": "Chaque commune a un paradigme complet avec pronom sujet, par exemple « i chante ».\n\nRÉSERVE\nUn paradigme de grammaire donne le pronom d'office. Il prouve que le clitique existe, pas qu'il est obligatoire dans la phrase. Des phrases sans sujet explétif existent d'ailleurs, p. 172-173 : « mê faloza bie faire » (Anthelupt), « maè falloza faère festin » (Malzéville).\n\nf078 = 1 (57) : Ahéville, Allain, Anthelupt, Attigny, Ban-sur-Meurthe, Bouillonville, Bulgnéville, Celles, Champdray, Châtel, Courbessaux, Custines, Deycimont, Docelles, Domgermain, Einville, Gelvécourt, Gerbépal, Gircourt, Gérardmer, Hablainville, Haillainville, Hamonville, La Bresse, Lachapelle, Landaville, Landremont, Le Tholy, Les Rouges-Eaux, Luvigny, Marainville, Mazelay, Moivrons, Mousson, Moyenmoutier, Ménil, Pierre-la-Treiche, Port-sur-Seille, Provenchères, Raon-sur-Plaine, Rehérey, Saales, Saint-Amé, Saint-Étienne-lès-Remiremont, Sainte-Barbe, Sanchey, Saulxures-sur-Moselotte, Serres, Sommerviller, Thiaville-sur-Meurthe, Thézey, Vagney, Vallois, Ventron, Verdenal, Vexaincourt, Vienville\n\nMon avis : garder 1.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "vide",
+    "Retirer ces valeurs"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 266,
+  "lieu": "Vallées de la Moselotte et de la Moselle",
+  "code": "f042, f108",
+  "question": "Infinitif de 1re conjugaison en -a, -è et -é : que coder pour f108, /E/ final ?",
+  "ou": "Adam 1881, p. 158-162",
+  "aide": "Six communes sont nommées en bloc : La Bresse, Ventron, Saulxures, Vagney, Ramonchamp, Rupt.\n-a : pouta, ehhta, trova, d'na, dota, errosa.\n-è : félè, breulè, s'èmusè.\n-é : boûgé, èraché, après palatale.\n\nf042 = 1, le -r est tombé : déjà codé. f108 est vide.\nJ'avais d'abord proposé f108 = 0, en croyant /E/ limité aux palatales. C'était faux, à cause de félè et breulè.\n\nMon avis : f108 = 1/0, plusieurs mots de chaque côté.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "1",
+    "f108 = 1"
+   ],
+   [
+    "0",
+    "f108 = 0"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 267,
+  "lieu": "Le Tholy",
+  "code": "f042, f108",
+  "question": "La « vallée de Cleurie » d'Adam peut-elle être codée au Tholy ?",
+  "ou": "Adam 1881, p. 160-162, et liste des correspondants p. XII",
+  "aide": "Adam décrit le « patois de la vallée de Cleurie » d'après Justine Houberdon : potè, trevè, dotè, filè, brelè, puis bougi, dansi après palatale. Il ne nomme aucune commune ici. La liste des correspondants, p. XII, donne Justine Houberdon pour Le Tholy.\n\nMon avis : coder f042 = 1 et f108 = 1 au Tholy, avec la formule de l'auteur en note. Je n'ai rien codé en attendant.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "vide",
+    "Laisser vide, c'est une vallée, pas un lieu"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 268,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f074, f075",
+  "question": "L'imparfait sans consonne : ces valeurs te conviennent-elles ?",
+  "ou": "Adam 1881, p. 170-174. Marge gauche coupée sur le scan p. 171 et 173, noms rétablis par la suite de la liste",
+  "aide": "f074 : verbes en -ARE seulement. f075 : verbes en -ERE, -IRE, souvent le seul mot « fallait ».\nLe -z- et le -t- de chantézor, mingetore ne continuent pas le -B- latin, ils précèdent la désinence -or, -a.\n\nÉcartés : Ventron (vallée, verbe non traduit) et Courbessaux (quoirir, « chercher », de QUAERERE).\nVerdenal, fiétaye : compris comme « flatter », d'après fiètè à Thézey dans le glossaire.\n\nf074 = 1 (30) : Allain, Celles, Custines, Deycimont, Domgermain, Gelvécourt, Gircourt, Gérardmer, Hamonville, La Bresse, Lachapelle, Landaville, Landremont, Le Tholy, Les Rouges-Eaux, Lusse, Luvigny, Mousson, Moyenmoutier, Ménil, Pierre-la-Treiche, Raon-sur-Plaine, Rehérey, Saint-Amé, Saulxures-sur-Moselotte, Thiaville-sur-Meurthe, Thézey, Vagney, Verdenal, Vexaincourt\nf075 = 1 (22) : Anthelupt, Autigny, Ban-sur-Meurthe, Einville, Gerbépal, Hablainville, Haillainville, Hoéville, Laneuvelotte, Le Longuet, Les Voivres (Grand-Bois), Lusse, Malzéville, Moyen, Parux, Pettonville, Port-sur-Seille, Saales, Saint-Blaise-la-Roche, Saint-Remy, Saint-Étienne-lès-Remiremont, Sainte-Barbe",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf ce que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 269,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f079, f080",
+  "question": "Le passé défini : ces valeurs te conviennent-elles ?",
+  "ou": "Adam 1881, p. 174-175",
+  "aide": "-a généralisé (f079) : seulement à Bouillonville. -i généralisé (f080) : nulle part.\nLes communes sans passé défini restent vides : Vienville, Lachapelle, Thiaville, Courbessaux, Einville, Laneuvelotte, Mousson, Port-sur-Seille, Vandeléville.\nRamonchamp est dans les deux listes, « fait défaut » et -eu. Je l'ai codé vide.\n\nf079 = 0 (42) : Allain, Art-sur-Meurthe, Attigny, Bainville-aux-Saules, Ban-sur-Meurthe, Bulgnéville, Bult, Celles, Champdray, Charmois-devant-Bruyères, Châtel, Deycimont, Docelles, Domgermain, Dompierre (Vosges), Gelvécourt, Gerbépal, Gircourt, Grandvillers, Haillainville, La Baffe, La Bresse, Landaville, Landremont, Le Longuet, Le Tholy, Les Voivres (Grand-Bois), Légéville-et-Bonfays, Marainville, Moyen, Moyenmoutier, Pexonne, Pierre-la-Treiche, Rehérey, Saint-Amé, Sainte-Barbe, Sanchey, Serres, Vagney, Ventron, Vexaincourt, Vomécourt\nf079 = 1 (1) : Bouillonville\nf080 = 0 (43) : Allain, Art-sur-Meurthe, Attigny, Bainville-aux-Saules, Ban-sur-Meurthe, Bouillonville, Bulgnéville, Bult, Celles, Champdray, Charmois-devant-Bruyères, Châtel, Deycimont, Docelles, Domgermain, Dompierre (Vosges), Gelvécourt, Gerbépal, Gircourt, Grandvillers, Haillainville, La Baffe, La Bresse, Landaville, Landremont, Le Longuet, Le Tholy, Les Voivres (Grand-Bois), Légéville-et-Bonfays, Marainville, Moyen, Moyenmoutier, Pexonne, Pierre-la-Treiche, Rehérey, Saint-Amé, Sainte-Barbe, Sanchey, Serres, Vagney, Ventron, Vexaincourt, Vomécourt",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf ce que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 270,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f081",
+  "question": "Passé défini en -è : est-ce le trait f081 ?",
+  "ou": "Adam 1881, p. 175 ; étude 2025",
+  "aide": "f081 est « 3SG preterite in -è(c) », avec le béarnais comencè pour exemple. L'étude ne le met à 1 dans aucun des points d'oïl que j'ai vérifiés, dont Labaroche et Banvillars.\nAdam donne -è, -ais à Attigny (é chantè), Landaville (l'èrètè), Bulgnéville, Gelvécourt, Légeville, Pierre-la-Treiche, Art-sur-Meurthe, Landremont. Une douzaine d'autres communes ont -é.\n\nMon avis : f081 = 1 aux huit communes en -è, et 0 aux communes en -é, -o, -a, -eu. Le trait décrit une forme, pas une origine.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "0",
+    "f081 = 0 partout"
+   ],
+   [
+    "vide",
+    "Laisser vide"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ },
+ {
+  "rang": 271,
+  "lieu": "Lorraine, Adam 1881",
+  "code": "f097, f098, f099",
+  "question": "Le possessif « son » : ces valeurs te conviennent-elles ?",
+  "ou": "Adam 1881, p. 81-82",
+  "aide": "so, sou devant consonne : f099 = 1. La nasale reste devant voyelle, s'n, comme à Virton et Labaroche où l'étude met aussi f099 = 1 et f097 = 0.\nse, sé, es' : voyelle affaiblie, laissé vide.\nLes cantons cités en bloc (Corcieux, Bruyères, Épinal, etc.) ne sont pas codés.\n\nf097 = 0 (12) : Ahéville, Attigny, Gelvécourt, Gérardmer, Hennezel, Houécourt, Le Tholy, Légéville-et-Bonfays, Malzéville, Mazelay, Saint-Vallier, Vaubexy\nf098 = 0 (12) : Ahéville, Attigny, Gelvécourt, Gérardmer, Hennezel, Houécourt, Le Tholy, Légéville-et-Bonfays, Malzéville, Mazelay, Saint-Vallier, Vaubexy\nf099 = 1 (12) : Ahéville, Attigny, Gelvécourt, Gérardmer, Hennezel, Houécourt, Le Tholy, Légéville-et-Bonfays, Malzéville, Mazelay, Saint-Vallier, Vaubexy",
+  "choix": [
+   [
+    "tout",
+    "Tout accepter"
+   ],
+   [
+    "sauf",
+    "Accepter, sauf ce que je note en remarque"
+   ],
+   [
+    "aucune",
+    "Ne rien garder"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ]",
+    "graphie à la française des correspondants, pas de clé publiée ici"
+   ],
+   [
+    "hh",
+    "[x], [ç] ou [h]",
+    "Adam, p. 32-38"
+   ],
+   [
+    "ou, eu",
+    "[u], [ø] ou [œ]",
+    "graphie à la française"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,249 @@
+[
+ {
+  "rang": 257,
+  "lieu": "Espagne, COSER",
+  "code": "f042, f063, f064, f101",
+  "question": "Entretiens du COSER : à partir de quand noter « les deux », 1/0 ?",
+  "ou": "COSER, Fernández-Ordóñez (dir.), corpusrural.fe.uam.es, parole des témoins",
+  "aide": "Un entretien contient des dizaines d'emplois. Notre règle générale demande deux mots différents de chaque côté. Ici j'ai compté les emplois : 1/0 si le résultat minoritaire a au moins deux emplois et 10 % du total.\n\nEXEMPLES\nHigueruela, -ATU (f064) : 54 emplois en -ao (chocao, cambiao, cuñao), 2 en -ado (cerrado, cuñado). Mon seuil donne 1, la règle des deux mots donne 1/0.\nBarrax, -ITATE (f063) : verdá 5 fois, mais verdad 20 fois, edad, necesidad. Mon seuil donne 1/0, la règle des deux mots donne 0.\nMoraleja, possessif (f101) : « los mis hijos », « los mis nietos », contre 3 emplois sans article. 1/0.\n\nEFFET\nAvec la règle des deux mots, 18 lieux changent pour f042 et 81 pour f064, presque tous vers 1/0. Pour f063, 32 lieux changent, dont 30 dans l'autre sens, de 1/0 vers 0 ou 1 : verdá y est souvent le seul mot sans -d.\n\nMon avis : garder le seuil de 10 %, pour ces quatre traits seulement. Dans un long entretien, deux formes soignées suffiraient sinon à effacer la tendance.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "deux mots",
+    "Appliquer partout la règle des deux mots"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "á final (cantá)",
+    "-r non prononcé",
+    "notice du COSER : les sons supprimés sont transcrits"
+   ],
+   [
+    "-ao",
+    "-d- non prononcé",
+    "notice du COSER"
+   ]
+  ]
+ },
+ {
+  "rang": 258,
+  "lieu": "Nord et est de l'Espagne, COSER",
+  "code": "lieux écartés",
+  "question": "Entretiens du COSER : ces zones doivent-elles rester écartées ?",
+  "ou": "COSER, Fernández-Ordóñez (dir.), corpusrural.fe.uam.es, parole des témoins",
+  "aide": "ÉCARTÉ EN ENTIER\nGalice (La Coruña, Lugo, Orense, Pontevedra), Catalogne (Barcelona, Gerona, Lérida, Tarragona), Guipúzcoa, Asturies.\n\nÉCARTÉ LIEU PAR LIEU\nHaut Aragon : Banastón, Bandaliés, Oliván. Ouest léonais : Palacios de Sil, et trois lieux de Zamora.\nLieux de langue catalane ou basque dans d'autres provinces : Busot, Morella, Cretas, Leitza, Aulesti, etc.\n\nRAISON\nLes témoins y répondent en castillan. Leur entretien ne décrit pas le parler roman local, ou bien ce parler n'est pas roman.\n\nLIMITE\nEn haut Aragon et dans l'ouest léonais, des traits locaux peuvent passer dans ce castillan. On les perd.\n\nMon avis : garder ces exclusions. Ces parlers se codent avec d'autres sources (ALPI, Corpus oral dialectal, études de zone).",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "aragon léon",
+    "Réintégrer le haut Aragon et l'ouest léonais, le reste écarté"
+   ],
+   [
+    "tout",
+    "Tout réintégrer"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "aucun signe particulier",
+    "orthographe castillane",
+    "notice du COSER"
+   ]
+  ]
+ },
+ {
+  "rang": 259,
+  "lieu": "Italie, Papanti 1875",
+  "code": "f058",
+  "question": "Chute de N final (f058) : quand N est suivi d'une voyelle conservée (bene), faut-il coder 0 ?",
+  "ou": "Papanti 1875, textes du conte ; étude 2025",
+  "aide": "Le trait de l'étude est « n > 0 / V_# ». Dans « bene » ou « fine », la voyelle finale est restée : N n'est pas en fin de mot, la chute ne pouvait pas avoir lieu.\n\nEXEMPLES\nChieti : bene. Bucchianico : fine. Ici N est suivi d'une voyelle.\nLanciano : ben. Canosa Sannita : fin. Ici N est final et conservé, le 0 est sûr.\n\nCHIFFRES\n232 valeurs 0 dans Papanti, dont 168 avec au moins une forme en -n final et 64 sans aucune.\nL'étude met 0 à tous ses points d'Italie, y compris Florence, Rome et Naples.\n\nMon avis : garder 0, pour rester comparable à l'étude, et ajouter en note « voyelle finale conservée » aux 64 lieux concernés. La carte pourra les distinguer.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "vide",
+    "Vider ces lieux : trait sans objet"
+   ],
+   [
+    "0",
+    "Garder 0 sans note particulière"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "n",
+    "[n]",
+    "graphie italienne de 1875"
+   ]
+  ]
+ },
+ {
+  "rang": 260,
+  "lieu": "Wallonie, Normandie, Poitou, atlas sonore",
+  "code": "f058",
+  "question": "Chute de N final (f058) : le mot « bien », écrit bé ou bié, suffit-il ?",
+  "ou": "Atlas sonore du LISN, textes de la fable",
+  "aide": "LES 15 LIEUX, valeur actuelle entre parenthèses\nYvetot (1/0) : … pourquait dans sen paletot. Alle a biè vu qu'alle était pin d'l …\nTôtes (1/0) : … serrait sen paletot autou d'li, si bié que pou fini eul vent fr …\nJalhay (1) : … ssa. È c'è-st-éssi ku l' bîch fout bé fwèrcé d' ruknohe ku l' …\nBeauvechain (1) : … tëré s' paltot. Po fënë, lë bîje a bé dèvë r'conèche kë l' sol …\nGrez-Doiceau (1) : … é tchére së fraque. Po nosse bîje, bé pènaude, ë li a bé falë …\nViroinval (1) : … handi, a fini pa s' mète à purète. Bé wèy ! In côp racamardès, …\nSivry-Rance (1/0) : … s' rabouloteut dins s' mantiau, si bé k' al fé, el bîch a rnon …\nNeufchâteau (1/0) : … re tirè sa ratine. Alörs´ lu slo - biè binêje, lu - è cmincè a …\nSaint-Ghislain (1) : … lèy a couminché a lwîre tant-ét si bié què l' voyajeûr, tout ri …\nSaint-Étienne-de-Mer-Morte (1) : … i qu'i s'at dépenissai. Le fréd at bé du reconétre que le chàu …\nNieul-le-Dolent (1) : … oeyajheùr se capét den sun véti si bé qu'a fine force le renun …\nCherves (1) : … lérne ëtét refate, le souléll ëtét bé pu fort qu'yéle. …\nAubigny-Les Clouzeaux (1/0) : … voeyirant in voeyajheùr qu'aprchét bé abriai den sés hardes. L …\nMoncoutant-sur-Sèvre (1) : … ont vu in' ouayajhev qui s'avonçét bé encatini dan seïn paleto …\nRomans (1) : … é son mantô. De chô kou, la bize a bé été forsaille de r'këneu …\n\nPROBLÈMES\n1. « Bien » est ici presque toujours un adverbe atone devant un autre mot. Sa réduction peut lui être propre.\n2. Aux cinq lieux notés 1/0, « chacun » garde son n écrit.\n3. À Viroinval, « Bé wèy ! » est une interjection. Le même texte a « bén-astcheû ».\n4. La graphie ne dit pas si é est nasal.\n5. L'étude met 0 à tous ses points d'oïl.\n\nMon avis : ne plus utiliser « bien » seul pour coder 1 en oïl. Les dix 1 deviennent vides, les cinq 1/0 deviennent 0 d'après « chacun », avec bé en note. Les 0 fondés sur bién ou bén restent.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "garder",
+    "Garder les valeurs actuelles, sauf Viroinval"
+   ],
+   [
+    "tout",
+    "Garder toutes les valeurs actuelles"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "é, è",
+    "[e], [ɛ], nasalité non précisée",
+    "graphies des auteurs, pas de clé publiée"
+   ],
+   [
+    "én, in",
+    "voyelle nasale",
+    "usage des graphies d'oïl, à confirmer par écoute"
+   ]
+  ]
+ },
+ {
+  "rang": 261,
+  "lieu": "Péninsule ibérique",
+  "code": "f116, traits r01 et r02",
+  "question": "Créer deux précisions de f116, l'une pour MB, l'autre pour ND ?",
+  "ou": "Étude 2025 ; COSER ; Corpus oral dialectal ; Lieutard, cours, p. 52, 61, 71",
+  "aide": "f116 réunit ND > nn et MB > mm. Or les deux groupes ne vont pas ensemble :\n\nCastillan : MB réduit (LUMBU > lomo), ND conservé (redondo).\nCatalan : les deux réduits (LUMBU > llom, SECUNDU > segon).\nPortugais : les deux conservés (lombo, redondo).\n\nL'étude met 0 à Madrid, El Vendrell et Perpignan. Son 0 ne dit donc rien de MB, ni de la réduction à [n] simple.\n\nPROPOSITION\nr01 : MB > [m] ou [mm]. r02 : ND > [n] ou [nn]. Tous deux subordonnés à f116, qui reste inchangé et seul compté.\n\nDONNÉES DÉJÀ LÀ\nCOSER : lomo dans 124 lieux, paloma dans 22 ; lombos une fois, à La Garrovilla. cuando, redondo, vender dans les 194 lieux.\nCorpus oral dialectal : segon à Puigcerdà [səɣon], Gandesa, Llíria, Morella, Sueca [seɣon]. Rien pour MB.\nALPI : abandonaron pour ND, rien pour MB.\n\nLIMITES\nLe mot espagnol cama ne compte pas, son étymologie est discutée. « Lomo » est aussi un mot de boucherie, qui a pu voyager.\n\nMon avis : créer les deux.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "mb",
+    "Créer seulement r01, MB"
+   ],
+   [
+    "non",
+    "Ne rien créer"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "m, n",
+    "[m], [n]",
+    "orthographe castillane (COSER)"
+   ],
+   [
+    "ɣ, ə",
+    "API",
+    "Corpus oral dialectal"
+   ]
+  ]
+ },
+ {
+  "rang": 262,
+  "lieu": "Péninsule ibérique",
+  "code": "trait r03",
+  "question": "Créer un trait pour NN latin > [ɲ] (ANNU > año, any) ?",
+  "ou": "COSER ; Corpus oral dialectal ; Lieutard, cours, p. 51-52, 63, 71",
+  "aide": "Aucun des 145 traits ne le note. Il est parallèle à LL > [ʎ] (f014), mais les deux ne se confondent pas : ce serait un trait à part, sans parent.\n\nMOTS\nANNU, CANNA, PANNU, CAPANNA. Pas VINEA ni BALNEU : N + yod donne [ɲ] presque partout.\n\nDONNÉES DÉJÀ LÀ\nCOSER : año, caña, paño, cabaña dans les 194 lieux.\nCorpus oral dialectal : [aɲ], [aɲʃ], [aɲs] à Gandesa, La Seu d'Urgell, Eivissa, L'Alcora, Alacant, etc. ; [an] à Benavarri, L'Alguer et Ceret, formes à contrôler.\nPortugal : aucun mot dans nos phrases de l'ALPI.\n\nLIMITE\nEn Castille il vaudrait 1 partout. Il sert surtout aux limites : Aragon, Catalogne, Léon, Languedoc, Gascogne.\n\nMon avis : le créer.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude, trait à part"
+   ],
+   [
+    "f014",
+    "Le créer, subordonné à f014"
+   ],
+   [
+    "non",
+    "Ne pas le créer"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "ñ",
+    "[ɲ]",
+    "orthographe castillane (COSER)"
+   ],
+   [
+    "ɲ, ʃ",
+    "API",
+    "Corpus oral dialectal"
+   ]
+  ]
+ },
+ {
+  "rang": 263,
+  "lieu": "Cavergno, Campo, Aurigeno et 15 autres points alpins",
+  "code": "f003",
+  "question": "CA latin (f003) : l'accent explique-t-il les points mixtes, notés 1/0 ?",
+  "ou": "AIS, formes de VerbaAlpina en API, 18 points",
+  "aide": "HYPOTHÈSE\nCA serait palatalisé sous l'accent et après lui (champ, viande, vache), et resterait [k] avant l'accent (cheval, châtaigne, chaudière). Ce serait un contexte régulier, donc 1 et non 1/0.\n\nTROIS POINTS CONFORMES\nCampo : [tɕɛmp], [tɕɛrn], [vatɕa], mais [kaval], [kaʃteɲa], [kalderɑ].\nAurigeno : [tɕamp], [tɕarn], [vatɕa], mais [kaval], [kaʃteɲɑ], [kaldera].\nCavergno : champ et viande palatalisés, [kaval], [kaʃteɲa], [kalderɑ].\n\nQUINZE POINTS NON CONFORMES\nMathon : [tɕɑval] palatalisé avant l'accent, à côté de [kɑʃtɔɲɑ].\nBruzolo : [tʃawdere] palatalisé, mais [karne] non.\nPadola, Pozzale : cheval et chaudière palatalisés, viande non.\nDe même Dahn (AIS 14), Reams, Chironico, Antronapiana, Noasca, Ala di Stura, Pramollo, Giaveno, Ostana, Valdieri, Limone Piemonte.\n\nMon avis : passer à 1 les trois points conformes, avec le contexte en note, et laisser 1/0 aux quinze autres, où la répartition dépend du mot.",
+  "choix": [
+   [
+    "avis",
+    "Suivre l'avis de Claude"
+   ],
+   [
+    "tout 1/0",
+    "Laisser 1/0 aux dix-huit points"
+   ],
+   [
+    "tout 1",
+    "Mettre 1 aux dix-huit points"
+   ],
+   [
+    "autre",
+    "Autre solution, en remarque"
+   ]
+  ],
+  "cle": [
+   [
+    "tɕ, tʃ, ʃ, ɲ, ɑ",
+    "API",
+    "VerbaAlpina, conversion des signes de l'AIS"
+   ]
+  ]
+ }
+]

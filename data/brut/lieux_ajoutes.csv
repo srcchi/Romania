@@ -5,6 +5,7 @@ lieu,lat,lon,pays
 "Aas, ALF 693",42.98057,-0.40124,FR
 "Abbeville, atlas sonore",50.1,1.8333,FR
 "Abegondo, ALPI 104",43.21849,-8.28901,ES
+Aboncourt,48.35806,5.96694,FR
 "Acera de la Vega, ALPI 414",42.61551,-4.81743,ES
 "Acerno, AIS 724",40.73717518,15.06045947,IT
 "Acireale, atlas sonore",37.6078,15.16674,IT
@@ -115,6 +116,7 @@ Avis,39.054,-7.892,PT
 Baião,41.163,-8.035,PT
 "Balbacienta, ALPI 403",43.35861,-3.31161,ES
 "Balugães, ALPI 206",41.64304,-8.63748,PT
+Ban-sur-Meurthe,48.1725,6.97917,FR
 "Bandeira, ALPI 129",42.73111,-8.30104,ES
 "Bar-sur-Aube, atlas sonore",48.23359458434839,4.709177030124142,FR
 "Barberino di Mugello, AIS 515",44.01539782,11.22971064,IT
@@ -305,6 +307,7 @@ Chaves,41.74,-7.469,PT
 "Châble, ALF 977",46.08014,7.21048,FR
 "Châtain, atlas sonore",46.07212344388411,0.4327774445285095,FR
 "Châteaufort, ALF 877",44.266666,6.016667,FR
+Châtel,48.3147,6.3935,FR
 "Châtel-Montagne, atlas sonore",46.113895,3.682796,FR
 "Châtelet, atlas sonore",50.404871,4.522536,BE
 "Châtenois, ALF 140",48.299999,5.833333,FR
@@ -351,6 +354,7 @@ Chaves,41.74,-7.469,PT
 "Coruche, ALPI 265",38.93712,-8.50104,PT
 "Cospeito, ALPI 119",43.21331,-7.52422,ES
 "Cotanes del Monte, COSER 4602",41.81246,-5.31007,ES
+Courbessaux,48.68944,6.39611,FR
 "Courcelles, atlas sonore",50.463465,4.375191,BE
 "Courtavon, atlas sonore",47.46093,7.20691,FR
 "Courçon, atlas sonore",46.24352248141799,-0.8139063913783128,FR
@@ -385,6 +389,7 @@ Chaves,41.74,-7.469,PT
 "Dinant, atlas sonore",50.272879,4.89882,BE
 "Dison, atlas sonore",50.610272,5.852924,BE
 "Dolus-d'Oléron, atlas sonore",45.9112319804876,-1.2619798681406926,FR
+Dombasle,48.12694,6.07667,FR
 "Domessargues, atlas sonore",43.973711,4.165193,FR
 "Domfront, atlas sonore",48.591787367003136,-0.644006482886296,FR
 "Dompierre, ALF 347",48.616669,-0.55,FR
@@ -576,6 +581,7 @@ Lagos,37.102,-8.674,PT
 "Lalizolle, atlas sonore",46.157027,3.00139,FR
 "Lamazière-Basse, atlas sonore",45.373782678353386,2.1718780544941207,FR
 "Landrichamps, atlas sonore",50.089604,4.829644,FR
+Laneuveville,48.22444,6.01833,FR
 "Langayo, ALPI 437",41.56215,-4.2488,ES
 "Lantsch, atlas sonore",46.685343,9.563236,CH
 "Lapas, ALPI 261",39.49454,-8.55428,PT
@@ -596,6 +602,7 @@ Lagos,37.102,-8.674,PT
 "Le Grand-Bourg, atlas sonore",46.16059,1.645116,FR
 "Le Jorat, atlas sonore",46.55,6.7333,CH
 "Le Lauzet, ALP 49",45.03194,5.54866,FR
+Le Longuet,48.04944,6.57972,FR
 "Le Pont, ALF 40",46.65,6.3167,FR
 "Le Pont-de-Montvert, atlas sonore",44.343084,3.698455,FR
 "Le Rivier d'A., ALJA 80",44.73165,5.30018,FR
@@ -662,6 +669,7 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Malmedy, atlas sonore",50.424996,6.029721,BE
 "Mandanici, AIS 819",38.00375495,15.31693788,IT
 "Mangone, AIS 761",39.2019002,16.33330304,IT
+Manoncourt,48.87657,6.19663,FR
 "Mantova, AIS 288",45.15641671,10.79137455,IT
 "Mantova, atlas sonore",45.158215,10.791359,IT
 "Manzanares el Real, COSER 2910",40.74064,-3.90053,ES
@@ -769,6 +777,7 @@ Macedo de Cavaleiros,41.538,-6.961,PT
 "Muñoveros, COSER 3707",41.18329,-3.94852,ES
 "Málaga, atlas sonore",36.721491,-4.425216,ES
 "Mélida, COSER 3228",42.35346,-1.53089,ES
+Ménil,48.30722,5.97472,FR
 "Móggio, ASLEF 20*",46.4085,13.1982,IT
 "Müstair, atlas sonore",46.625,10.44,CH
 "Namur, atlas sonore",50.466354,4.865196,BE
@@ -942,7 +951,9 @@ Portalegre,39.294,-7.431,PT
 "Ramosch, atlas sonore",46.834679,10.38204,CH
 "Rauret, atlas sonore",44.817512,3.791131,FR
 "Ravenna, AIS 459",44.4183599,12.20352891,IT
+Raville,48.65083,6.4975,FR
 "Rebordãos, ALPI 222",41.73802,-6.81605,PT
+Rehérey,48.50917,6.76694,FR
 "Rendeux, atlas sonore",50.23147402684406,5.5126215103056975,BE
 "Resconorio, ALPI 411",43.06951,-3.86081,ES
 "Retortillo, ALPI 353",40.80053,-6.40762,ES
@@ -976,9 +987,11 @@ Rio de Onor,41.941,-6.615,PT
 "Rosey, ALF 11",46.745155,4.706612,FR
 "Rosmaninhal, ALPI 254",39.73061,-7.12582,PT
 "Rovegno, AIS 179",44.5758689,9.270696879,IT
+Roville,48.385,6.60333,FR
 "Rubiá, ALPI 147",42.46703,-6.88655,ES
 "Ruda, AIS 359",45.83830168,13.40158129,IT
 "Rumilly, atlas sonore",45.875833,5.944722,FR
+Rupt,47.92667,6.66278,FR
 "Rusio, atlas sonore",42.36208529041593,9.26032961183451,FR
 "Ruvo di Puglia, AIS 718",41.11729406,16.48371108,IT
 "Ruvo di Puglia, atlas sonore",41.11729,16.48373,IT
@@ -1030,6 +1043,7 @@ Rio de Onor,41.941,-6.615,PT
 "Saint-Pierre-le-Bost, atlas sonore",46.401801,2.264048,FR
 "Saint-Plantaire, atlas sonore",46.453103,1.645719,FR
 "Saint-Quentin-sur-Sauxillanges, atlas sonore",45.548685,3.394193,FR
+Saint-Remy,48.41583,6.39333,FR
 "Saint-Savin, ALF 630",45.138611,-0.448056,FR
 "Saint-Trivier-de-Courtes, atlas sonore",46.4603,5.0822,FR
 "Saint-Victor, atlas sonore",45.100733,4.673762,FR
@@ -1038,6 +1052,7 @@ Rio de Onor,41.941,-6.615,PT
 "Saint-Étienne-de-Mer-Morte, atlas sonore",46.928848,-1.742201,FR
 "Saint-Étienne-du-Bois, atlas sonore",46.17,5.17,FR
 "Sainte-Anne, ALF 396",49.722038,-2.201772,FR
+Sainte-Barbe,48.3966,6.7229,FR
 "Sainte-Blandine, atlas sonore",45.55,5.4333,FR
 "Sainte-Christine, atlas sonore",46.066887,2.833968,FR
 "Sainte-Croix-Vallée-Française, atlas sonore",44.181923,3.740363,FR

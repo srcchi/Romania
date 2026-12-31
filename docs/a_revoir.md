@@ -9,14 +9,14 @@ Travail fait sans Sami dans la nuit du 28 au 29/12/2026. `data/brut/etudes_zone.
 But constant : resserrer le maillage sur toute la Romania. Règle : Claude propose, Sami confirme.
 
 **Sami**
-- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, `intitules`.
-- Question ouverte : f003 en Surselva, `1/0` ou 1.
+- Exports attendus, dans `data/produit/controle/` : 107-124, 144-163 et 164-183 (à l'aveugle, ne pas ouvrir avant les anciennes pages de `data/produit/cartes/`), 184-185, 186-197, 198-212, 213-216, 217-228, 229-242, 243-256, 257-263, 264-271, `intitules`.
+- f003 `1/0` ou 1 selon l'accent : posé dans le lot 257-263, cas 263. Trois points AIS sur 18 suivent la règle accentuelle, les 15 autres non.
 - « dataset NEG ALL withTYPES.csv », à la racine, est identique à `data/brut/negation/pescarini_2022.csv` : peut être supprimé.
 
 **Claude, dans l'ordre**
 1. Appliquer les exports arrivés.
-2. Préparer le lot HTML 257 et suivants : les quatre points de la section « À soumettre à Sami dans un lot HTML », plus deux traits à créer ou non, MB distinct de ND (sous f116) et NN > [ɲ] (`priorites.md`).
-3. Coder Adam 1881 à partir des listes de communes plus bas, après lecture des p. 49-50 sur image. Le pronom sujet (p. 163-166) d'abord : c'est la carte la plus pauvre.
+2. Lot HTML 257-263 : **préparé le 31/12/2026**, réponses attendues. Rien n'est appliqué.
+3. Adam 1881 : **codé le 31/12/2026**, réponses au lot 264-271 attendues.
 4. CT latin en France : une carte de l'ALF, « lait », « nuit » ou « fait », soumise en lectures API.
 5. Pluriel (f096) en France et au Portugal, puis les autres manques listés dans `priorites.md`.
 6. Guerlin 1899, f056, sur image.
@@ -107,7 +107,7 @@ Huit cases seulement sont comparables, deux divergent :
   - **Claude :** Gartner y donne *dekr* pour DURU. U y serait passé à [y], puis [i], et aurait ensuite suivi le sort de Ī : diphtongaison [ej], puis durcissement du yod en [k], [ek]. i01 = 1 code l'étape [i], reconstruite, pas la forme de surface. **Réglé**, 1 gardé avec « [i] reconstruit » en note. Forme lue dans un texte numérisé, à vérifier sur l'image p. 20.
 
 ## 4. Homonymes à lever avant la fusion
-Saint-Pardoux, Rochefort, Latour, Chambon, Champs, Beauregard, Neuville, Saint-Hilaire, Saint-Romain, Saint-Clément, Court, Lens, Cambrils, Viure, Molines, Fosse, Celles, Serres, Dombasle, Saint-Remy, Laneuveville, Ménil, Bures, Dampierre, Landes.
+Saint-Pardoux, Rochefort, Latour, Chambon, Champs, Beauregard, Neuville, Saint-Hilaire, Saint-Romain, Saint-Clément, Court, Lens, Cambrils, Viure, Molines, Fosse, Celles, Serres, Bures, Dampierre, Landes.
 Déjà distingués : Auzat (Puy-de-Dôme) et Auzat (Ariège), point ALF 791, Dompierre, Dompierre (Fribourg), Dompierre (Vosges), Roche (Vaud), Saint-Martin (Gers), Saint-Martin (Valais).
 
 ## 5. Restes des séances précédentes
@@ -305,21 +305,24 @@ La carte fusionnée « CT latin » donne trois aboutissements : [tt], [jt] et [t
 - Gris (259) : la source exclut [tʃ] sans permettre de choisir entre [tt] et [jt] (Papanti au nord, Suisse romande, Catalogne). Rien n'est déduit de l'aire.
 - La France hors des Alpes et du Roussillon n'a presque que les points de l'étude. La fable de l'atlas ne contient pas de mot utilisable partout. Il faudrait une carte de l'ALF, « lait », « nuit » ou « fait ».
 
-## À soumettre à Sami dans un lot HTML (prochain rang libre : 257)
+## Soumis à Sami dans le lot 257-263 (prochain rang libre : 272)
+
+Cas 257 à 260 ci-dessous, puis 261 (MB et ND, r01 et r02 sous f116), 262 (NN > [ɲ], r03), 263 (f003 et accent).
 
 1. COSER, seuil : `1/0` seulement si le résultat minoritaire fait au moins deux emplois et 10 % du total (f042, f063, f064, f101). C'est une dérogation à la règle des deux mots.
 2. COSER, exclusions : Galice, Catalogne, Guipuscoa, Asturies, haut Aragon et ouest léonais, où les témoins répondent en castillan hors de leur parler.
 3. f058 en Italie : *-ne* maintenu (*bene, pellegrino*) codé 0.
 4. f058 en Wallonie et en Poitou : 1 sur un seul mot, *bé* ou *bié*. Fragile.
 
-## Adam 1881, seconde relecture, rien n'est encore codé
+## Adam 1881, seconde relecture, codée le 31/12/2026, à revoir (lot 264-271)
 
-Communes nommées seulement. Pages 81-82, 163-165, 171-172, 174-175 et 184 vérifiées sur image ; l'article (p. 49-50) ne l'est pas.
-- **Article, p. 49-50** (f016 = 1, f017 = 0, f111 = 0). *eul* : Domgermain, Vannes-le-Châtel, Allain, Lalœuf, Battigny, Autigny, Vouxey, Circourt. *le* : Port-sur-Seille, Mousson, Landremont, Manoncourt, Custines, Pierre-la-Treiche, Allain, Aboncourt, Maconcourt, Vouxey, Ménil, Trampot, Pargny, Landaville, Houécourt, Laneuveville, Bulgnéville, Lignéville, Saint-Baslemont. *lo* : Dombasle, Attigny, Hennezel, Vandeléville, Battigny, Hamonville. *lou* : Malzéville.
-- **Infinitif en -a, p. 158-162** (f042 = 1) : La Bresse, Ventron, Saulxures, Vagney, Ramonchamp, Rupt, Le Tholy. Question : f108 et f109, -é n'y apparaît qu'après palatale, donc 0 proposé, sauf au Tholy, 1.
-- **Imparfait sans consonne, p. 170-174** (f074 = 1) : La Bresse, Ventron, Saulxures, Saint-Amé, Vagney, Le Tholy, Gérardmer, Deycimont, Allain, Moyenmoutier, Raon-sur-Plaine, Vexaincourt, Les Rouges-Eaux, Rehérey, Courbessaux, Mousson, Custines, Hamonville, Gircourt, Domgermain, Lusse, Lachapelle, Thiaville, Landaville, Pierre-la-Treiche, Verdenal, Ménil, Gelvécourt, Thézey, Landremont.
-- **Passé défini, p. 174-175** (f079 = 0, f080 = 0) : finales en -é, -è, -éye, -o, -eu dans une quarantaine de communes ; -a à Bouillonville (f079 = 1). Ramonchamp se contredit, à laisser vide.
-- **Pronom sujet, p. 163-166** (f078 = 1) : Vienville, Champdray, Docelles, Ban-sur-Meurthe, Saales, Provenchères, Vexaincourt, Rehérey, Hablainville, Vallois, Anthelupt, Sommerviller, Einville, Serres, Moivrons, Landremont, Domgermain, Allain, Bulgnéville, Ménil, Marainville, Ahéville, Gelvécourt, Châtel, Mazelay, Sanchey, Sainte-Barbe, Deycimont.
-- **Possessif *so, sou*, p. 81-82** (f099 = 1, f097 = 0, f098 = 0) : Houécourt, Malzéville, Hennezel, Attigny, Gelvécourt, Légeville, Vaubexy, Ahéville, Saint-Vallier, Mazelay, Gérardmer, Le Tholy. *se, sé, es'* : ambigu, à laisser vide.
+387 valeurs, 104 lieux, pages 49-51, 81-82, 157-166 et 170-175 lues sur image. Scan p. 171 et 173 : marge gauche coupée. Seules les communes nommées sont codées.
+- **Codés :** f016 = 1, f017 = 0, f111 = 0 (50 lieux) ; f078 = 1 (57) ; f074 = 1 (30) ; f075 = 1 (22, souvent le seul mot « fallait ») ; f079 = 0 (42) et 1 à Bouillonville ; f080 = 0 (43) ; f099 = 1, f097 et f098 = 0 (12) ; f042 = 1 (6).
+- **Corrections par rapport à la première liste :** f108 n'est pas 0 dans les vallées de la Moselotte et de la Moselle, car *félè, breulè* ont /E/ sans palatale (cas 266). Le Tholy n'est pas nommé pour l'infinitif, seulement la « vallée de Cleurie » (cas 267). Courbessaux (*quoirir*, QUAERERE) et Ventron (verbe non traduit) écartés de f074.
+- **Vides, à trancher :** f108 (266, 267), f081 (270). Vide aussi : f109, aucun participe donné ; f079 et f080 à Ramonchamp, où Adam se contredit ; f076, non étudié.
+- **f078** repose sur des paradigmes, pas sur des phrases (cas 265).
+
+**Lieux mal placés, corrigés.** La liste des correspondants d'Adam (p. IX à XVI) donne les noms complets. Rupt, Sainte-Barbe, Ménil, Dombasle, Laneuveville, Manoncourt, Raville, Roville, Saint-Remy, Aboncourt et Châtel tombaient sur un homonyme, jusqu'à 120 km plus loin ; Rehérey, Courbessaux, Ban-sur-Meurthe et Le Longuet (placé à Saint-Nabord) manquaient. Les cartes de Lorraine vues avant cette date sont donc fausses à ces points, valeurs inchangées.
+**Même défaut au Portugal.** Les coordonnées de `lieux_ajoutes.csv` ne primaient pas sur un homonyme de GeoNames (`choisir`, `maillage.py`). Douze lieux bougent de moins de 7 km, Atalaia (RL11) de 160 km, vers la place déjà fixée près de Pinhel, à confirmer.
 
 Guerlin 1899 : ses mots ont tous un groupe consonne + L. Seule piste, la voyelle nasale de *gland* et *blanc* (f056), à vérifier sur image : le texte numérisé perd les tildes.
